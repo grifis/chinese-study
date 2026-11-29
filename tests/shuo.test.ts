@@ -45,7 +45,9 @@ it('書き換えの見本・指定語の欠落を検出する',()=>{
 it('公式音声を自動再生せず、ネイティブ操作と公式ページへの導線をSSRする',()=>{
  const audio=lesson.audio!;const{body}=render(AudioPlayer,{props:{audio}});
  expect(body).toContain(audio.sourceUrl);expect(body).toContain(audio.officialPage);
- expect(body).toContain('controls');expect(body).toContain('preload="none"');expect(body).not.toContain('autoplay');
+ expect(body).toContain('controls');expect(body).toContain('preload="metadata"');expect(body).not.toContain('autoplay');
+ expect(body).toContain('音声を再生');expect(body).toContain('再読み込み');expect(body).toContain('音声だけを別画面で開く');
+ expect(body).not.toContain('<source');
  expect(body).toContain('10秒戻す');expect(body).toContain('0.75倍');expect(body).toContain('繰り返し');
 });
 it('出版社以外の音源・HTTP音源を公式音声にできない',()=>{

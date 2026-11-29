@@ -57,3 +57,11 @@
 .word-bank dt{font-size:20px}.word-bank .pinyin{font-size:13px;margin-top:3px}.word-bank .translation{font-size:12px;margin-top:3px}
 .practice-model{padding:22px;background:#eef2e5;border-radius:14px;margin:26px 0 20px;border-left:4px solid #91ac7d}.rewrite-arrow{font-size:24px;color:#50815d;margin:12px 0}
 @media(max-width:600px){.audio-panel{padding:18px 14px}.audio-options{gap:8px}.audio-heading h2{font-size:18px}.word-bank{padding:16px}.practice-question>.sentence>.zh{white-space:pre-line}}
+.audio-actions{display:flex;gap:10px;align-items:center;margin:12px 0}
+.audio-actions .audio-play{flex:1;min-height:52px;font-size:18px;font-weight:650}
+.audio-actions .audio-retry{background:#fffef9;color:#285a49;font-size:14px;min-height:48px}
+.audio-panel>.audio-status{font-size:13px;line-height:1.8;margin:12px 0 18px;color:#496a55;min-height:24px}
+.audio-panel>.audio-error{color:#8a4029}
+.audio-options button:disabled{opacity:.45;cursor:default}
+.audio-links{display:flex;flex-direction:column;margin-top:12px;gap:4px}
+.audio-links .audio-source{min-height:44px;padding:8px 0}
