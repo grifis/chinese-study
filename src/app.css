@@ -8,6 +8,7 @@
 .display-controls label{min-height:44px;padding:4px 10px;cursor:pointer}
 .study-reader:has(#pinyin-toggle:not(:checked)) .study-content .pinyin{display:none}
 .study-reader:has(#japanese-toggle:not(:checked)) .study-content .translation{display:none}
+.display-hint{flex-basis:100%;font-size:12px;color:#54645a}
 
 /* Exercise directions precede numbered questions; size the prompt for phone reading. */
 .practice-nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 28px}

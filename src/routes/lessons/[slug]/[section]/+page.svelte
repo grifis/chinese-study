@@ -16,6 +16,7 @@
   <span>表示</span>
   <label><input id="pinyin-toggle" type="checkbox"/>拼音を表示</label>
   <label><input id="japanese-toggle" type="checkbox"/>日本語訳を表示</label>
+  <p class="display-hint">問題文・解答・例文・単語の拼音と訳も、この設定で表示できます。</p>
  </div>
  <div class="study-content">
 
