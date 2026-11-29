@@ -14,8 +14,8 @@
 <div class="study-reader">
  <div class="display-controls" role="group" aria-label="教材の表示">
   <span>表示</span>
-  <label><input id="pinyin-toggle" type="checkbox" checked/>拼音</label>
-  <label><input id="japanese-toggle" type="checkbox" checked/>日本語訳</label>
+  <label><input id="pinyin-toggle" type="checkbox"/>拼音を表示</label>
+  <label><input id="japanese-toggle" type="checkbox"/>日本語訳を表示</label>
  </div>
  <div class="study-content">
 

@@ -16,6 +16,10 @@ for(const slug of readdirSync('content/lessons')){
   const expectedIds=section==='grammar'?lesson.grammarGroups.flatMap(g=>[...g.itemIds,...g.supplementIds]).concat(lesson.grammarSupplementIds):items.map(i=>i.id);
   assert.deepEqual(ids,expectedIds,`${section}の静的出力に欠落があります`);
   assert(html.includes('id="pinyin-toggle"')&&html.includes('id="japanese-toggle"'),'表示切り替えがありません');
+  for(const id of ['pinyin-toggle','japanese-toggle']){
+   const control=html.match(new RegExp(`<input[^>]*id="${id}"[^>]*>`))?.[0];
+   assert(control&&!/\bchecked(?:[\s=>]|$)/.test(control),'拼音と日本語訳は初期非表示にします');
+  }
   if(items.length)assert(html.includes('class="zh"'),'中国語本文がありません');
  }
  const html=assertPage(`lessons/${slug}/quiz`);
