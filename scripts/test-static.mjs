@@ -16,7 +16,7 @@ for(const slug of readdirSync('content/lessons')){
   const expectedIds=section==='grammar'?lesson.grammarGroups.flatMap(g=>[...g.itemIds,...g.supplementIds]).concat(lesson.grammarSupplementIds):items.map(i=>i.id);
   assert.deepEqual(ids,expectedIds,`${section}の静的出力に欠落があります`);
   assert(html.includes('id="pinyin-toggle"')&&html.includes('id="japanese-toggle"'),'表示切り替えがありません');
-  assert(html.includes('class="zh"'),'中国語本文がありません');
+  if(items.length)assert(html.includes('class="zh"'),'中国語本文がありません');
  }
  const html=assertPage(`lessons/${slug}/quiz`);
  assert.equal([...html.matchAll(/data-quiz-id=/g)].length,quiz.length);

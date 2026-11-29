@@ -1,0 +1,3950 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-1",
+  "bookId": "shuo-hanyu-upper",
+  "number": 1,
+  "title": "我喜欢这个职业",
+  "subtitle": "私はこの仕事が好きだ",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "你快大学毕业了吧",
+      "itemIds": [
+        "grammar-1"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "まだ起きていないことが、まもなく起こるときの表現です。「速く」という動作の速さではなく、「もうすぐ」を表します。文末の了（le）までまとめて覚えましょう。",
+        "快／快要／要／就要は似ていますが、教科書は具体的な時間表現を前に置けるかを区別しています。下星期（xià xīngqī：来週）などの時間を残す場合は、就要……了などを使います。",
+        "例文（1）の3通りを読み比べ、例文（2）（3）では「まもなく」「あと5分」という時間の言い方に注目しましょう。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "倒：予想や前の話との対照",
+      "itemIds": [
+        "grammar-2"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "倒（dào）は、「普通ならそう思うのに、実際は違う」という対照を表します。何と比べて意外なのかを前の文から考えると、意味を取りやすくなります。",
+        "置き場所は、主語の後ろ、動詞・形容詞の前です。本文では「以前はなりたい職業があったのに、今はかえって分からない」という対照があります。",
+        "「漢字は難しいが発音はそれほど難しくない」「さっきは空腹だったが今は食べたくない」のように、文全体の流れと一緒に読みましょう。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "了：状況の変化",
+      "itemIds": [
+        "grammar-3"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "ここでの文末の了（le）は、以前と今で状況が変わったことを伝えます。単に「過去のこと」だと覚えると、本文の意味を取り違えやすくなります。",
+        "否定文でも使えます。教科書の「もう頭が痛くない」は、以前は痛かったが、今は痛くなくなったという変化です。",
+        "本文では、分かっていた状態から分からない状態になったことを表します。倒（dào）は対照、了（le）は変化を受け持つ、と分けて考えましょう。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "能：条件・許可・能力",
+      "itemIds": [
+        "grammar-4",
+        "grammar-5",
+        "grammar-6"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "能（néng）は「できる」と訳すことが多いですが、なぜできるのかを区別します。教科書は、客観的な条件、許可、その人の能力という3つの使い方を示しています。",
+        "部屋に3人泊まれるのは広さという条件、喫煙してよいかは許可、餃子を30個食べられるのはその人の能力です。日本語訳だけでなく状況と組にして覚えましょう。",
+        "本文の将来の職業では、希望を表す希望（xīwàng）と、実現の可能性を表す能（néng）が一緒に使われています。希望だけで確定した事実にはならない点にも注意してください。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2",
+        "practice-1-3",
+        "practice-1-4",
+        "practice-1-5",
+        "practice-1-6"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "用指定词语完成问句。",
+      "instruction": "指定された語句を使って次の疑問文を完成させなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2",
+        "practice-2-3",
+        "practice-2-4",
+        "practice-2-5",
+        "practice-2-6",
+        "practice-2-7",
+        "practice-2-8"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "模仿例句改写句子。",
+      "instruction": "例にならって文を作りかえなさい。",
+      "itemIds": [
+        "practice-3-1",
+        "practice-3-2",
+        "practice-3-3",
+        "practice-3-4",
+        "practice-3-5",
+        "practice-3-6",
+        "practice-3-7",
+        "practice-3-8",
+        "practice-3-9",
+        "practice-3-10",
+        "practice-3-11"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-3-1",
+          "sentences": [
+            {
+              "zh": "一个月以后，他就二十了。",
+              "pinyin": "yí ge yuè yǐ hòu ， tā jiù èr shí le 。",
+              "ja": "1か月後に彼は20歳になります。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "他快二十了。",
+              "pinyin": "tā kuài èr shí le 。",
+              "ja": "彼はもうすぐ20歳になります。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-3-5",
+          "sentences": [
+            {
+              "zh": "木村天天都不迟到。",
+              "pinyin": "mù cūn tiān tiān dōu bù chí dào 。",
+              "ja": "木村さんは毎日遅刻しません。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "木村从来不迟到。",
+              "pinyin": "mù cūn cóng lái bù chí dào 。",
+              "ja": "木村さんはこれまでまったく遅刻しません。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-3-9",
+          "sentences": [
+            {
+              "zh": "他汉语刚学了一年多，可是说得挺流利。",
+              "pinyin": "tā hàn yǔ gāng xué le yī nián duō ， kě shì shuō de tǐng liú lì 。",
+              "ja": "彼は中国語を学び始めてまだ1年余りですが、なかなか流暢に話します。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "他汉语刚学了一年多，说得倒挺流利。",
+              "pinyin": "tā hàn yǔ gāng xué le yī nián duō ， shuō de dào tǐng liú lì 。",
+              "ja": "彼は中国語を学んでまだ1年余りですが、意外に流暢に話します。",
+              "origin": "textbook",
+              "sourceRef": "p.8",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "用指定词语完成句子。",
+      "instruction": "指定された語句を使って文を完成させなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2",
+        "practice-4-3",
+        "practice-4-4",
+        "practice-4-5",
+        "practice-4-6"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "选择恰当的词语填空。",
+      "instruction": "枠内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6",
+        "practice-5-7",
+        "practice-5-8"
+      ],
+      "wordBank": [
+        {
+          "zh": "快……了",
+          "pinyin": "kuài … le",
+          "ja": "もうすぐ〜する"
+        },
+        {
+          "zh": "理想",
+          "pinyin": "lǐxiǎng",
+          "ja": "理想的である、理想"
+        },
+        {
+          "zh": "倒",
+          "pinyin": "dào",
+          "ja": "かえって"
+        },
+        {
+          "zh": "记得",
+          "pinyin": "jìde",
+          "ja": "覚えている"
+        },
+        {
+          "zh": "以后",
+          "pinyin": "yǐhòu",
+          "ja": "…以後、…した後で、今後"
+        },
+        {
+          "zh": "羡慕",
+          "pinyin": "xiànmù",
+          "ja": "うらやむ"
+        },
+        {
+          "zh": "从来",
+          "pinyin": "cónglái",
+          "ja": "これまで"
+        },
+        {
+          "zh": "当",
+          "pinyin": "dāng",
+          "ja": "従事する、担う"
+        },
+        {
+          "zh": "只是",
+          "pinyin": "zhǐshì",
+          "ja": "ただ、…だけだ"
+        },
+        {
+          "zh": "希望",
+          "pinyin": "xīwàng",
+          "ja": "希望する"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-6-1",
+        "practice-6-2",
+        "practice-6-3",
+        "practice-6-4"
+      ],
+      "wordBank": [
+        {
+          "zh": "什么",
+          "pinyin": "shénme",
+          "ja": "何、どんな"
+        },
+        {
+          "zh": "羡慕",
+          "pinyin": "xiànmù",
+          "ja": "うらやむ"
+        },
+        {
+          "zh": "理想",
+          "pinyin": "lǐxiǎng",
+          "ja": "理想的である、理想"
+        },
+        {
+          "zh": "当",
+          "pinyin": "dāng",
+          "ja": "従事する、担う"
+        },
+        {
+          "zh": "喜欢",
+          "pinyin": "xǐhuan",
+          "ja": "好きである"
+        },
+        {
+          "zh": "职业",
+          "pinyin": "zhíyè",
+          "ja": "職業"
+        },
+        {
+          "zh": "希望",
+          "pinyin": "xīwàng",
+          "ja": "希望する"
+        },
+        {
+          "zh": "医生",
+          "pinyin": "yīshēng",
+          "ja": "医者"
+        },
+        {
+          "zh": "律师",
+          "pinyin": "lǜshī",
+          "ja": "弁護士"
+        },
+        {
+          "zh": "记者",
+          "pinyin": "jìzhě",
+          "ja": "記者"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "谈谈你知道的各种工作。",
+      "instruction": "あなたが知っている仕事について話しなさい。",
+      "itemIds": [
+        "practice-7-1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "pages-2.jpg",
+      "description": "提供写真 p.2–3"
+    },
+    {
+      "file": "pages-4.jpg",
+      "description": "提供写真 p.4–5"
+    },
+    {
+      "file": "pages-6.jpg",
+      "description": "提供写真 p.6–7"
+    },
+    {
+      "file": "pages-8.jpg",
+      "description": "提供写真 p.8–9"
+    },
+    {
+      "file": "pages-10.jpg",
+      "description": "提供写真 p.10"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotations",
+      "location": "拼音・訳・模範解答",
+      "message": "拼音・日本語訳・AIの解答例は学習補足です。専門家による全体校閲は未実施です。自由回答はご自身の状況に合わせて変えてください。",
+      "status": "needs-review"
+    }
+  ],
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你快大学毕业了吧？",
+            "pinyin": "Nǐ kuài dàxué bìyè le ba?",
+            "ja": "もうすぐ大学を卒業するんでしょう？",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "快了。",
+            "pinyin": "Kuài le.",
+            "ja": "もうすぐです。",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你最理想的职业是什么？",
+            "pinyin": "Nǐ zuì lǐxiǎng de zhíyè shì shénme?",
+            "ja": "あなたがいちばん理想とする職業は何ですか？",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "高中的时候我想当作家，上大学以后又想当记者。",
+            "pinyin": "Gāozhōng de shíhou wǒ xiǎng dāng zuòjiā, shàng dàxué yǐhòu yòu xiǎng dāng jìzhě.",
+            "ja": "高校の頃は作家になりたくて、大学に入ってからは記者になりたいと思いました。",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "那么现在呢？",
+            "pinyin": "Nàme xiànzài ne?",
+            "ja": "では、今はどうですか？",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "现在倒不知道了。你喜欢什么职业？",
+            "pinyin": "Xiànzài dào bú zhīdào le. Nǐ xǐhuan shénme zhíyè?",
+            "ja": "今はかえって分からなくなりました。あなたはどんな職業が好きですか？",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我想当老师，我喜欢这个职业。",
+            "pinyin": "Wǒ xiǎng dāng lǎoshī, wǒ xǐhuan zhège zhíyè.",
+            "ja": "先生になりたいです。この仕事が好きなんです。",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "啊，太合适了！我怎么从来没发现呢？只是——",
+            "pinyin": "À, tài héshì le! Wǒ zěnme cónglái méi fāxiàn ne? Zhǐshì—",
+            "ja": "ああ、ぴったりですね！どうして今まで気づかなかったのでしょう。ただ……。",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "只是什么？",
+            "pinyin": "Zhǐshì shénme?",
+            "ja": "ただ、何ですか？",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "只是有点儿太年轻了。",
+            "pinyin": "Zhǐshì yǒudiǎnr tài niánqīng le.",
+            "ja": "ただ、少し若すぎるような気がして。",
+            "origin": "textbook",
+            "sourceRef": "p.2",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我想年轻一点儿没关系，时间长了就会有经验的。你父亲、母亲做什么工作？",
+            "pinyin": "Wǒ xiǎng niánqīng yìdiǎnr méi guānxi, shíjiān cháng le jiù huì yǒu jīngyàn de. Nǐ fùqin, mǔqin zuò shénme gōngzuò?",
+            "ja": "少し若くてもかまわないと思います。時間がたてば経験もつきますから。あなたのお父さんとお母さんはどんな仕事をしていますか？",
+            "origin": "textbook",
+            "sourceRef": "p.2–3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我父亲是一个烟酒公司的经理，母亲是医生。",
+            "pinyin": "Wǒ fùqin shì yí ge yānjiǔ gōngsī de jīnglǐ, mǔqin shì yīshēng.",
+            "ja": "父はたばこと酒を扱う会社の管理職で、母は医師です。",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "记得你说过你有一个弟弟。",
+            "pinyin": "Jìde nǐ shuō guo nǐ yǒu yí ge dìdi.",
+            "ja": "弟さんがいると言っていたのを覚えています。",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "是的，他现在上大学。",
+            "pinyin": "Shì de, tā xiànzài shàng dàxué.",
+            "ja": "はい、今大学に通っています。",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "他想做什么工作，你知道吗？",
+            "pinyin": "Tā xiǎng zuò shénme gōngzuò, nǐ zhīdào ma?",
+            "ja": "彼がどんな仕事をしたいのか、知っていますか？",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "他是学法律的，他希望以后能当一名律师。",
+            "pinyin": "Tā shì xué fǎlǜ de, tā xīwàng yǐhòu néng dāng yì míng lǜshī.",
+            "ja": "彼は法律を学んでいて、将来は弁護士になりたいと思っています。",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1",
+        "title": "你快大学毕业了吧",
+        "sentences": [
+          {
+            "zh": "快下雨了，带上伞吧。",
+            "pinyin": "Kuài xià yǔ le, dài shang sǎn ba.",
+            "ja": "もうすぐ雨が降ります。傘を持っていきましょう。",
+            "origin": "textbook",
+            "sourceRef": "p.4–5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "快要下雨了，带上伞吧。",
+            "pinyin": "Kuài yào xià yǔ le, dài shang sǎn ba.",
+            "ja": "もうすぐ雨が降ります。傘を持っていきましょう。",
+            "origin": "textbook",
+            "sourceRef": "p.4–5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "要下雨了，带上伞吧。",
+            "pinyin": "Yào xià yǔ le, dài shang sǎn ba.",
+            "ja": "雨が降りそうです。傘を持っていきましょう。",
+            "origin": "textbook",
+            "sourceRef": "p.4–5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "看样子，马上就要下雨了。",
+            "pinyin": "Kàn yàngzi, mǎshàng jiù yào xià yǔ le.",
+            "ja": "この様子だと、すぐに雨が降りそうです。",
+            "origin": "textbook",
+            "sourceRef": "p.4–5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "再过五分钟，电影就要开演了。",
+            "pinyin": "Zài guò wǔ fēnzhōng, diànyǐng jiù yào kāiyǎn le.",
+            "ja": "あと5分で映画が始まります。",
+            "origin": "textbook",
+            "sourceRef": "p.4–5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "例（1）は快・快要・要の3通りすべてを収録。例（2）（3）は具体的な時の表現と就要の組み合わせです。",
+        "textbookExplanation": "“快（要）……了”表示即将发生某种情况，还可以说成“要……了”“就要……了”。“快（要）……了”前面不能有时间状语修饰，“要……了”“就要……了”前面可以有时间状语修饰。",
+        "textbookJapanese": "“快（要）……了”はまもなくある状況が発生することを表す。“要……了”“就要……了”を使うこともある。ただし、“快（要）……了”の前には時を表す連用修飾語を加えることができず、“要……了”“就要……了”の前には加えることができる。",
+        "sourceRef": "p.4–5"
+      },
+      {
+        "id": "grammar-2",
+        "title": "现在倒不知道了",
+        "sentences": [
+          {
+            "zh": "汉字有点儿难，汉语发音倒不太难。",
+            "pinyin": "Hànzì yǒudiǎnr nán, Hànyǔ fāyīn dào bú tài nán.",
+            "ja": "漢字は少し難しいですが、中国語の発音はかえってそれほど難しくありません。",
+            "origin": "textbook",
+            "sourceRef": "p.5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "刚才很饿，现在倒不想吃东西了。",
+            "pinyin": "Gāngcái hěn è, xiànzài dào bù xiǎng chī dōngxi le.",
+            "ja": "さっきはとてもおなかがすいていましたが、今はかえって何も食べたくなくなりました。",
+            "origin": "textbook",
+            "sourceRef": "p.5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "前の話や普通なら予想することと違う結果を述べます。",
+        "textbookExplanation": "“倒”表示转折，要求有一定的语言环境。“倒”用在谓语动词或形容词前，不能用在主语前。",
+        "textbookJapanese": "“倒”は逆折を表し、一定の言語環境が要求される。“倒”は動詞または形容詞の前に置き、主語の前に置くことはできない。",
+        "sourceRef": "p.5"
+      },
+      {
+        "id": "grammar-3",
+        "title": "现在倒不知道了",
+        "sentences": [
+          {
+            "zh": "前几天他感冒了，现在好了。",
+            "pinyin": "Qián jǐ tiān tā gǎnmào le, xiànzài hǎo le.",
+            "ja": "数日前は風邪をひいていましたが、今はよくなりました。",
+            "origin": "textbook",
+            "sourceRef": "p.5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "昨天真热，今天凉快了。",
+            "pinyin": "Zuótiān zhēn rè, jīntiān liángkuai le.",
+            "ja": "昨日は本当に暑かったですが、今日は涼しくなりました。",
+            "origin": "textbook",
+            "sourceRef": "p.5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我不头疼了。",
+            "pinyin": "Wǒ bù tóuténg le.",
+            "ja": "もう頭が痛くありません。",
+            "origin": "textbook",
+            "sourceRef": "p.5",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「以前はそうではなかったが、今はそうだ」という変化に注目します。",
+        "textbookExplanation": "“了”在句尾表示情况发生了变化。各种谓语句都可以用“了”表示这种变化。",
+        "textbookJapanese": "“了”は文末に置かれて、情況に変化が生じたことを表す。このような“了”はさまざまな述語文に用いることができる。",
+        "sourceRef": "p.5"
+      },
+      {
+        "id": "grammar-4",
+        "title": "能：客观条件容许",
+        "sentences": [
+          {
+            "zh": "这个屋子能住三个人。",
+            "pinyin": "Zhège wūzi néng zhù sān ge rén.",
+            "ja": "この部屋には3人泊まれます。",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "现在出发还来得及，能赶上火车。",
+            "pinyin": "Xiànzài chūfā hái lái de jí, néng gǎn shang huǒchē.",
+            "ja": "今出発すればまだ間に合い、列車に乗れます。",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "部屋の広さや時間など、外側の条件が可能にする使い方です。",
+        "textbookExplanation": "能愿动词“能”在这里表示客观条件容许。",
+        "textbookJapanese": "能願動詞“能”は、ここではある客観的状況から許されることを示す。",
+        "sourceRef": "p.6"
+      },
+      {
+        "id": "grammar-5",
+        "title": "能：许可、准许",
+        "sentences": [
+          {
+            "zh": "他肚子疼，不能再喝凉茶了。",
+            "pinyin": "Tā dùzi téng, bù néng zài hē liáng chá le.",
+            "ja": "彼はおなかが痛いので、これ以上冷たいお茶を飲んではいけません。",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "请问，能在这儿吸烟吗？",
+            "pinyin": "Qǐngwèn, néng zài zhèr xī yān ma?",
+            "ja": "すみません、ここでたばこを吸ってもいいですか？",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "体調やその場のルールから、してもよいかを表します。",
+        "textbookExplanation": "“能”还可以表示情理上许可、准许。",
+        "textbookJapanese": "“能”はまた情理から許されることを示す。",
+        "sourceRef": "p.6"
+      },
+      {
+        "id": "grammar-6",
+        "title": "能：主观能力",
+        "sentences": [
+          {
+            "zh": "他一顿饭能吃30个饺子。",
+            "pinyin": "Tā yí dùn fàn néng chī sānshí ge jiǎozi.",
+            "ja": "彼は1回の食事で餃子を30個食べられます。",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他能用两只手写字。",
+            "pinyin": "Tā néng yòng liǎng zhī shǒu xiě zì.",
+            "ja": "彼は両手で字を書くことができます。",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "その人が持っている能力や、こなせる量を表します。",
+        "textbookExplanation": "“能”还可以表示主观上具有某种能力。",
+        "textbookJapanese": "“能”はまた主観的に見てある能力を持つことを表す。",
+        "sourceRef": "p.6"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "职业",
+            "pinyin": "zhíyè",
+            "ja": "職業",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "大学",
+            "pinyin": "dàxué",
+            "ja": "大学",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "理想",
+            "pinyin": "lǐxiǎng",
+            "ja": "理想的である、理想",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "形・名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "高中",
+            "pinyin": "gāozhōng",
+            "ja": "高等学校",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "当",
+            "pinyin": "dāng",
+            "ja": "従事する、担う",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "動",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "作家",
+            "pinyin": "zuòjiā",
+            "ja": "作家",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "上（学）",
+            "pinyin": "shàng (xué)",
+            "ja": "学校に通う",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "動",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "以后",
+            "pinyin": "yǐhòu",
+            "ja": "…以後、…した後で、今後",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "记者",
+            "pinyin": "jìzhě",
+            "ja": "記者",
+            "origin": "textbook",
+            "sourceRef": "p.3",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "倒",
+            "pinyin": "dào",
+            "ja": "かえって",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "副",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "合适",
+            "pinyin": "héshì",
+            "ja": "適当である、似合う",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "形",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "从来",
+            "pinyin": "cónglái",
+            "ja": "これまで",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "副",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "发现",
+            "pinyin": "fāxiàn",
+            "ja": "発見する、気付く",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "動",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "只是",
+            "pinyin": "zhǐshì",
+            "ja": "ただ、…だけだ",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "連",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "年轻",
+            "pinyin": "niánqīng",
+            "ja": "年が若い",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "形",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "经验",
+            "pinyin": "jīngyàn",
+            "ja": "経験",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "公司",
+            "pinyin": "gōngsī",
+            "ja": "会社",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "经理",
+            "pinyin": "jīnglǐ",
+            "ja": "管理職",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "医生",
+            "pinyin": "yīshēng",
+            "ja": "医者",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "记得",
+            "pinyin": "jìde",
+            "ja": "覚えている",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "動",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "法律",
+            "pinyin": "fǎlǜ",
+            "ja": "法律",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "希望",
+            "pinyin": "xīwàng",
+            "ja": "希望する",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "動・名",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-23",
+        "title": "23",
+        "sentences": [
+          {
+            "zh": "名",
+            "pinyin": "míng",
+            "ja": "量詞：人（数）に用いる",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "量",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-24",
+        "title": "24",
+        "sentences": [
+          {
+            "zh": "律师",
+            "pinyin": "lǜshī",
+            "ja": "弁護士",
+            "origin": "textbook",
+            "sourceRef": "p.4",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "wordClass": "名",
+        "meaningOrigin": "textbook"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你大学毕业了吗？在大学里你学什么专业？",
+            "pinyin": "nǐ dà xué bì yè le ma ？ zài dà xué lǐ nǐ xué shén me zhuān yè ？",
+            "ja": "大学は卒業しましたか？大学では何を専攻していますか？",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我还没大学毕业。我在大学里学法律。",
+              "pinyin": "wǒ hái méi dà xué bì yè 。 wǒ zài dà xué lǐ xué fǎ lǜ 。",
+              "ja": "まだ大学を卒業していません。大学では法律を学んでいます。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "还",
+              "pinyin": "hái",
+              "ja": "まだ、さらに"
+            },
+            {
+              "zh": "毕业",
+              "pinyin": "bìyè",
+              "ja": "卒業する"
+            },
+            {
+              "zh": "大学",
+              "pinyin": "dàxué",
+              "ja": "大学"
+            },
+            {
+              "zh": "法律",
+              "pinyin": "fǎlǜ",
+              "ja": "法律"
+            }
+          ],
+          "grammar": "卒業済みかを答え、在＋場所＋動詞で大学での専攻を述べる。",
+          "reason": "卒業済みかを答え、在＋場所＋動詞で大学での専攻を述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "你现在做什么工作？",
+            "pinyin": "nǐ xiàn zài zuò shén me gōng zuò ？",
+            "ja": "今、どんな仕事をしていますか？",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我现在是学生，还没有工作。",
+              "pinyin": "wǒ xiàn zài shì xué sheng ， hái méi yǒu gōng zuò 。",
+              "ja": "今は学生で、まだ働いていません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "学生",
+              "pinyin": "xuésheng",
+              "ja": "学生"
+            },
+            {
+              "zh": "还",
+              "pinyin": "hái",
+              "ja": "まだ、さらに"
+            },
+            {
+              "zh": "没有",
+              "pinyin": "méiyǒu",
+              "ja": "〜していない、ない"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            }
+          ],
+          "grammar": "現在の身分と仕事の有無を述べる。本人の状況に合わせて変更できる。",
+          "reason": "現在の身分と仕事の有無を述べる。本人の状況に合わせて変更できる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-3",
+        "title": "1（3）",
+        "sentences": [
+          {
+            "zh": "你最理想的职业是什么？",
+            "pinyin": "nǐ zuì lǐ xiǎng de zhí yè shì shén me ？",
+            "ja": "あなたが最も理想とする職業は何ですか？",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我最理想的职业是当老师。",
+              "pinyin": "wǒ zuì lǐ xiǎng de zhí yè shì dāng lǎo shī 。",
+              "ja": "いちばん理想とする職業は教師です。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "最",
+              "pinyin": "zuì",
+              "ja": "最も"
+            },
+            {
+              "zh": "理想",
+              "pinyin": "lǐxiǎng",
+              "ja": "理想的である、理想"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "当",
+              "pinyin": "dāng",
+              "ja": "従事する、担う"
+            },
+            {
+              "zh": "老师",
+              "pinyin": "lǎoshī",
+              "ja": "先生"
+            }
+          ],
+          "grammar": "「最理想的职业」を主題とし、是の後ろに希望職種を置く。",
+          "reason": "「最理想的职业」を主題とし、是の後ろに希望職種を置く。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-4",
+        "title": "1（4）",
+        "sentences": [
+          {
+            "zh": "你家里人都做什么工作？",
+            "pinyin": "nǐ jiā lǐ rén dōu zuò shén me gōng zuò ？",
+            "ja": "家族はそれぞれどんな仕事をしていますか？",
+            "origin": "textbook",
+            "sourceRef": "p.6",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我父亲是医生，母亲是老师。",
+              "pinyin": "wǒ fù qin shì yī shēng ， mǔ qin shì lǎo shī 。",
+              "ja": "父は医師で、母は教師です。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "家里人",
+              "pinyin": "jiālǐ rén",
+              "ja": "家族"
+            },
+            {
+              "zh": "父亲",
+              "pinyin": "fùqin",
+              "ja": "父"
+            },
+            {
+              "zh": "母亲",
+              "pinyin": "mǔqin",
+              "ja": "母"
+            },
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "老师",
+              "pinyin": "lǎoshī",
+              "ja": "先生"
+            }
+          ],
+          "grammar": "家族それぞれを主語にし、是＋職業で答える。",
+          "reason": "家族それぞれを主語にし、是＋職業で答える。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-5",
+        "title": "1（5）",
+        "sentences": [
+          {
+            "zh": "你认为经理这个职业怎么样？为什么？",
+            "pinyin": "nǐ rèn wéi jīng lǐ zhè ge zhí yè zěn me yàng ？ wèi shén me ？",
+            "ja": "管理職という職業をどう思いますか？なぜですか？",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我认为经理这个职业很忙，因为要做的工作很多。",
+              "pinyin": "wǒ rèn wéi jīng lǐ zhè ge zhí yè hěn máng ， yīn wèi yào zuò de gōng zuò hěn duō 。",
+              "ja": "管理職は忙しいと思います。するべき仕事がたくさんあるからです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "认为",
+              "pinyin": "rènwéi",
+              "ja": "〜と考える"
+            },
+            {
+              "zh": "经理",
+              "pinyin": "jīnglǐ",
+              "ja": "管理職"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "很忙",
+              "pinyin": "hěn máng",
+              "ja": "とても忙しい"
+            },
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "なぜなら"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            }
+          ],
+          "grammar": "认为で意見、因为で理由を述べる。",
+          "reason": "认为で意見、因为で理由を述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-6",
+        "title": "1（6）",
+        "sentences": [
+          {
+            "zh": "你们国家的人最羡慕什么职业？",
+            "pinyin": "nǐ men guó jiā de rén zuì xiàn mù shén me zhí yè ？",
+            "ja": "あなたの国の人は、どんな職業を最もうらやみますか？",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "有人羡慕医生，也有人羡慕律师。每个人的想法不一样。",
+              "pinyin": "yǒu rén xiàn mù yī shēng ， yě yǒu rén xiàn mù lǜ shī 。 měi gè rén de xiǎng fǎ bù yí yàng 。",
+              "ja": "医師をうらやむ人も、弁護士をうらやむ人もいます。考え方は人それぞれです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "羡慕",
+              "pinyin": "xiànmù",
+              "ja": "うらやむ"
+            },
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "律师",
+              "pinyin": "lǜshī",
+              "ja": "弁護士"
+            },
+            {
+              "zh": "不同",
+              "pinyin": "bù tóng",
+              "ja": "異なる"
+            }
+          ],
+          "grammar": "国全体について断定せず、有人……也有人……で考え方の違いを答える一例。",
+          "reason": "国全体について断定せず、有人……也有人……で考え方の違いを答える一例。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（什么）\nB：我最理想的工作是当老师。",
+            "pinyin": "A：＿＿？（ shén me ） B： wǒ zuì lǐ xiǎng de gōng zuò shì dāng lǎo shī 。",
+            "ja": "A：＿＿？（何） B：いちばん理想とする仕事は先生になることです。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿？（什么）\nB：我喜欢学汉语。",
+            "pinyin": "A：＿＿？（ shén me ） B： wǒ xǐ huan xué hàn yǔ 。",
+            "ja": "A：＿＿？（何） B：中国語を学ぶのが好きです。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你最理想的工作是什么？",
+              "pinyin": "Nǐ zuì lǐxiǎng de gōngzuò shì shénme?",
+              "ja": "あなたが最も理想とする仕事は何ですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "你喜欢学什么？",
+              "pinyin": "Nǐ xǐhuan xué shénme?",
+              "ja": "何を学ぶのが好きですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            },
+            {
+              "zh": "理想",
+              "pinyin": "lǐxiǎng",
+              "ja": "理想的である、理想"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "学习",
+              "pinyin": "xuéxí",
+              "ja": "学習する"
+            }
+          ],
+          "grammar": "什么で職業や学習対象を尋ねる。是の後ろに何を置くか、学の目的語が何かを答えから判断する。",
+          "reason": "什么で職業や学習対象を尋ねる。是の後ろに何を置くか、学の目的語が何かを答えから判断する。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（什么）\nB：我最喜欢医生这个职业。",
+            "pinyin": "A：＿＿？（ shén me ） B： wǒ zuì xǐ huan yī shēng zhè ge zhí yè 。",
+            "ja": "A：＿＿？（何） B：医師という職業がいちばん好きです。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你最喜欢什么职业？",
+              "pinyin": "nǐ zuì xǐ huan shén me zhí yè ？",
+              "ja": "どんな職業がいちばん好きですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            },
+            {
+              "zh": "最",
+              "pinyin": "zuì",
+              "ja": "最も"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            }
+          ],
+          "grammar": "什么职业で職業の種類を聞く。",
+          "reason": "什么职业で職業の種類を聞く。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-3",
+        "title": "2（3）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（什么）\nB：我的朋友是北京饭店的经理。",
+            "pinyin": "A：＿＿？（ shén me ） B： wǒ de péng you shì běi jīng fàn diàn de jīng lǐ 。",
+            "ja": "A：＿＿？（何） B：友人は北京飯店の管理職です。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你的朋友做什么工作？",
+              "pinyin": "nǐ de péng you zuò shén me gōng zuò ？",
+              "ja": "あなたの友人はどんな仕事をしていますか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "朋友",
+              "pinyin": "péngyou",
+              "ja": "友人"
+            },
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "北京饭店",
+              "pinyin": "Běijīng Fàndiàn",
+              "ja": "北京飯店"
+            },
+            {
+              "zh": "经理",
+              "pinyin": "jīnglǐ",
+              "ja": "管理職"
+            }
+          ],
+          "grammar": "做什么工作で仕事の内容や職業を聞く。",
+          "reason": "做什么工作で仕事の内容や職業を聞く。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-4",
+        "title": "2（4）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（什么）\nB：他希望大学毕业以后能当一名记者。",
+            "pinyin": "A：＿＿？（ shén me ） B： tā xī wàng dà xué bì yè yǐ hòu néng dāng yì míng jì zhě 。",
+            "ja": "A：＿＿？（何） B：彼は大学卒業後、記者になることを希望しています。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他希望大学毕业以后能当什么？",
+              "pinyin": "tā xī wàng dà xué bì yè yǐ hòu néng dāng shén me ？",
+              "ja": "彼は大学卒業後、何になることを希望していますか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "希望",
+              "pinyin": "xīwàng",
+              "ja": "希望する"
+            },
+            {
+              "zh": "毕业以后",
+              "pinyin": "bìyè yǐhòu",
+              "ja": "卒業後"
+            },
+            {
+              "zh": "能",
+              "pinyin": "néng",
+              "ja": "できる・してよい"
+            },
+            {
+              "zh": "当",
+              "pinyin": "dāng",
+              "ja": "従事する、担う"
+            },
+            {
+              "zh": "记者",
+              "pinyin": "jìzhě",
+              "ja": "記者"
+            },
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            }
+          ],
+          "grammar": "答えの一名记者を什么に置き換えて尋ねる。",
+          "reason": "答えの一名记者を什么に置き換えて尋ねる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-5",
+        "title": "2（5）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（多长）\nB：我每天学六个小时的汉语。＿＿？（呢）\nA：我也学习六个小时。",
+            "pinyin": "A：＿＿？（ duō zhǎng ） B： wǒ měi tiān xué liù gè xiǎo shí de hàn yǔ 。＿＿？（ ne ） A： wǒ yě xué xí liù gè xiǎo shí 。",
+            "ja": "A：＿＿？（どれくらい） B：毎日中国語を6時間勉強しています。＿＿？（呢） A：私も6時間です。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你每天学多长时间的汉语？\nB：我每天学六个小时的汉语。你呢？\nA：我也学习六个小时。",
+              "pinyin": "A： nǐ měi tiān xué duō cháng shí jiān de hàn yǔ ？ B： wǒ měi tiān xué liù gè xiǎo shí de hàn yǔ 。 nǐ ne ？ A： wǒ yě xué xí liù gè xiǎo shí 。",
+              "ja": "A：毎日どれくらい中国語を勉強しますか？ B：毎日6時間です。あなたは？ A：私も6時間です。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "每天",
+              "pinyin": "měi tiān",
+              "ja": "毎日"
+            },
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どれくらいの時間"
+            },
+            {
+              "zh": "汉语",
+              "pinyin": "Hànyǔ",
+              "ja": "中国語"
+            },
+            {
+              "zh": "六个小时",
+              "pinyin": "liù ge xiǎoshí",
+              "ja": "6時間"
+            },
+            {
+              "zh": "你",
+              "pinyin": "nǐ",
+              "ja": "あなた"
+            },
+            {
+              "zh": "呢",
+              "pinyin": "ne",
+              "ja": "話題を受けて問い返す助詞"
+            }
+          ],
+          "grammar": "多长时间で時間の長さを聞き、你呢で同じ質問を相手に返す。",
+          "reason": "多长时间で時間の長さを聞き、你呢で同じ質問を相手に返す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-6",
+        "title": "2（6）",
+        "sentences": [
+          {
+            "zh": "A：你大学毕业了吗？\nB：快了。＿＿？（呢）\nA：我刚一年级。",
+            "pinyin": "A： nǐ dà xué bì yè le ma ？ B： kuài le 。＿＿？（ ne ） A： wǒ gāng yì nián jí 。",
+            "ja": "A：大学は卒業しましたか？ B：もうすぐです。＿＿？（呢） A：まだ1年生になったばかりです。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你呢？",
+              "pinyin": "nǐ ne ？",
+              "ja": "あなたはどうですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "你",
+              "pinyin": "nǐ",
+              "ja": "あなた"
+            },
+            {
+              "zh": "呢",
+              "pinyin": "ne",
+              "ja": "話題を受けて問い返す助詞"
+            },
+            {
+              "zh": "毕业",
+              "pinyin": "bìyè",
+              "ja": "卒業する"
+            },
+            {
+              "zh": "快",
+              "pinyin": "kuài",
+              "ja": "もうすぐ、速い"
+            },
+            {
+              "zh": "刚",
+              "pinyin": "gāng",
+              "ja": "ちょうど、〜したばかり"
+            }
+          ],
+          "grammar": "直前の卒業・学年という話題を、你呢で相手に返す。",
+          "reason": "直前の卒業・学年という話題を、你呢で相手に返す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-7",
+        "title": "2（7）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（呢）\nB：小王去食堂了。",
+            "pinyin": "A：＿＿？（ ne ） B： xiǎo wáng qù shí táng le 。",
+            "ja": "A：＿＿？（呢） B：王さんは食堂へ行きました。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "小王呢？",
+              "pinyin": "xiǎo wáng ne ？",
+              "ja": "王さんはどこですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "小王",
+              "pinyin": "Xiǎo Wáng",
+              "ja": "王さん"
+            },
+            {
+              "zh": "呢",
+              "pinyin": "ne",
+              "ja": "話題を受けて問い返す助詞"
+            },
+            {
+              "zh": "食堂",
+              "pinyin": "shítáng",
+              "ja": "食堂"
+            },
+            {
+              "zh": "了",
+              "pinyin": "le",
+              "ja": "変化・完了を表す助詞"
+            }
+          ],
+          "grammar": "人を示す語＋呢で、その人の所在を尋ねる。",
+          "reason": "人を示す語＋呢で、その人の所在を尋ねる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-8",
+        "title": "2（8）",
+        "sentences": [
+          {
+            "zh": "A：＿＿？（呢）\nB：对不起，你的笔在我这儿。",
+            "pinyin": "A：＿＿？（ ne ） B： duì bù qǐ ， nǐ de bǐ zài wǒ zhè ér 。",
+            "ja": "A：＿＿？（呢） B：すみません、あなたのペンは私のところにあります。",
+            "origin": "textbook",
+            "sourceRef": "p.7",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我的笔呢？",
+              "pinyin": "wǒ de bǐ ne ？",
+              "ja": "私のペンはどこですか？",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "我",
+              "pinyin": "wǒ",
+              "ja": "私"
+            },
+            {
+              "zh": "的",
+              "pinyin": "de",
+              "ja": "所有・修飾を表す"
+            },
+            {
+              "zh": "笔",
+              "pinyin": "bǐ",
+              "ja": "ペン"
+            },
+            {
+              "zh": "呢",
+              "pinyin": "ne",
+              "ja": "話題を受けて問い返す助詞"
+            },
+            {
+              "zh": "这儿",
+              "pinyin": "zhèr",
+              "ja": "ここ"
+            }
+          ],
+          "grammar": "物を示す語＋呢で、その物の所在を尋ねる。",
+          "reason": "物を示す語＋呢で、その物の所在を尋ねる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "飞机一会儿就起飞了。",
+            "pinyin": "fēi jī yí huìr jiù qǐ fēi le 。",
+            "ja": "飛行機はもう少しすると離陸します。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「快／就要……了」に書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "飞机快起飞了。",
+              "pinyin": "fēi jī kuài qǐ fēi le 。",
+              "ja": "飛行機はもうすぐ離陸します。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "快",
+              "pinyin": "kuài",
+              "ja": "もうすぐ、速い"
+            },
+            {
+              "zh": "起飞",
+              "pinyin": "qǐfēi",
+              "ja": "離陸する"
+            }
+          ],
+          "grammar": "快＋動詞＋了で、離陸が近いことを述べる。",
+          "reason": "快＋動詞＋了で、離陸が近いことを述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-2",
+        "title": "3（2）",
+        "sentences": [
+          {
+            "zh": "下星期，我朋友来北京。",
+            "pinyin": "xià xīng qī ， wǒ péng you lái běi jīng 。",
+            "ja": "来週、友人が北京に来ます。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「快／就要……了」に書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "下星期，我朋友就要来北京了。",
+              "pinyin": "xià xīng qī ， wǒ péng you jiù yào lái běi jīng le 。",
+              "ja": "来週、友人が北京に来ることになっています。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "下星期",
+              "pinyin": "xià xīngqī",
+              "ja": "来週"
+            },
+            {
+              "zh": "朋友",
+              "pinyin": "péngyou",
+              "ja": "友人"
+            },
+            {
+              "zh": "北京",
+              "pinyin": "Běijīng",
+              "ja": "北京"
+            },
+            {
+              "zh": "就要",
+              "pinyin": "jiù yào",
+              "ja": "もうすぐ〜する"
+            }
+          ],
+          "grammar": "具体的な時間の下星期を残すため、快ではなく就要……了を用いる。",
+          "reason": "具体的な時間の下星期を残すため、快ではなく就要……了を用いる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-3",
+        "title": "3（3）",
+        "sentences": [
+          {
+            "zh": "快走吧，一会儿食堂没饭了。",
+            "pinyin": "kuài zǒu ba ， yí huìr shí táng méi fàn le 。",
+            "ja": "早く行きましょう。もう少しすると食堂の食事がなくなります。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「快／就要……了」に書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "快走吧，食堂快没饭了。",
+              "pinyin": "kuài zǒu ba ， shí táng kuài méi fàn le 。",
+              "ja": "早く行きましょう。食堂はもうすぐ食事がなくなります。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "快",
+              "pinyin": "kuài",
+              "ja": "もうすぐ、速い"
+            },
+            {
+              "zh": "食堂",
+              "pinyin": "shítáng",
+              "ja": "食堂"
+            },
+            {
+              "zh": "没饭了",
+              "pinyin": "méi fàn le",
+              "ja": "食事がなくなった"
+            }
+          ],
+          "grammar": "後半の「まもなく〜になる」を快……了にする。前半の快は「早く」。",
+          "reason": "後半の「まもなく〜になる」を快……了にする。前半の快は「早く」。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-4",
+        "title": "3（4）",
+        "sentences": [
+          {
+            "zh": "医生说，他的病这几天就会好。",
+            "pinyin": "yī shēng shuō ， tā de bìng zhè jǐ tiān jiù huì hǎo 。",
+            "ja": "医者は、彼の病気は数日のうちに治るだろうと言いました。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「快／就要……了」に書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "医生说，他的病快好了。",
+              "pinyin": "yī shēng shuō ， tā de bìng kuài hǎo le 。",
+              "ja": "医者は、彼の病気はもうすぐ治ると言いました。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "病",
+              "pinyin": "bìng",
+              "ja": "病気"
+            },
+            {
+              "zh": "快",
+              "pinyin": "kuài",
+              "ja": "もうすぐ、速い"
+            },
+            {
+              "zh": "好",
+              "pinyin": "hǎo",
+              "ja": "よい、治る"
+            }
+          ],
+          "grammar": "見本と同じく、時間が近いことを快……了で述べる。",
+          "reason": "見本と同じく、時間が近いことを快……了で述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-5",
+        "title": "3（5）",
+        "sentences": [
+          {
+            "zh": "我以前不喜欢这个职业，现在也不喜欢。",
+            "pinyin": "wǒ yǐ qián bù xǐ huan zhè ge zhí yè ， xiàn zài yě bù xǐ huan 。",
+            "ja": "以前この職業が好きではなく、今も好きではありません。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「从来」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我从来不喜欢这个职业。",
+              "pinyin": "wǒ cóng lái bù xǐ huan zhè ge zhí yè 。",
+              "ja": "私はこれまでずっとこの職業が好きではありません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "我",
+              "pinyin": "wǒ",
+              "ja": "私"
+            },
+            {
+              "zh": "从来",
+              "pinyin": "cónglái",
+              "ja": "これまで"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            }
+          ],
+          "grammar": "以前から現在まで一貫した否定を从来不でまとめる。",
+          "reason": "以前から現在まで一貫した否定を从来不でまとめる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-6",
+        "title": "3（6）",
+        "sentences": [
+          {
+            "zh": "他每天都不锻炼，所以身体不太好。",
+            "pinyin": "tā měi tiān dōu bú duàn liàn ， suǒ yǐ shēn tǐ bú tài hǎo 。",
+            "ja": "彼は毎日運動をしないので、体の調子があまりよくありません。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「从来」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他从来不锻炼，所以身体不太好。",
+              "pinyin": "tā cóng lái bú duàn liàn ， suǒ yǐ shēn tǐ bú tài hǎo 。",
+              "ja": "彼はまったく運動しないので、体の調子があまりよくありません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从来",
+              "pinyin": "cónglái",
+              "ja": "これまで"
+            },
+            {
+              "zh": "锻炼",
+              "pinyin": "duànliàn",
+              "ja": "体を鍛える"
+            },
+            {
+              "zh": "身体",
+              "pinyin": "shēntǐ",
+              "ja": "体、健康状態"
+            },
+            {
+              "zh": "不太好",
+              "pinyin": "bú tài hǎo",
+              "ja": "あまりよくない"
+            }
+          ],
+          "grammar": "繰り返しの習慣がないことを从来不＋動詞で表す。",
+          "reason": "繰り返しの習慣がないことを从来不＋動詞で表す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-7",
+        "title": "3（7）",
+        "sentences": [
+          {
+            "zh": "他从小时候到现在都不喜欢吃肉。",
+            "pinyin": "tā cóng xiǎo shí hou dào xiàn zài dōu bù xǐ huan chī ròu 。",
+            "ja": "彼は幼い頃から今までずっと肉を食べるのが好きではありません。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「从来」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他从来不喜欢吃肉。",
+              "pinyin": "tā cóng lái bù xǐ huan chī ròu 。",
+              "ja": "彼はこれまでずっと肉を食べるのが好きではありません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从来",
+              "pinyin": "cónglái",
+              "ja": "これまで"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "吃肉",
+              "pinyin": "chī ròu",
+              "ja": "肉を食べる"
+            }
+          ],
+          "grammar": "从来不で長期間一貫した否定を表す。",
+          "reason": "从来不で長期間一貫した否定を表す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-8",
+        "title": "3（8）",
+        "sentences": [
+          {
+            "zh": "晚上他总是不看电视，因为太忙了。",
+            "pinyin": "wǎn shang tā zǒng shì bú kàn diàn shì ， yīn wèi tài máng le 。",
+            "ja": "夜、彼はいつもテレビを見ません。忙しすぎるからです。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「从来」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "晚上他从来不看电视，因为太忙了。",
+              "pinyin": "wǎn shang tā cóng lái bú kàn diàn shì ， yīn wèi tài máng le 。",
+              "ja": "夜、彼はまったくテレビを見ません。忙しすぎるからです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "晚上",
+              "pinyin": "wǎnshang",
+              "ja": "夜"
+            },
+            {
+              "zh": "从来",
+              "pinyin": "cónglái",
+              "ja": "これまで"
+            },
+            {
+              "zh": "看电视",
+              "pinyin": "kàn diànshì",
+              "ja": "テレビを見る"
+            },
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "なぜなら"
+            },
+            {
+              "zh": "太忙",
+              "pinyin": "tài máng",
+              "ja": "忙しすぎる"
+            }
+          ],
+          "grammar": "いつも行わない習慣を从来不で表し、理由は保持する。",
+          "reason": "いつも行わない習慣を从来不で表し、理由は保持する。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-9",
+        "title": "3（9）",
+        "sentences": [
+          {
+            "zh": "王老师前几年身体不太好，可是这几年好多了。",
+            "pinyin": "wáng lǎo shī qián jǐ nián shēn tǐ bú tài hǎo ， kě shì zhè jǐ nián hǎo duō le 。",
+            "ja": "王先生は数年前は体の調子があまりよくありませんでしたが、ここ数年はずっとよくなりました。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「倒」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "王老师前几年身体不太好，这几年倒好多了。",
+              "pinyin": "wáng lǎo shī qián jǐ nián shēn tǐ bú tài hǎo ， zhè jǐ nián dào hǎo duō le 。",
+              "ja": "王先生は数年前は体の調子がよくありませんでしたが、ここ数年はかえってずっとよくなりました。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "前几年",
+              "pinyin": "qián jǐ nián",
+              "ja": "数年前"
+            },
+            {
+              "zh": "身体",
+              "pinyin": "shēntǐ",
+              "ja": "体、健康状態"
+            },
+            {
+              "zh": "这几年",
+              "pinyin": "zhè jǐ nián",
+              "ja": "ここ数年"
+            },
+            {
+              "zh": "倒",
+              "pinyin": "dào",
+              "ja": "かえって"
+            },
+            {
+              "zh": "好多了",
+              "pinyin": "hǎo duō le",
+              "ja": "ずっとよくなった"
+            }
+          ],
+          "grammar": "可是に相当する対照を、後半の述語の前の倒で表す。",
+          "reason": "可是に相当する対照を、後半の述語の前の倒で表す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-10",
+        "title": "3（10）",
+        "sentences": [
+          {
+            "zh": "这件衣服太贵了，不过挺漂亮。",
+            "pinyin": "zhè jiàn yī fu tài guì le ， bú guò tǐng piào liang 。",
+            "ja": "この服は高すぎますが、なかなかきれいです。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「倒」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这件衣服太贵了，倒挺漂亮。",
+              "pinyin": "zhè jiàn yī fu tài guì le ， dào tǐng piào liang 。",
+              "ja": "この服は高すぎますが、きれいなことはきれいです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "衣服",
+              "pinyin": "yīfu",
+              "ja": "服"
+            },
+            {
+              "zh": "太贵",
+              "pinyin": "tài guì",
+              "ja": "高すぎる"
+            },
+            {
+              "zh": "倒",
+              "pinyin": "dào",
+              "ja": "かえって"
+            },
+            {
+              "zh": "挺漂亮",
+              "pinyin": "tǐng piàoliang",
+              "ja": "なかなかきれい"
+            }
+          ],
+          "grammar": "予想と異なる評価を倒で表す。倒は形容詞を含む述語の前。",
+          "reason": "予想と異なる評価を倒で表す。倒は形容詞を含む述語の前。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-11",
+        "title": "3（11）",
+        "sentences": [
+          {
+            "zh": "他年龄不大，可是看的书不少。",
+            "pinyin": "tā nián líng bú dà ， kě shì kàn de shū bù shǎo 。",
+            "ja": "彼は若いですが、読んだ本は少なくありません。",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「倒」を使って書き換える。",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他年龄不大，看的书倒不少。",
+              "pinyin": "tā nián líng bú dà ， kàn de shū dào bù shǎo 。",
+              "ja": "彼は若いですが、読んだ本は意外に多いです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "年龄",
+              "pinyin": "niánlíng",
+              "ja": "年齢"
+            },
+            {
+              "zh": "看的书",
+              "pinyin": "kàn de shū",
+              "ja": "読んだ本"
+            },
+            {
+              "zh": "倒",
+              "pinyin": "dào",
+              "ja": "かえって"
+            },
+            {
+              "zh": "不少",
+              "pinyin": "bù shǎo",
+              "ja": "少なくない"
+            }
+          ],
+          "grammar": "主語の看的书の後、述語の不少の前に倒を置く。",
+          "reason": "主語の看的书の後、述語の不少の前に倒を置く。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "＿＿，我还没见过他。（以后）",
+            "pinyin": "＿＿， wǒ hái méi jiàn guò tā 。（ yǐ hòu ）",
+            "ja": "＿＿、まだ彼に会っていません。（〜した後）",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "来北京以后，我还没见过他。",
+              "pinyin": "lái běi jīng yǐ hòu ， wǒ hái méi jiàn guò tā 。",
+              "ja": "北京に来てから、まだ彼に会っていません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "来北京",
+              "pinyin": "lái Běijīng",
+              "ja": "北京へ来る"
+            },
+            {
+              "zh": "以后",
+              "pinyin": "yǐhòu",
+              "ja": "…以後、…した後で、今後"
+            },
+            {
+              "zh": "还",
+              "pinyin": "hái",
+              "ja": "まだ、さらに"
+            },
+            {
+              "zh": "见过",
+              "pinyin": "jiàn guo",
+              "ja": "会ったことがある"
+            }
+          ],
+          "grammar": "動詞句＋以后を文頭の時間表現にする。",
+          "reason": "動詞句＋以后を文頭の時間表現にする。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "＿＿，格林开始学汉语。（以后）",
+            "pinyin": "＿＿， gé lín kāi shǐ xué hàn yǔ 。（ yǐ hòu ）",
+            "ja": "＿＿、グリーンさんは中国語を学び始めました。（〜した後）",
+            "origin": "textbook",
+            "sourceRef": "p.8",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "来中国以后，格林开始学汉语。",
+              "pinyin": "lái zhōng guó yǐ hòu ， gé lín kāi shǐ xué hàn yǔ 。",
+              "ja": "中国に来てから、グリーンさんは中国語を学び始めました。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "来中国",
+              "pinyin": "lái Zhōngguó",
+              "ja": "中国へ来る"
+            },
+            {
+              "zh": "以后",
+              "pinyin": "yǐhòu",
+              "ja": "…以後、…した後で、今後"
+            },
+            {
+              "zh": "格林",
+              "pinyin": "Gélín",
+              "ja": "グリーン（人名）"
+            },
+            {
+              "zh": "开始",
+              "pinyin": "kāishǐ",
+              "ja": "始める"
+            },
+            {
+              "zh": "汉语",
+              "pinyin": "Hànyǔ",
+              "ja": "中国語"
+            }
+          ],
+          "grammar": "以后の前に基準となる出来事を置く。",
+          "reason": "以后の前に基準となる出来事を置く。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-3",
+        "title": "4（3）",
+        "sentences": [
+          {
+            "zh": "这件衣服不大也不小，＿＿。（合适）",
+            "pinyin": "zhè jiàn yī fu bú dà yě bù xiǎo ，＿＿。（ hé shì ）",
+            "ja": "この服は大きくも小さくもなく、＿＿。（ちょうどよい）",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这件衣服不大也不小，很合适。",
+              "pinyin": "zhè jiàn yī fu bú dà yě bù xiǎo ， hěn hé shì 。",
+              "ja": "この服は大きくも小さくもなく、ちょうどよいです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "这件衣服",
+              "pinyin": "zhè jiàn yīfu",
+              "ja": "この服"
+            },
+            {
+              "zh": "合适",
+              "pinyin": "héshì",
+              "ja": "適当である、似合う"
+            }
+          ],
+          "grammar": "大きくも小さくもない評価を很合适で受ける。",
+          "reason": "大きくも小さくもない評価を很合适で受ける。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-4",
+        "title": "4（4）",
+        "sentences": [
+          {
+            "zh": "她刚二十岁，＿＿。（年轻）",
+            "pinyin": "tā gāng èr shí suì ，＿＿。（ nián qīng ）",
+            "ja": "彼女はまだ20歳になったばかりで、＿＿。（若い）",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "她刚二十岁，很年轻。",
+              "pinyin": "tā gāng èr shí suì ， hěn nián qīng 。",
+              "ja": "彼女は20歳になったばかりで、とても若いです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "她",
+              "pinyin": "tā",
+              "ja": "彼女"
+            },
+            {
+              "zh": "刚",
+              "pinyin": "gāng",
+              "ja": "ちょうど、〜したばかり"
+            },
+            {
+              "zh": "二十岁",
+              "pinyin": "èrshí suì",
+              "ja": "20歳"
+            },
+            {
+              "zh": "年轻",
+              "pinyin": "niánqīng",
+              "ja": "年が若い"
+            }
+          ],
+          "grammar": "年齢からの評価を形容詞の年轻で述べる。",
+          "reason": "年齢からの評価を形容詞の年轻で述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-5",
+        "title": "4（5）",
+        "sentences": [
+          {
+            "zh": "我知道这本书的名字，＿＿。（只是）",
+            "pinyin": "wǒ zhī dào zhè běn shū de míng zi ，＿＿。（ zhǐ shì ）",
+            "ja": "この本の名前は知っていますが、＿＿。（ただ）",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我知道这本书的名字，只是没看过。",
+              "pinyin": "wǒ zhī dào zhè běn shū de míng zi ， zhǐ shì méi kàn guò 。",
+              "ja": "この本の名前は知っていますが、読んだことはありません。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "书",
+              "pinyin": "shū",
+              "ja": "本"
+            },
+            {
+              "zh": "名字",
+              "pinyin": "míngzi",
+              "ja": "名前"
+            },
+            {
+              "zh": "只是",
+              "pinyin": "zhǐshì",
+              "ja": "ただ、…だけだ"
+            },
+            {
+              "zh": "没看过",
+              "pinyin": "méi kàn guo",
+              "ja": "読んだことがない"
+            }
+          ],
+          "grammar": "前の内容を認めたうえで、只是で留保を加える。",
+          "reason": "前の内容を認めたうえで、只是で留保を加える。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-6",
+        "title": "4（6）",
+        "sentences": [
+          {
+            "zh": "医生这个职业不错，＿＿。（只是）",
+            "pinyin": "yī shēng zhè ge zhí yè bú cuò ，＿＿。（ zhǐ shì ）",
+            "ja": "医師という職業はよいですが、＿＿。（ただ）",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "医生这个职业不错，只是工作很忙。",
+              "pinyin": "yī shēng zhè ge zhí yè bú cuò ， zhǐ shì gōng zuò hěn máng 。",
+              "ja": "医師という職業はよいですが、ただ仕事はとても忙しいです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "只是",
+              "pinyin": "zhǐshì",
+              "ja": "ただ、…だけだ"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "很忙",
+              "pinyin": "hěn máng",
+              "ja": "とても忙しい"
+            }
+          ],
+          "grammar": "よい評価に対して、只是で注意点を添える。",
+          "reason": "よい評価に対して、只是で注意点を添える。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "我＿＿你不吃辣的，还＿＿不吸烟、不喝酒。",
+            "pinyin": "wǒ ＿＿ nǐ bù chī là de ， hái ＿＿ bù xī yān 、 bù hē jiǔ 。",
+            "ja": "あなたは辛いものを食べず、また＿＿たばこも吸わず、酒も飲まないと＿＿。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我记得你不吃辣的，还从来不吸烟、不喝酒。",
+              "pinyin": "wǒ jì de nǐ bù chī là de ， hái cóng lái bù xī yān 、 bù hē jiǔ 。",
+              "ja": "あなたは辛いものを食べず、またこれまでたばこも吸わず、酒も飲まないと覚えています。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "记得",
+              "pinyin": "jìde",
+              "ja": "覚えている"
+            },
+            {
+              "zh": "从来",
+              "pinyin": "cónglái",
+              "ja": "これまで"
+            },
+            {
+              "zh": "不吃辣的",
+              "pinyin": "bù chī là de",
+              "ja": "辛いものを食べない"
+            },
+            {
+              "zh": "不吸烟",
+              "pinyin": "bù xī yān",
+              "ja": "たばこを吸わない"
+            },
+            {
+              "zh": "不喝酒",
+              "pinyin": "bù hē jiǔ",
+              "ja": "酒を飲まない"
+            }
+          ],
+          "grammar": "記憶は记得、これまで一度もない習慣は从来不で述べる。",
+          "reason": "記憶は记得、これまで一度もない習慣は从来不で述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "大学毕业以后，他＿＿做自己＿＿的工作。",
+            "pinyin": "dà xué bì yè yǐ hòu ， tā ＿＿ zuò zì jǐ ＿＿ de gōng zuò 。",
+            "ja": "大学卒業後、彼は自分の＿＿とする仕事をしたいと＿＿います。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "大学毕业以后，他希望做自己理想的工作。",
+              "pinyin": "dà xué bì yè yǐ hòu ， tā xī wàng zuò zì jǐ lǐ xiǎng de gōng zuò 。",
+              "ja": "大学卒業後、彼は自分の理想とする仕事をしたいと思っています。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "毕业以后",
+              "pinyin": "bìyè yǐhòu",
+              "ja": "卒業後"
+            },
+            {
+              "zh": "希望",
+              "pinyin": "xīwàng",
+              "ja": "希望する"
+            },
+            {
+              "zh": "自己",
+              "pinyin": "zìjǐ",
+              "ja": "自分"
+            },
+            {
+              "zh": "理想",
+              "pinyin": "lǐxiǎng",
+              "ja": "理想的である、理想"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            }
+          ],
+          "grammar": "希望は動詞、理想的は仕事を修飾する表現。",
+          "reason": "希望は動詞、理想的は仕事を修飾する表現。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "他吃得不多，＿＿很有力气。",
+            "pinyin": "tā chī de bù duō ，＿＿ hěn yǒu lì qi 。",
+            "ja": "彼は多く食べませんが、＿＿とても力があります。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他吃得不多，倒很有力气。",
+              "pinyin": "tā chī de bù duō ， dào hěn yǒu lì qi 。",
+              "ja": "彼はあまり食べませんが、意外に力があります。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "倒",
+              "pinyin": "dào",
+              "ja": "かえって"
+            },
+            {
+              "zh": "力气",
+              "pinyin": "lìqi",
+              "ja": "力"
+            }
+          ],
+          "grammar": "前半の予想と違う後半を倒で示す。",
+          "reason": "前半の予想と違う後半を倒で示す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "去年我见到他的时候，他在美国，从那＿＿就去法国了。",
+            "pinyin": "qù nián wǒ jiàn dào tā de shí hou ， tā zài měi guó ， cóng nà ＿＿ jiù qù fǎ guó le 。",
+            "ja": "去年会った時、彼はアメリカにいて、それ＿＿フランスへ行きました。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "去年我见到他的时候，他在美国，从那以后就去法国了。",
+              "pinyin": "qù nián wǒ jiàn dào tā de shí hou ， tā zài měi guó ， cóng nà yǐ hòu jiù qù fǎ guó le 。",
+              "ja": "去年会った時、彼はアメリカにいて、それ以後フランスへ行きました。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "去年",
+              "pinyin": "qùnián",
+              "ja": "去年"
+            },
+            {
+              "zh": "美国",
+              "pinyin": "Měiguó",
+              "ja": "アメリカ"
+            },
+            {
+              "zh": "以后",
+              "pinyin": "yǐhòu",
+              "ja": "…以後、…した後で、今後"
+            },
+            {
+              "zh": "法国",
+              "pinyin": "Fǎguó",
+              "ja": "フランス"
+            }
+          ],
+          "grammar": "从那以后で「それ以後」という時間の起点を示す。",
+          "reason": "从那以后で「それ以後」という時間の起点を示す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "很多人都＿＿他的职业。",
+            "pinyin": "hěn duō rén dōu ＿＿ tā de zhí yè 。",
+            "ja": "多くの人が彼の職業を＿＿。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "很多人都羡慕他的职业。",
+              "pinyin": "hěn duō rén dōu xiàn mù tā de zhí yè 。",
+              "ja": "多くの人が彼の職業をうらやんでいます。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "羡慕",
+              "pinyin": "xiànmù",
+              "ja": "うらやむ"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            }
+          ],
+          "grammar": "羡慕＋対象で「対象をうらやむ」。",
+          "reason": "羡慕＋対象で「対象をうらやむ」。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "他很想＿＿一个大公司的经理。",
+            "pinyin": "tā hěn xiǎng ＿＿ yí ge dà gōng sī de jīng lǐ 。",
+            "ja": "彼は大企業の管理職に＿＿たいと思っています。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他很想当一个大公司的经理。",
+              "pinyin": "tā hěn xiǎng dāng yí ge dà gōng sī de jīng lǐ 。",
+              "ja": "彼は大企業の管理職になりたいと思っています。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "当",
+              "pinyin": "dāng",
+              "ja": "従事する、担う"
+            },
+            {
+              "zh": "大公司",
+              "pinyin": "dà gōngsī",
+              "ja": "大企業"
+            },
+            {
+              "zh": "经理",
+              "pinyin": "jīnglǐ",
+              "ja": "管理職"
+            }
+          ],
+          "grammar": "職業・役職に就くことは当で表す。",
+          "reason": "職業・役職に就くことは当で表す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-7",
+        "title": "5（7）",
+        "sentences": [
+          {
+            "zh": "去那个地方旅游不错，＿＿远了点儿。",
+            "pinyin": "qù nà ge dì fang lǚ yóu bú cuò ，＿＿ yuǎn le diǎnr 。",
+            "ja": "その場所へ旅行するのはよいですが、＿＿少し遠すぎます。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "去那个地方旅游不错，只是远了点儿。",
+              "pinyin": "qù nà ge dì fang lǚ yóu bú cuò ， zhǐ shì yuǎn le diǎnr 。",
+              "ja": "その場所への旅行はよいですが、ただ少し遠いです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "旅游",
+              "pinyin": "lǚyóu",
+              "ja": "旅行する"
+            },
+            {
+              "zh": "只是",
+              "pinyin": "zhǐshì",
+              "ja": "ただ、…だけだ"
+            },
+            {
+              "zh": "远了点儿",
+              "pinyin": "yuǎn le diǎnr",
+              "ja": "少し遠すぎる"
+            }
+          ],
+          "grammar": "只是で肯定的な評価に留保を加える。",
+          "reason": "只是で肯定的な評価に留保を加える。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-8",
+        "title": "5（8）",
+        "sentences": [
+          {
+            "zh": "别出去了，＿＿下雨＿＿。",
+            "pinyin": "bié chū qù le ，＿＿ xià yǔ ＿＿。",
+            "ja": "出かけないで、＿＿雨が降り＿＿。",
+            "origin": "textbook",
+            "sourceRef": "p.9",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "别出去了，快下雨了。",
+              "pinyin": "bié chū qù le ， kuài xià yǔ le 。",
+              "ja": "出かけないで。もうすぐ雨が降ります。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "快",
+              "pinyin": "kuài",
+              "ja": "もうすぐ、速い"
+            },
+            {
+              "zh": "下雨",
+              "pinyin": "xià yǔ",
+              "ja": "雨が降る"
+            },
+            {
+              "zh": "了",
+              "pinyin": "le",
+              "ja": "変化・完了を表す助詞"
+            }
+          ],
+          "grammar": "快……了の形で、雨が降り出すのが近いことを示す。",
+          "reason": "快……了の形で、雨が降り出すのが近いことを示す。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-1",
+        "title": "6（1）",
+        "sentences": [
+          {
+            "zh": "说一说医生这个职业。",
+            "pinyin": "shuō yī shuō yī shēng zhè ge zhí yè 。",
+            "ja": "医師という職業について話しなさい。",
+            "origin": "textbook",
+            "sourceRef": "p.10",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你喜欢医生这个职业吗？\nB：喜欢。医生能帮助病人，我很羡慕他们。",
+              "pinyin": "A： nǐ xǐ huan yī shēng zhè ge zhí yè ma ？ B： xǐ huan 。 yī shēng néng bāng zhù bìng rén ， wǒ hěn xiàn mù tā men 。",
+              "ja": "A：医師という職業は好きですか？ B：はい。医師は患者を助けられるので、とてもうらやましく思います。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "能",
+              "pinyin": "néng",
+              "ja": "できる・してよい"
+            },
+            {
+              "zh": "帮助",
+              "pinyin": "bāngzhù",
+              "ja": "助ける"
+            },
+            {
+              "zh": "病人",
+              "pinyin": "bìngrén",
+              "ja": "患者"
+            },
+            {
+              "zh": "羡慕",
+              "pinyin": "xiànmù",
+              "ja": "うらやむ"
+            }
+          ],
+          "grammar": "職業への感想を述べ、能＋動詞で役割を説明する。",
+          "reason": "職業への感想を述べ、能＋動詞で役割を説明する。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-2",
+        "title": "6（2）",
+        "sentences": [
+          {
+            "zh": "你希望自己能做什么工作？",
+            "pinyin": "nǐ xī wàng zì jǐ néng zuò shén me gōng zuò ？",
+            "ja": "自分はどんな仕事をしたいと思いますか？",
+            "origin": "textbook",
+            "sourceRef": "p.10",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你希望自己能做什么工作？\nB：我希望以后能当一名记者。",
+              "pinyin": "A： nǐ xī wàng zì jǐ néng zuò shén me gōng zuò ？ B： wǒ xī wàng yǐ hòu néng dāng yì míng jì zhě 。",
+              "ja": "A：将来どんな仕事をしたいですか？ B：将来は記者になりたいです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "希望",
+              "pinyin": "xīwàng",
+              "ja": "希望する"
+            },
+            {
+              "zh": "自己",
+              "pinyin": "zìjǐ",
+              "ja": "自分"
+            },
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "以后",
+              "pinyin": "yǐhòu",
+              "ja": "…以後、…した後で、今後"
+            },
+            {
+              "zh": "当",
+              "pinyin": "dāng",
+              "ja": "従事する、担う"
+            },
+            {
+              "zh": "记者",
+              "pinyin": "jìzhě",
+              "ja": "記者"
+            }
+          ],
+          "grammar": "希望＋将来の内容で自分の願いを述べる。",
+          "reason": "希望＋将来の内容で自分の願いを述べる。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-3",
+        "title": "6（3）",
+        "sentences": [
+          {
+            "zh": "在作家、记者、教师、医生、经理、律师这些职业中，你认为哪种职业比较适合你？说说原因。",
+            "pinyin": "zài zuò jiā 、 jì zhě 、 jiào shī 、 yī shēng 、 jīng lǐ 、 lǜ shī zhè xiē zhí yè zhōng ， nǐ rèn wéi nǎ zhǒng zhí yè bǐ jiào shì hé nǐ ？ shuō shuō yuán yīn 。",
+            "ja": "作家・記者・教師・医師・管理職・弁護士の中で、自分にはどれが比較的向いていると思いますか？理由を述べなさい。",
+            "origin": "textbook",
+            "sourceRef": "p.10",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你认为哪种职业比较适合你？\nB：我认为作家比较适合我，因为我喜欢写作。",
+              "pinyin": "A： nǐ rèn wéi nǎ zhǒng zhí yè bǐ jiào shì hé nǐ ？ B： wǒ rèn wéi zuò jiā bǐ jiào shì hé wǒ ， yīn wèi wǒ xǐ huan xiě zuò 。",
+              "ja": "A：どの職業が自分に向いていると思いますか？ B：作家が比較的向いていると思います。文章を書くのが好きだからです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "认为",
+              "pinyin": "rènwéi",
+              "ja": "〜と考える"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "比较",
+              "pinyin": "bǐjiào",
+              "ja": "比較的"
+            },
+            {
+              "zh": "适合",
+              "pinyin": "shìhé",
+              "ja": "〜に適している"
+            },
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "なぜなら"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "写作",
+              "pinyin": "xiězuò",
+              "ja": "文章を書く"
+            }
+          ],
+          "grammar": "认为で意見、比较适合で適性、因为で理由をつなぐ。",
+          "reason": "认为で意見、比较适合で適性、因为で理由をつなぐ。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-4",
+        "title": "6（4）",
+        "sentences": [
+          {
+            "zh": "什么职业你最不喜欢？为什么？",
+            "pinyin": "shén me zhí yè nǐ zuì bù xǐ huan ？ wèi shén me ？",
+            "ja": "どんな職業がいちばん好きではありませんか？なぜですか？",
+            "origin": "textbook",
+            "sourceRef": "p.10",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：什么职业你最不喜欢？\nB：我最不喜欢当经理，因为我不太喜欢管理很多人。",
+              "pinyin": "A： shén me zhí yè nǐ zuì bù xǐ huan ？ B： wǒ zuì bù xǐ huan dāng jīng lǐ ， yīn wèi wǒ bú tài xǐ huan guǎn lǐ hěn duō rén 。",
+              "ja": "A：どんな職業がいちばん好きではありませんか？ B：管理職です。大勢の人を管理するのがあまり好きではないからです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "什么",
+              "pinyin": "shénme",
+              "ja": "何、どんな"
+            },
+            {
+              "zh": "职业",
+              "pinyin": "zhíyè",
+              "ja": "職業"
+            },
+            {
+              "zh": "最",
+              "pinyin": "zuì",
+              "ja": "最も"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きである"
+            },
+            {
+              "zh": "当",
+              "pinyin": "dāng",
+              "ja": "従事する、担う"
+            },
+            {
+              "zh": "经理",
+              "pinyin": "jīnglǐ",
+              "ja": "管理職"
+            },
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "なぜなら"
+            }
+          ],
+          "grammar": "最不喜欢で好みを述べ、因为で自分の理由を付ける。",
+          "reason": "最不喜欢で好みを述べ、因为で自分の理由を付ける。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-1",
+        "title": "7（1）",
+        "sentences": [
+          {
+            "zh": "谈谈你知道的各种工作。",
+            "pinyin": "tán tán nǐ zhī dào de gè zhǒng gōng zuò 。",
+            "ja": "あなたが知っている仕事について話しなさい。",
+            "origin": "textbook",
+            "sourceRef": "p.10",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "老师教学生，医生帮助病人，记者写报道，律师研究法律。不同的工作需要不同的能力。我希望以后能当老师，因为我喜欢和学生一起学习。",
+              "pinyin": "lǎo shī jiāo xué sheng ， yī shēng bāng zhù bìng rén ， jì zhě xiě bào dào ， lǜ shī yán jiū fǎ lǜ 。 bù tóng de gōng zuò xū yào bù tóng de néng lì 。 wǒ xī wàng yǐ hòu néng dāng lǎo shī ， yīn wèi wǒ xǐ huan hé xué sheng yì qǐ xué xí 。",
+              "ja": "先生は学生を教え、医師は患者を助け、記者は記事を書き、弁護士は法律を研究します。仕事によって必要な能力は違います。私は学生と一緒に学ぶことが好きなので、将来は先生になりたいです。",
+              "origin": "ai",
+              "sourceRef": "AI学習補足",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "老师",
+              "pinyin": "lǎoshī",
+              "ja": "先生"
+            },
+            {
+              "zh": "学生",
+              "pinyin": "xuésheng",
+              "ja": "学生"
+            },
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "帮助",
+              "pinyin": "bāngzhù",
+              "ja": "助ける"
+            },
+            {
+              "zh": "病人",
+              "pinyin": "bìngrén",
+              "ja": "患者"
+            },
+            {
+              "zh": "记者",
+              "pinyin": "jìzhě",
+              "ja": "記者"
+            },
+            {
+              "zh": "律师",
+              "pinyin": "lǜshī",
+              "ja": "弁護士"
+            },
+            {
+              "zh": "法律",
+              "pinyin": "fǎlǜ",
+              "ja": "法律"
+            },
+            {
+              "zh": "不同",
+              "pinyin": "bù tóng",
+              "ja": "異なる"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "希望",
+              "pinyin": "xīwàng",
+              "ja": "希望する"
+            }
+          ],
+          "grammar": "複数の職業の役割を説明し、最後に希望と理由を述べる自由発話の一例。",
+          "reason": "複数の職業の役割を説明し、最後に希望と理由を述べる自由発話の一例。 設問の状況と指定の表現に合う解答例です。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "title": "第1課 公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52112",
+    "sourceUrl": "https://www.blcup.com/File/Res3/74797172-5f33-4f39-88cb-65b186d26dc0.mp3",
+    "description": "出版社の日本語注釈本・上巻・第1課の公式試聴音声です。本文と一緒に聞いて練習できます。",
+    "verifiedAt": "2026-11-29"
+  }
+}

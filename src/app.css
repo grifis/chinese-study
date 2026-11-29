@@ -40,3 +40,20 @@
 
 .grammar-support-copy{font-size:17px;line-height:2;white-space:pre-line;margin:16px 0 20px;overflow-wrap:anywhere}
 .grammar-support-note{font-size:16px;line-height:1.9;margin-top:20px;padding-top:14px;border-top:1px solid #e0e5d7;overflow-wrap:anywhere}
+.book-selector{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+.book-selector a{border:1px solid #b9cbb5;border-radius:12px;padding:10px 16px;background:#edf1e5;font-size:15px;min-height:44px}
+.book-section{scroll-margin-top:20px;margin:25px 0 38px}
+.audio-panel{border:1px solid #cad7c3;border-radius:18px;background:#eef3e7;padding:22px;margin:22px 0}
+.audio-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.audio-heading h2{font-size:19px}.audio-heading>span{font-size:11px;color:#537158;background:#e0e9d5;padding:3px 9px;border-radius:6px;white-space:nowrap}
+.audio-panel>p{font-size:14px;line-height:1.9;margin:12px 0;color:#4b6652}
+.audio-panel audio{width:100%;display:block;margin:16px 0;min-height:54px}
+.audio-options{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.audio-options button{font-size:13px;padding:7px 12px}.audio-options label{display:flex;gap:7px;align-items:center;font-size:13px;min-height:44px}.audio-options select{font-size:13px}.audio-options input{accent-color:#124c43;width:19px;height:19px}
+.audio-source{display:inline-block;font-size:13px;text-decoration:underline;min-height:44px;padding:12px 0 0;color:#3c6b4a}
+.word-bank{border:1px solid #cddcc1;background:#edf3e6;border-radius:14px;padding:18px;margin:18px 0 26px}
+.word-bank h3,.practice-model h3{font-size:17px;margin:0 0 12px;font-weight:650}
+.word-bank dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.word-bank dt{font-size:20px}.word-bank .pinyin{font-size:13px;margin-top:3px}.word-bank .translation{font-size:12px;margin-top:3px}
+.practice-model{padding:22px;background:#eef2e5;border-radius:14px;margin:26px 0 20px;border-left:4px solid #91ac7d}.rewrite-arrow{font-size:24px;color:#50815d;margin:12px 0}
+@media(max-width:600px){.audio-panel{padding:18px 14px}.audio-options{gap:8px}.audio-heading h2{font-size:18px}.word-bank{padding:16px}.practice-question>.sentence>.zh{white-space:pre-line}}

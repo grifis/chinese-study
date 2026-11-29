@@ -1,0 +1,112 @@
+[
+  {
+    "id": "quiz-1",
+    "prompt": "具体的な時間「下星期」を残して「もうすぐ北京に来る」と言うときは？",
+    "options": [
+      "下星期，他就要来北京了。",
+      "下星期，他快来北京了。",
+      "下星期，他倒来北京了。"
+    ],
+    "correctIndex": 0,
+    "explanation": "教科書では快（要）……了の前に具体的な時間状語を置けません。就要……了を使います。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "下星期，他就要来北京了。",
+      "pinyin": "Xià xīngqī, tā jiù yào lái Běijīng le.",
+      "ja": "来週、彼は北京に来ることになっています。",
+      "origin": "ai",
+      "sourceRef": "AI学習補足",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "quiz-2",
+    "prompt": "「倒」の基本的な置き場所は？",
+    "options": [
+      "主語の前",
+      "主語の後、動詞・形容詞の前",
+      "文末の了の後"
+    ],
+    "correctIndex": 1,
+    "explanation": "倒は述語の動詞や形容詞の前に置き、予想との対照を示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "现在倒不知道了。",
+      "pinyin": "Xiànzài dào bù zhīdào le.",
+      "ja": "今はかえって分からなくなりました。",
+      "origin": "ai",
+      "sourceRef": "AI学習補足",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "quiz-3",
+    "prompt": "「我不头疼了。」は何を表しますか？",
+    "options": [
+      "以前から一度も頭痛がない",
+      "以前は痛かったが今は痛くない",
+      "これから必ず頭が痛くなる"
+    ],
+    "correctIndex": 1,
+    "explanation": "文末の了は状況の変化を表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我不头疼了。",
+      "pinyin": "Wǒ bù tóuténg le.",
+      "ja": "もう頭が痛くありません。",
+      "origin": "ai",
+      "sourceRef": "AI学習補足",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "quiz-4",
+    "prompt": "「ここで喫煙してもいいですか」の能は？",
+    "options": [
+      "能力",
+      "許可",
+      "希望"
+    ],
+    "correctIndex": 1,
+    "explanation": "喫煙できる身体能力ではなく、その場所で許されるかを聞いています。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "请问，能在这儿吸烟吗？",
+      "pinyin": "Qǐngwèn, néng zài zhèr xī yān ma?",
+      "ja": "すみません、ここでたばこを吸ってもよいですか？",
+      "origin": "ai",
+      "sourceRef": "AI学習補足",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "quiz-5",
+    "prompt": "仕事を表す「当」の読み方は？",
+    "options": [
+      "dāng",
+      "dàng",
+      "dǎng"
+    ],
+    "correctIndex": 0,
+    "explanation": "職業に就く・役割を担う意味ではdāngと読みます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我想当老师。",
+      "pinyin": "Wǒ xiǎng dāng lǎoshī.",
+      "ja": "先生になりたいです。",
+      "origin": "ai",
+      "sourceRef": "AI学習補足",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]

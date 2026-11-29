@@ -1,7 +1,7 @@
 <script lang="ts">
  import Sentence from './Sentence.svelte';
  import type {Item} from '$lib/schemas/lesson';
- let {items,showPinyin=true,showJapanese=true,exerciseGroup=false,grammarSupplement=false}:{items:Item[];showPinyin?:boolean;showJapanese?:boolean;exerciseGroup?:boolean;grammarSupplement?:boolean}=$props();
+ let {items,showPinyin=true,showJapanese=true,exerciseGroup=false,grammarSupplement=false,subquestionNumber,showExerciseNotes=false}:{items:Item[];showPinyin?:boolean;showJapanese?:boolean;exerciseGroup?:boolean;grammarSupplement?:boolean;subquestionNumber?:number;showExerciseNotes?:boolean}=$props();
 </script>
 {#each items as item,index (item.id)}
  <article class="card" class:practice-question={exerciseGroup} id={item.id} data-item-id={item.id}>
@@ -9,7 +9,7 @@
    <h4 class="grammar-supplement-title">{item.title}</h4>
    {#if item.supplementText}<p class="grammar-support-copy">{item.supplementText}</p>{/if}
   {:else if exerciseGroup}
-   {#if items.length>1}<h3 class="subquestion-number">（{index+1}）</h3>{/if}
+   {#if subquestionNumber!==undefined || items.length>1}<h3 class="subquestion-number">（{subquestionNumber??index+1}）</h3>{/if}
   {:else}
    <p class="eyebrow">{item.title}{item.wordClass ? ` · ${item.wordClass}` : ''}</p>
   {/if}
@@ -29,7 +29,7 @@
   {:else if item.notes && !item.exercise}<details><summary>補足説明を読む</summary><p>{item.notes}</p><p class="provenance">AIによる初心者向け補足</p></details>{/if}
   {#if item.supplementText && !grammarSupplement}<details><summary>補足説明を読む</summary><p class="original">{item.supplementText}</p><p class="provenance">AIによる学習補足</p></details>{/if}
   {#if item.exercise}
-   {#if !exerciseGroup || !items.every(other=>other.notes===item.notes)}<p class="instruction">{item.notes}</p>{/if}
+   {#if !exerciseGroup || showExerciseNotes || !items.every(other=>other.notes===item.notes)}<p class="instruction">{item.notes}</p>{/if}
    <details><summary>模範解答・解説を開く</summary>
     <p class="badge">AI作成の解答例 · 別解も可能</p>
     {#each item.exercise.answers as sentence}<Sentence {sentence} {showPinyin} {showJapanese}/>{/each}

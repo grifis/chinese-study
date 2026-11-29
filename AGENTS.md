@@ -19,6 +19,7 @@
 ## 実装・完了確認
 
 - SvelteKit / TypeScript / Tailwind CSS / Zod。データはJSON。DB・認証・外部APIを追加しない。ユーザーの2026-10-14の依頼によりGitHub Pagesへの静的公開に対応する。
+- 教材ごとのbookIdを区別する。301句の既存URLを保持し、説漢語上巻はshuo-hanyu-upper-lesson-Nとする。公式音声の直接再生はユーザー依頼により許可済み。出版社・巻・課が一致する公開試聴を確認して使い、音声ファイルを再配布しない。語群・見本も掲載数検証に含める。
 - iPhone縦画面を優先。タップ領域44px以上、viewport/safe-area、横スクロールは項目ナビに限定する。
 - SSRを保つ。基本閲覧・解説開閉・拼音/日本語表示切り替えはJSなしで利用可能にする。
 - pnpm validate、pnpm check、pnpm test、pnpm build を実行し、結果と未確認点を報告する。
