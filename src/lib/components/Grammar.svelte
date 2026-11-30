@@ -1,5 +1,6 @@
 <script lang="ts">
  import Sentence from './Sentence.svelte';
+ import Annotation from './Annotation.svelte';
  import StudyItems from './StudyItems.svelte';
  import type {Lesson} from '$lib/schemas/lesson';
  let {lesson}: {lesson:Lesson}=$props();
@@ -20,7 +21,7 @@
      {#if group.itemIds.length>1}<h4 class="grammar-part-title">{entry.title}</h4>{/if}
      <p class="provenance">教科書原文 · {entry.sourceRef}</p>
      <p class="original" lang="zh-Hans">{entry.textbookExplanation}</p>
-     <p class="original translation">{entry.textbookJapanese}</p>
+     <Annotation ja={entry.textbookJapanese}/>
      {#if entry.sentences.length}<h4 class="grammar-part-title">教科書の例文</h4>{/if}
      {#each entry.sentences as sentence}<Sentence {sentence}/>{/each}
     </article>

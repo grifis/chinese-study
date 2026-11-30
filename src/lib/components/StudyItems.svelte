@@ -1,5 +1,6 @@
 <script lang="ts">
  import Sentence from './Sentence.svelte';
+ import Annotation from './Annotation.svelte';
  import type {Item} from '$lib/schemas/lesson';
  let {items,showPinyin=true,showJapanese=true,exerciseGroup=false,grammarSupplement=false,subquestionNumber,showExerciseNotes=false}:{items:Item[];showPinyin?:boolean;showJapanese?:boolean;exerciseGroup?:boolean;grammarSupplement?:boolean;subquestionNumber?:number;showExerciseNotes?:boolean}=$props();
 </script>
@@ -17,11 +18,11 @@
   {#if item.textbookExplanation}
    <h2 class="small-heading">教科書の説明 · {item.sourceRef}</h2>
    <p class="original" lang="zh-Hans">{item.textbookExplanation}</p>
-   {#if showJapanese}<p class="original translation">{item.textbookJapanese}</p>{/if}
+   <Annotation ja={item.textbookJapanese} {showJapanese}/>
   {/if}
   {#if item.candidates}
    <h2 class="small-heading">掲載されている候補 · {item.candidates.length}件</h2>
-   <div class="candidate-grid">{#each item.candidates as c}<div class="candidate"><p lang="zh-Hans">{c.zh}</p>{#if showPinyin}<p class="pinyin">{c.pinyin}</p>{/if}</div>{/each}</div>
+   <div class="candidate-grid">{#each item.candidates as c}<div class="candidate"><p lang="zh-Hans">{c.zh}</p><Annotation pinyin={c.pinyin} {showPinyin}/></div>{/each}</div>
    <h2 class="small-heading">置き換え後の完成文</h2>
    {#each item.completed??[] as sentence}<Sentence {sentence} {showPinyin} {showJapanese}/>{/each}
   {/if}
@@ -34,7 +35,7 @@
     <p class="badge">AI作成の解答例 · 別解も可能</p>
     {#each item.exercise.answers as sentence}<Sentence {sentence} {showPinyin} {showJapanese}/>{/each}
     <h2 class="small-heading">単語・表現の分解</h2>
-    <dl class="tokens">{#each item.exercise.tokens as token}<div><dt lang="zh-Hans">{token.zh}</dt><dd>{#if showPinyin}<span class="pinyin">{token.pinyin}</span>{/if}{#if showJapanese}<span class="translation">{token.ja}</span>{/if}</dd></div>{/each}</dl>
+    <dl class="tokens">{#each item.exercise.tokens as token}<div><dt lang="zh-Hans">{token.zh}</dt><dd><Annotation pinyin={token.pinyin} ja={token.ja} {showPinyin} {showJapanese}/></dd></div>{/each}</dl>
     <h2 class="small-heading">文法</h2><p>{item.exercise.grammar}</p>
     <h2 class="small-heading">正解の理由</h2><p>{item.exercise.reason}</p>
    </details>

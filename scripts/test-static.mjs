@@ -6,11 +6,13 @@ const read=path=>readFileSync(path,'utf8');
 const assertPage=path=>{const file=join('build',path,'index.html');assert(existsSync(file),`静的HTMLがありません: ${file}`);return read(file);};
 const home=assertPage('');
 function assertDisplayControls(html){
- for(const id of ['pinyin-toggle','japanese-toggle']){
-  const control=html.match(new RegExp(`<input[^>]*id="${id}"[^>]*>`))?.[0];
-  assert(control&&!/\bchecked(?:[\s=>]|$)/.test(control),'全学習画面で拼音と日本語訳は初期非表示にします');
- }
- assert(html.includes('class="study-reader"')&&html.includes('class="study-content"'),'教材に共通の表示設定がありません');
+ assert(!html.includes('id="pinyin-toggle"')&&!html.includes('id="japanese-toggle"'),'一括チェックではなく各行の下で開閉します');
+ const annotations=[...html.matchAll(/<details\s+class="annotation"[^>]*>/g)];
+ for(const [tag] of annotations)assert(!/\bopen(?:[\s=>]|$)/.test(tag),'各行の拼音・訳は初期非表示にします');
+ const annotationBodies=[...html.matchAll(/<details\s+class="annotation"[^>]*>([\s\S]*?)<\/details>/g)].map(m=>m[1]);
+ const count=markup=>[...markup.matchAll(/class="(?:pinyin|translation)"/g)].length;
+ assert.equal(annotationBodies.reduce((sum,markup)=>sum+count(markup),0),count(html),'全拼音・訳を各行の開閉欄に収めます');
+ assert(html.includes('class="study-content"'),'学習項目がありません');
 }
 for(const slug of readdirSync('content/lessons')){
  const lesson=JSON.parse(read(`content/lessons/${slug}/lesson.json`));
@@ -42,9 +44,5 @@ for(const path of output){
   const target=join('build',decodeURI(link.slice(base.length)));
   assert(existsSync(target),`${path}: リンク先がありません ${link}`);
  }
-}
-for(const [id,annotationClass] of [['pinyin-toggle','pinyin'],['japanese-toggle','translation']]){
- const selector=`.study-reader:has(#${id}:not(:checked)) .study-content .${annotationClass}`;
- assert(output.some(p=>p.endsWith('.css')&&[...read(p).matchAll(/([^{}]+)\{([^{}]*)\}/g)].some(([,selectors,declarations])=>selectors.split(',').some(s=>s.trim()===selector)&&/\bdisplay\s*:\s*none\s*(?:;|$)/.test(declarations))),`${id}: 初期非表示のCSSがありません`);
 }
 console.log(`静的公開チェックOK: 全課・全項目・クイズ・baseリンク・表示切り替え / BASE_PATH=${base||'/'}`);

@@ -12,12 +12,7 @@
 <nav class="section-nav" aria-label="学習項目">{#each [...sectionKeys.filter(key=>data.lesson.sections[key].length),'quiz'] as key}<a href={`${base}/lessons/${data.lesson.id}/${key}`} aria-current={data.section===key?'page':undefined}>{key==='quiz'?'クイズ':getSectionLabel(data.lesson,key as typeof sectionKeys[number])}</a>{/each}</nav>
 {#if data.lesson.audio && data.section==='dialogue'}<AudioPlayer audio={data.lesson.audio}/>{/if}
 <div class="study-reader">
- <div class="display-controls" role="group" aria-label="教材の表示">
-  <span>表示</span>
-  <label><input id="pinyin-toggle" type="checkbox"/>拼音を表示</label>
-  <label><input id="japanese-toggle" type="checkbox"/>日本語訳を表示</label>
-  <p class="display-hint">問題文・解答・例文・単語の拼音と訳も、この設定で表示できます。</p>
- </div>
+ <p class="quiet">各行の下の「拼音・日本語訳を表示」をタップすると、その行だけ確認できます。</p>
  <div class="study-content">
 
  {#if data.section==='quiz'}<Quiz questions={data.quiz}/>{:else}

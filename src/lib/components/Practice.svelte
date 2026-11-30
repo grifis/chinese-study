@@ -1,5 +1,6 @@
 <script lang="ts">
  import Sentence from './Sentence.svelte';
+ import Annotation from './Annotation.svelte';
  import StudyItems from './StudyItems.svelte';
  import type {Lesson} from '$lib/schemas/lesson';
  let {lesson}: {lesson:Lesson}=$props();
@@ -14,7 +15,7 @@
    <p>{group.instruction}</p>
   </header>
   {#if group.wordBank}
-   <div class="word-bank"><h3>指定語句</h3><dl>{#each group.wordBank as word}<div><dt lang="zh-Hans">{word.zh}</dt><dd class="pinyin">{word.pinyin}</dd><dd class="translation">{word.ja}</dd></div>{/each}</dl></div>
+   <div class="word-bank"><h3>指定語句</h3><dl>{#each group.wordBank as word}<div><dt lang="zh-Hans">{word.zh}</dt><dd><Annotation pinyin={word.pinyin} ja={word.ja}/></dd></div>{/each}</dl></div>
   {/if}
   {#if group.exampleSets}
    {#each group.itemIds as id,index}
