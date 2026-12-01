@@ -7,9 +7,9 @@
  const label=$derived(data.section==='quiz'?'復習クイズ':getSectionLabel(data.lesson,data.section));
 </script>
 <svelte:head><title>{label} · 第{data.lesson.number}課</title></svelte:head>
-<a class="breadcrumb" href={`${base}/lessons/${data.lesson.id}`}>← 第{data.lesson.number}課 {data.lesson.title}</a>
+<a class="breadcrumb" href={`${base}/lessons/${data.lesson.id}/`}>← 第{data.lesson.number}課 {data.lesson.title}</a>
 <div class="study-heading"><p class="eyebrow">LESSON {data.lesson.number}</p><h1>{label}</h1><p>{data.section==='quiz'?`${data.quiz.length}問で振り返る`:data.section==='grammar'?`教科書の文法${data.lesson.grammarGroups.length}項目 · 原文から補足へ`:data.section==='practice'?`${data.lesson.practiceGroups.length}つの大問 · ${data.lesson.sections.practice.length}の学習項目`:`${data.lesson.sections[data.section].length}項目 · 自分のペースで読む`}</p></div>
-<nav class="section-nav" aria-label="学習項目">{#each [...sectionKeys.filter(key=>data.lesson.sections[key].length),'quiz'] as key}<a href={`${base}/lessons/${data.lesson.id}/${key}`} aria-current={data.section===key?'page':undefined}>{key==='quiz'?'クイズ':getSectionLabel(data.lesson,key as typeof sectionKeys[number])}</a>{/each}</nav>
+<nav class="section-nav" aria-label="学習項目">{#each [...sectionKeys.filter(key=>data.lesson.sections[key].length),'quiz'] as key}<a href={`${base}/lessons/${data.lesson.id}/${key}/`} aria-current={data.section===key?'page':undefined}>{key==='quiz'?'クイズ':getSectionLabel(data.lesson,key as typeof sectionKeys[number])}</a>{/each}</nav>
 {#if data.lesson.audio && data.section==='dialogue'}<AudioPlayer audio={data.lesson.audio}/>{/if}
 <div class="study-reader">
  <p class="quiet">各行の下の「拼音・日本語訳を表示」をタップすると、その行だけ確認できます。</p>
@@ -21,4 +21,4 @@
 {/if}
  </div>
 </div>
-<a class="end-link" href={`${base}/lessons/${data.lesson.id}`}>学習メニューへ戻る →</a>
+<a class="end-link" href={`${base}/lessons/${data.lesson.id}/`}>学習メニューへ戻る →</a>

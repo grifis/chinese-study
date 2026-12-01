@@ -8,7 +8,7 @@
 <section id={`book-${book.id}`} class="book-section" aria-labelledby={`title-${book.id}`}>
  <div class="section-top"><h2 id={`title-${book.id}`}>{book.title}</h2><span>学習する課を選ぶ</span></div>
  {#each data.lessons.filter(lesson=>lesson.bookId===book.id) as lesson}
- <a class="lesson-card" href={`${base}/lessons/${lesson.id}`}><span class="lesson-number">{String(lesson.number).padStart(2,'0')}</span><div><p class="eyebrow">第{lesson.number}課</p><h2 lang="zh-Hans">{lesson.title}</h2><p>{lesson.subtitle}</p><span class="metadata">{lesson.counts.text?`基本文 ${lesson.counts.text} · `:''}{lesson.counts.dialogue?`会話 ${lesson.counts.dialogue} · `:''}単語 {lesson.counts.vocabulary} · 練習 {lesson.counts.practice}項目</span></div><span aria-hidden="true">↗</span></a>
+ <a class="lesson-card" href={`${base}/lessons/${lesson.id}/`}><span class="lesson-number">{String(lesson.number).padStart(2,'0')}</span><div><p class="eyebrow">第{lesson.number}課</p><h2 lang="zh-Hans">{lesson.title}</h2><p>{lesson.subtitle}</p><span class="metadata">{lesson.counts.text?`基本文 ${lesson.counts.text} · `:''}{lesson.counts.dialogue?`会話 ${lesson.counts.dialogue} · `:''}単語 {lesson.counts.vocabulary} · 練習 {lesson.counts.practice}項目</span></div><span aria-hidden="true">↗</span></a>
  {/each}
 </section>
 {/each}

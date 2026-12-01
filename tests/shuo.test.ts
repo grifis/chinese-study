@@ -11,7 +11,7 @@ const raw=()=>['lesson','review','quiz'].map(name=>JSON.parse(readFileSync(new U
 it('既存課のURLを保持し、教材ごとに第1課を区別する',()=>{
  expect(findLesson('lesson-26')?.lesson.bookId).toBe('hanyu301');
  expect(lesson.bookId).toBe('shuo-hanyu-upper');
- expect(catalog).toHaveLength(2);
+ expect(catalog.map(entry=>entry.lesson.id)).toEqual(expect.arrayContaining(['lesson-26','shuo-hanyu-upper-lesson-1','shuo-hanyu-upper-lesson-2']));
  const [l,r,q]=raw();l.bookId='hanyu301';expect(()=>validateBundle(l,r,q)).toThrow('課ID');
 });
 it('写真にある本文16発話・単語24語・注釈4項目の全例文を保持する',()=>{

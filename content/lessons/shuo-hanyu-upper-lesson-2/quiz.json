@@ -1,0 +1,110 @@
+[
+  {
+    "id": "shuo2-quiz-1",
+    "prompt": "「1年間中国語を勉強した」の、動詞を繰り返す語順は？",
+    "options": [
+      "我学汉语学了一年。",
+      "我学一年了汉语。",
+      "我一年学汉语了。"
+    ],
+    "correctIndex": 0,
+    "explanation": "目的語「汉语」を2つの動詞の間に置き、後ろの動詞に「了＋時間」を続けます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我学汉语学了一年。",
+      "pinyin": "Wǒ xué Hànyǔ xuéle yì nián.",
+      "ja": "私は中国語を1年間勉強しました。",
+      "origin": "ai",
+      "status": "supplement",
+      "sourceRef": "第2課 / AI復習クイズ",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo2-quiz-2",
+    "prompt": "「北京に来て1週間になる」の意味になる文は？",
+    "options": [
+      "我来北京用了一个星期。",
+      "我来北京一个星期了。"
+    ],
+    "correctIndex": 1,
+    "explanation": "後者は到着から現在までの経過時間。前者は北京へ来るのに1週間を要した、という別の意味です。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我来北京一个星期了。",
+      "pinyin": "Wǒ lái Běijīng yí ge xīngqī le.",
+      "ja": "私は北京に来て1週間になります。",
+      "origin": "ai",
+      "status": "supplement",
+      "sourceRef": "第2課 / AI復習クイズ",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo2-quiz-3",
+    "prompt": "「上完课」の「完」は何を表しますか。",
+    "options": [
+      "授業が終わったという結果",
+      "授業をする回数",
+      "授業をする場所"
+    ],
+    "correctIndex": 0,
+    "explanation": "動詞「上」の直後に結果補語「完」を置き、その後に目的語「课」を置きます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "大学老师上完课可以在家备课。",
+      "pinyin": "Dàxué lǎoshī shàngwán kè kěyǐ zài jiā bèikè.",
+      "ja": "大学の先生は授業が終わったら家で授業の準備ができます。",
+      "origin": "ai",
+      "status": "supplement",
+      "sourceRef": "第2課 / AI復習クイズ",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo2-quiz-4",
+    "prompt": "距離を尋ねる表現は？",
+    "options": [
+      "多远",
+      "多大",
+      "多长时间"
+    ],
+    "correctIndex": 0,
+    "explanation": "「多远」は距離、「多大」は年齢や大きさ、「多长时间」は時間の長さです。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "从这儿到你们公司有多远？",
+      "pinyin": "Cóng zhèr dào nǐmen gōngsī yǒu duō yuǎn?",
+      "ja": "ここからあなたの会社まではどのくらいの距離ですか。",
+      "origin": "ai",
+      "status": "supplement",
+      "sourceRef": "第2課 / AI復習クイズ",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo2-quiz-5",
+    "prompt": "「月曜日から金曜日まで」の語順は？",
+    "options": [
+      "到星期一从星期五",
+      "从星期一到星期五"
+    ],
+    "correctIndex": 1,
+    "explanation": "「从」が起点、「到」が終点です。時間にも場所にも使えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我们从星期一到星期五都上班。",
+      "pinyin": "Wǒmen cóng xīngqīyī dào xīngqīwǔ dōu shàngbān.",
+      "ja": "私たちは月曜日から金曜日まで出勤します。",
+      "origin": "ai",
+      "status": "supplement",
+      "sourceRef": "第2課 / AI復習クイズ",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]

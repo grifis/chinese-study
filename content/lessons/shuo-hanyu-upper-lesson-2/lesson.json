@@ -1,0 +1,4122 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-2",
+  "bookId": "shuo-hanyu-upper",
+  "number": 2,
+  "title": "我工作很忙",
+  "subtitle": "私は仕事が忙しい",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "你们每天工作几小时",
+      "itemIds": [
+        "grammar-1-intro",
+        "grammar-1-a",
+        "grammar-1-b",
+        "grammar-1-c",
+        "grammar-1-d",
+        "grammar-1-elapsed"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "まず「何をするか」、次に「どのくらいの間か」と考えます。目的語があるときは、一般名詞か人名・代名詞かによって置く場所が変わります。",
+        "「我来北京一个星期了」は、来る動作に1週間かかったという意味ではなく、北京に来てから1週間が経ったという意味です。教科書のa〜dと経過時間の例を比べてみましょう。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "大学老师上完课可以在家备课",
+      "itemIds": [
+        "grammar-2"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "動詞の直後に結果を付けて「どうなったか」を表します。「上完课」なら授業が終わった結果まで含みます。「完」を目的語「课」の後ろへ動かさないようにしましょう。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "暑假放多长时间",
+      "itemIds": [
+        "grammar-3"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "数が決まっていない長さや距離を聞くときは「多＋形容詞」。期間なら「多长时间」、距離なら「多远」、高さなら「多高」です。答えるときは「一个半月」「三公里」など具体的な長さを示せます。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "一般从七月中旬到八月底",
+      "itemIds": [
+        "grammar-4-a",
+        "grammar-4-b",
+        "grammar-4-c"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「从A到B」はAからBまで。AとBに時間、場所、人や話題の範囲を入れられます。まずAとBが何を表しているかを確認してから後半を読みましょう。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2",
+        "practice-1-3",
+        "practice-1-4",
+        "practice-1-5",
+        "practice-1-6"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "用指定词语完成问句。",
+      "instruction": "指定された語句を使って次の疑問文を完成させなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2",
+        "practice-2-3",
+        "practice-2-4",
+        "practice-2-5",
+        "practice-2-6",
+        "practice-2-7"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "模仿例句改写句子。",
+      "instruction": "例にならって文を作りかえなさい。",
+      "itemIds": [
+        "practice-3-1",
+        "practice-3-2",
+        "practice-3-3",
+        "practice-3-4",
+        "practice-3-5",
+        "practice-3-6",
+        "practice-3-7",
+        "practice-3-8",
+        "practice-3-9",
+        "practice-3-10",
+        "practice-3-11",
+        "practice-3-12",
+        "practice-3-13"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-3-1",
+          "sentences": [
+            {
+              "zh": "今天天气不错，只是风大一点儿。",
+              "pinyin": "Jīntiān tiānqì búcuò, zhǐshì fēng dà yìdiǎnr.",
+              "ja": "今日は天気がよいですが、ただ風が少し強いです。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "今天天气不错，不过风大一点儿。",
+              "pinyin": "Jīntiān tiānqì búcuò, búguò fēng dà yìdiǎnr.",
+              "ja": "今日は天気がよいですが、風が少し強いです。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-3-4",
+          "sentences": [
+            {
+              "zh": "他学了两年汉语。",
+              "pinyin": "Tā xuéle liǎng nián Hànyǔ.",
+              "ja": "彼は中国語を2年間勉強しました。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "他花了两年时间学习汉语。",
+              "pinyin": "Tā huāle liǎng nián shíjiān xuéxí Hànyǔ.",
+              "ja": "彼は中国語を勉強するのに2年を費やしました。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-3-8",
+          "sentences": [
+            {
+              "zh": "洗手以后再吃饭。",
+              "pinyin": "Xǐ shǒu yǐhòu zài chī fàn.",
+              "ja": "手を洗ってからご飯を食べなさい。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "吃饭前先洗手。",
+              "pinyin": "Chī fàn qián xiān xǐ shǒu.",
+              "ja": "ご飯を食べる前に、まず手を洗いなさい。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.19 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-3-11",
+          "sentences": [
+            {
+              "zh": "学校离商店有多远？",
+              "pinyin": "Xuéxiào lí shāngdiàn yǒu duō yuǎn?",
+              "ja": "学校は店からどのくらい離れていますか。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.20 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "从学校到商店有多远？",
+              "pinyin": "Cóng xuéxiào dào shāngdiàn yǒu duō yuǎn?",
+              "ja": "学校から店まではどのくらいの距離ですか。",
+              "origin": "textbook",
+              "status": "verified",
+              "sourceRef": "p.20 練習3 見本",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "从括号里选择词语填空。",
+      "instruction": "（ ）内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2",
+        "practice-4-3",
+        "practice-4-4",
+        "practice-4-5",
+        "practice-4-6"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "选择恰当的词语填空。",
+      "instruction": "枠内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6",
+        "practice-5-7",
+        "practice-5-8"
+      ],
+      "wordBank": [
+        {
+          "zh": "因为",
+          "pinyin": "yīnwèi",
+          "ja": "〜だから"
+        },
+        {
+          "zh": "月底",
+          "pinyin": "yuèdǐ",
+          "ja": "月末"
+        },
+        {
+          "zh": "班车",
+          "pinyin": "bānchē",
+          "ja": "会社のバス"
+        },
+        {
+          "zh": "传统",
+          "pinyin": "chuántǒng",
+          "ja": "伝統"
+        },
+        {
+          "zh": "工作制",
+          "pinyin": "gōngzuòzhì",
+          "ja": "労働制度"
+        },
+        {
+          "zh": "中旬",
+          "pinyin": "zhōngxún",
+          "ja": "中旬"
+        },
+        {
+          "zh": "郊区",
+          "pinyin": "jiāoqū",
+          "ja": "郊外"
+        },
+        {
+          "zh": "要",
+          "pinyin": "yào",
+          "ja": "必要がある、〜するつもり"
+        },
+        {
+          "zh": "重要",
+          "pinyin": "zhòngyào",
+          "ja": "重要である"
+        },
+        {
+          "zh": "先",
+          "pinyin": "xiān",
+          "ja": "まず"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-6-1",
+        "practice-6-2",
+        "practice-6-3",
+        "practice-6-4"
+      ],
+      "wordBank": [
+        {
+          "zh": "几",
+          "pinyin": "jǐ",
+          "ja": "いくつ、いくつの"
+        },
+        {
+          "zh": "多长",
+          "pinyin": "duō cháng",
+          "ja": "どのくらいの長さ"
+        },
+        {
+          "zh": "多少",
+          "pinyin": "duōshao",
+          "ja": "いくつ、どのくらいの数量"
+        },
+        {
+          "zh": "多",
+          "pinyin": "duō",
+          "ja": "どのくらい（形容詞の前で程度を尋ねる）"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "谈谈你认为最忙的工作。",
+      "instruction": "一番忙しいと思う仕事について話しなさい。",
+      "itemIds": [
+        "practice-7-1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "source/1-写真1.jpg",
+      "description": "p.11 本文前半"
+    },
+    {
+      "file": "source/2-写真2.jpg",
+      "description": "p.12–13 本文後半・生詞1–23"
+    },
+    {
+      "file": "source/3-写真3.jpg",
+      "description": "p.14–15 生詞24–25・固有名詞・注釈1"
+    },
+    {
+      "file": "source/4-写真4.jpg",
+      "description": "p.16–17 注釈1末尾・注釈2–4"
+    },
+    {
+      "file": "source/5-写真5.jpg",
+      "description": "p.18–19 練習1–3"
+    },
+    {
+      "file": "source/6-写真6.jpg",
+      "description": "p.20–21 練習3末尾・練習4–7"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotation-review",
+      "location": "全学習項目の拼音・日本語訳・AI解答",
+      "message": "原文は提供写真p.11–21を照合。追加した拼音・訳・補足・模範解答の専門家校閲は未実施です。",
+      "status": "needs-review"
+    },
+    {
+      "id": "edition-check",
+      "location": "表紙・奥付",
+      "message": "表紙・奥付が未提供のため、版・刷の厳密な照合は未実施です。",
+      "status": "needs-review"
+    }
+  ],
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你们每天工作几小时？",
+            "pinyin": "Nǐmen měitiān gōngzuò jǐ xiǎoshí?",
+            "ja": "皆さんは毎日何時間働きますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話1",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "每天工作八小时。",
+            "pinyin": "Měitiān gōngzuò bā xiǎoshí.",
+            "ja": "毎日8時間働きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話2",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "中国是八小时工作制吧？",
+            "pinyin": "Zhōngguó shì bā xiǎoshí gōngzuòzhì ba?",
+            "ja": "中国は8時間労働制ですよね。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話3",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "是的。每周工作五天，礼拜六、礼拜天休息。",
+            "pinyin": "Shì de. Měi zhōu gōngzuò wǔ tiān, lǐbàiliù, lǐbàitiān xiūxi.",
+            "ja": "そうです。毎週5日働き、土曜日と日曜日は休みます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話4",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "老师也是每天工作八小时吗？",
+            "pinyin": "Lǎoshī yě shì měitiān gōngzuò bā xiǎoshí ma?",
+            "ja": "先生も毎日8時間働くのですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話5",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "是的。不过，大学老师上完课可以在家备课。",
+            "pinyin": "Shì de. Búguò, dàxué lǎoshī shàngwán kè kěyǐ zài jiā bèikè.",
+            "ja": "そうです。ただ、大学の先生は授業が終わったら家で授業の準備ができます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話6",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "医生呢？",
+            "pinyin": "Yīshēng ne?",
+            "ja": "医者はどうですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話7",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "医生也是每天工作八小时。",
+            "pinyin": "Yīshēng yě shì měitiān gōngzuò bā xiǎoshí.",
+            "ja": "医者も毎日8時間働きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話8",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你在哪儿工作？",
+            "pinyin": "Nǐ zài nǎr gōngzuò?",
+            "ja": "どこで働いていますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話9",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "我在公司工作，当经理。",
+            "pinyin": "Wǒ zài gōngsī gōngzuò, dāng jīnglǐ.",
+            "ja": "会社で働いていて、管理職をしています。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話10",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "工作忙吗？",
+            "pinyin": "Gōngzuò máng ma?",
+            "ja": "仕事は忙しいですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話11",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "工作很忙。我的公司在郊区，上下班要花很多时间。",
+            "pinyin": "Gōngzuò hěn máng. Wǒ de gōngsī zài jiāoqū, shàng xià bān yào huā hěn duō shíjiān.",
+            "ja": "仕事はとても忙しいです。私の会社は郊外にあり、通勤に多くの時間がかかります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.11 本文 発話12",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "坐公共汽车上班吗？",
+            "pinyin": "Zuò gōnggòng qìchē shàngbān ma?",
+            "ja": "バスに乗って出勤するのですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話13",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "我们公司有班车，不过我从家里出来，要先坐几站地铁。",
+            "pinyin": "Wǒmen gōngsī yǒu bānchē, búguò wǒ cóng jiālǐ chūlai, yào xiān zuò jǐ zhàn dìtiě.",
+            "ja": "会社の送迎バスがありますが、家を出てから、まず地下鉄に数駅乗る必要があります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話14",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "有假期吗？",
+            "pinyin": "Yǒu jiàqī ma?",
+            "ja": "休暇はありますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話15",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "有，春节放假时间最长，这是中国最重要的传统节日。",
+            "pinyin": "Yǒu Chūnjié fàngjià shíjiān zuì cháng, zhè shì Zhōngguó zuì zhòngyào de chuántǒng jiérì.",
+            "ja": "あります。春節の休みが最も長く、これは中国で最も重要な伝統的祝日です。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話16",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-17",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "学校呢？",
+            "pinyin": "Xuéxiào ne?",
+            "ja": "学校はどうですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話17",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-18",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "学校有暑假和寒假。",
+            "pinyin": "Xuéxiào yǒu shǔjià hé hánjià.",
+            "ja": "学校には夏休みと冬休みがあります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話18",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-19",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "暑假放多长时间？",
+            "pinyin": "Shǔjià fàng duō cháng shíjiān?",
+            "ja": "夏休みはどのくらいの期間ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話19",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-20",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "一般从七月中旬到八月底，放一个半月。",
+            "pinyin": "Yìbān cóng qī yuè zhōngxún dào bā yuèdǐ, fàng yí ge bàn yuè.",
+            "ja": "普通は7月中旬から8月末までで、1か月半休みになります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話20",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-21",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "寒假呢？",
+            "pinyin": "Hánjià ne?",
+            "ja": "冬休みはどうですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話21",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-22",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "有一个月，跟春节在一起。",
+            "pinyin": "Yǒu yí ge yuè, gēn Chūnjié zài yìqǐ.",
+            "ja": "1か月あり、春節と重なります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話22",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-23",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "有这么长的假期，你不羡慕吗？",
+            "pinyin": "Yǒu zhème cháng de jiàqī, nǐ bú xiànmù ma?",
+            "ja": "こんなに長い休暇があって、うらやましくありませんか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話23",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-24",
+        "title": "C",
+        "sentences": [
+          {
+            "zh": "是啊，我就很羡慕我爱人，她是老师。",
+            "pinyin": "Shì a, wǒ jiù hěn xiànmù wǒ àiren, tā shì lǎoshī.",
+            "ja": "そうですね。私も妻がとてもうらやましいです。妻は先生です。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話24",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-25",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "老师的假期是多一点儿。不过，老师在假期里还要备课。",
+            "pinyin": "Lǎoshī de jiàqī shì duō yìdiǎnr. Búguò, lǎoshī zài jiàqī lǐ hái yào bèikè.",
+            "ja": "先生の休暇は確かに少し多いです。ただ、休暇中も授業の準備をしなければなりません。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.12 本文 発話25",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1-intro",
+        "title": "時量補語：動作の続く時間",
+        "sentences": [
+          {
+            "zh": "晚会进行了三个小时。",
+            "pinyin": "Wǎnhuì jìnxíngle sān ge xiǎoshí.",
+            "ja": "夜の催しは3時間続きました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他在北京住了三年。",
+            "pinyin": "Tā zài Běijīng zhùle sān nián.",
+            "ja": "彼は北京に3年住みました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "屋子里的灯亮了很长时间。",
+            "pinyin": "Wūzi lǐ de dēng liàngle hěn cháng shíjiān.",
+            "ja": "部屋の明かりは長い間ついていました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「何をしたか」の後ろに「どのくらいの間」を置きます。三个小时・三年・很长时间が時間の長さです。",
+        "sourceRef": "p.14 注釈1 (1)–(3)",
+        "textbookExplanation": "“几小时”表示“工作”持续的时间，是时量补语。\n如果有宾语，要注意宾语的位置：",
+        "textbookJapanese": "“几小时”は“工作”の続いた時間を表す時量補語である。\n目的語がある場合、その目的語の位置に注意しよう。"
+      },
+      {
+        "id": "grammar-1-a",
+        "title": "a. 動詞を繰り返す語順",
+        "sentences": [
+          {
+            "zh": "我坐车坐了两个小时。",
+            "pinyin": "Wǒ zuò chē zuòle liǎng ge xiǎoshí.",
+            "ja": "私は2時間車に乗りました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 a (4)–(6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我找本子找了十分钟。",
+            "pinyin": "Wǒ zhǎo běnzi zhǎole shí fēnzhōng.",
+            "ja": "私はノートを10分間探しました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 a (4)–(6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他学汉语学了一年。",
+            "pinyin": "Tā xué Hànyǔ xuéle yì nián.",
+            "ja": "彼は中国語を1年間勉強しました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 注釈1 a (4)–(6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「動詞＋目的語」を先に言い、動詞をもう一度使って時間を続けます。「坐车／坐了两个小时」のように区切ると読みやすくなります。",
+        "sourceRef": "p.14 注釈1 a (4)–(6)",
+        "textbookExplanation": "a. 宾语在重复的谓语动词之间。",
+        "textbookJapanese": "目的語は繰り返された述語動詞の間に置く。"
+      },
+      {
+        "id": "grammar-1-b",
+        "title": "b. 一般名詞は時量補語の後ろ",
+        "sentences": [
+          {
+            "zh": "我坐了两个小时（的）车。",
+            "pinyin": "Wǒ zuòle liǎng ge xiǎoshí (de) chē.",
+            "ja": "私は2時間車に乗りました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 b (7)–(8)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我找了十分钟（的）本子。",
+            "pinyin": "Wǒ zhǎole shí fēnzhōng (de) běnzi.",
+            "ja": "私はノートを10分間探しました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 b (7)–(8)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "動詞を繰り返さず「坐了／两个小时／车」と並べる形もあります。括弧の「的」は入れても入れなくてもよい、という原本の表記です。",
+        "sourceRef": "p.15 注釈1 b (7)–(8)",
+        "textbookExplanation": "b. 动词不重复，宾语是一般名词，则宾语在时量补语后（时量补语和宾语之间可以有“的”）。",
+        "textbookJapanese": "動詞が繰り返されず、目的語が一般名詞の場合、目的語は時間補語の後に置く（時量補語と目的語の間に“的”を入れることができる）。"
+      },
+      {
+        "id": "grammar-1-c",
+        "title": "c. 人名・人称代名詞は時間の前",
+        "sentences": [
+          {
+            "zh": "我等了你一个小时，你去哪儿了？",
+            "pinyin": "Wǒ děngle nǐ yí ge xiǎoshí, nǐ qù nǎr le?",
+            "ja": "あなたを1時間待ちました。どこへ行っていたのですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 c (9)–(10)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "你认识王老师几年了？",
+            "pinyin": "Nǐ rènshi Wáng lǎoshī jǐ nián le?",
+            "ja": "王先生と知り合って何年になりますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 c (9)–(10)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「你」「王老师」のような相手は時間の前に置きます。一般名詞を使うbの語順をそのまま人称代名詞に当てはめないようにしましょう。",
+        "sourceRef": "p.15 注釈1 c (9)–(10)",
+        "textbookExplanation": "c. 宾语是表称呼的词或人称代词时，放在时量补语前。",
+        "textbookJapanese": "目的語が呼び名或いは人称代名詞の場合、時量補語の前に置く。"
+      },
+      {
+        "id": "grammar-1-d",
+        "title": "d. 一会儿・半天の場合の2通りの語順",
+        "sentences": [
+          {
+            "zh": "你等王林一会儿吧。",
+            "pinyin": "Nǐ děng Wáng Lín yíhuìr ba.",
+            "ja": "王林さんを少し待ってください。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 d (11)–(12) 各2通り",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "你等一会儿王林吧。",
+            "pinyin": "Nǐ děng yíhuìr Wáng Lín ba.",
+            "ja": "王林さんを少し待ってください。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 d (11)–(12) 各2通り",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我找了王老师半天，也没找到。",
+            "pinyin": "Wǒ zhǎole Wáng lǎoshī bàntiān, yě méi zhǎodào.",
+            "ja": "私は王先生を長いこと探しましたが、見つかりませんでした。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 d (11)–(12) 各2通り",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我找了半天王老师，也没找到。",
+            "pinyin": "Wǒ zhǎole bàntiān Wáng lǎoshī, yě méi zhǎodào.",
+            "ja": "私は王先生を長いこと探しましたが、見つかりませんでした。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15 注釈1 d (11)–(12) 各2通り",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「一会儿」「半天」は長さを厳密に区切らない表現です。ここでは教科書の2通りの語順を両方読んで確認します。「半天」は文脈により「長いこと」の意味になります。",
+        "sourceRef": "p.15 注釈1 d (11)–(12) 各2通り",
+        "textbookExplanation": "d. 宾语是表称呼的词，补语是“一会儿”“半天”等不定时间词，则宾语可以在补语前，也可以在补语后。",
+        "textbookJapanese": "目的語が呼び名で、補語が“一会儿”“半天”などの不定の時間を表す量詞である場合、目的語は補語の前に置いても後に置いてもよい。"
+      },
+      {
+        "id": "grammar-1-elapsed",
+        "title": "動作が始まった・終わった時からの経過",
+        "sentences": [
+          {
+            "zh": "他大学毕业一年了。",
+            "pinyin": "Tā dàxué bìyè yì nián le.",
+            "ja": "彼は大学を卒業して1年になります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15–16 注釈1 末尾 (13)–(14)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我来北京一个星期了。",
+            "pinyin": "Wǒ lái Běijīng yí ge xīngqī le.",
+            "ja": "私は北京に来て1週間になります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.15–16 注釈1 末尾 (13)–(14)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「卒業する動作を1年続けた」という意味ではありません。「卒業してから今まで1年」という経過です。動作そのものの長さと、出来事の後の長さを区別しましょう。",
+        "sourceRef": "p.15–16 注釈1 末尾 (13)–(14)",
+        "textbookExplanation": "时量补语还可以表示动作从开始或完成到说话的时候（或提到的某一时刻）已经有多长时间了。如果有宾语，宾语一般在动词后、补语前。",
+        "textbookJapanese": "時量補語はまた動作が開始或いは完成してから話している時まで（或いは話しが及ぶ時点まで）の間に、すでにどれくらいの時間が経ったかを表すことができる。目的語がある場合、普通は動詞の後、補語の前に置く。"
+      },
+      {
+        "id": "grammar-2",
+        "title": "結果補語",
+        "sentences": [
+          {
+            "zh": "桌子擦干净了，吃饭吧。",
+            "pinyin": "Zhuōzi cā gānjìng le, chī fàn ba.",
+            "ja": "テーブルをきれいに拭いたので、ご飯を食べましょう。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.16 注釈2 (1)–(2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他穿好鞋了。",
+            "pinyin": "Tā chuānhǎo xié le.",
+            "ja": "彼は靴を履き終えました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.16 注釈2 (1)–(2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「上课」は授業をすること、「上完课」は授業を最後まで終えることです。「擦干净」は拭いてきれいになった結果、「穿好」は履いて準備が整った結果を表します。",
+        "sourceRef": "p.16 注釈2 (1)–(2)",
+        "textbookExplanation": "“完”是动词“上”的结果补语。结果补语可以是动词或形容词，说明动作的结果。如果有宾语，语序是“动词＋结果补语＋宾语”。",
+        "textbookJapanese": "“完”は動詞“上”の結果補語である。動詞或いは形容詞が結果補語になれ、動作の結果を表す。目的語がある場合“動詞＋結果補語＋目的語”の語順である。"
+      },
+      {
+        "id": "grammar-3",
+        "title": "多＋形容詞：長さ・高さ・距離を尋ねる",
+        "sentences": [
+          {
+            "zh": "今年你多大了？",
+            "pinyin": "Jīnnián nǐ duō dà le?",
+            "ja": "今年は何歳ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.16 注釈3 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "那棵树有多高？",
+            "pinyin": "Nà kē shù yǒu duō gāo?",
+            "ja": "あの木はどのくらいの高さですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.16 注釈3 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "从这儿到你们公司有多远？",
+            "pinyin": "Cóng zhèr dào nǐmen gōngsī yǒu duō yuǎn?",
+            "ja": "ここからあなたの会社まではどのくらいの距離ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.16 注釈3 (1)–(3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「多长」はどのくらい長いか、「多远」はどのくらい遠いかを尋ねます。「几小时」は時間数、「多长时间」は期間の長さを尋ねる表現です。",
+        "sourceRef": "p.16 注釈3 (1)–(3)",
+        "textbookExplanation": "“多”可以表示疑问，用来询问程度、数量。“多＋形容词”，形容词常常是单音节的，“多”前面常用“有”。",
+        "textbookJapanese": "“多”は疑問を表し、程度・数量を尋ねる場合に用いる。“多＋形容詞”の形容詞は単音節の場合が多い。“多”の前にはよく“有”が用いられる。"
+      },
+      {
+        "id": "grammar-4-a",
+        "title": "a. 从……到……：時間",
+        "sentences": [
+          {
+            "zh": "那个医院从早上到晚上都可以看病。",
+            "pinyin": "Nà ge yīyuàn cóng zǎoshang dào wǎnshang dōu kěyǐ kànbìng.",
+            "ja": "あの病院は朝から晩まで診察を受けられます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 a (1)–(2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我们从星期一到星期五都上班，星期六、星期日休息。",
+            "pinyin": "Wǒmen cóng xīngqīyī dào xīngqīwǔ dōu shàngbān, xīngqīliù, xīngqīrì xiūxi.",
+            "ja": "私たちは月曜日から金曜日まで出勤し、土曜日と日曜日は休みます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 a (1)–(2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「从」が始まり、「到」が終わりです。時間の範囲を先に示してから、その間に何をするかを続けます。",
+        "sourceRef": "p.17 注釈4 a (1)–(2)",
+        "textbookExplanation": "a. “从……到……”可以连接时间词，表示从开始到某时的一段时间。",
+        "textbookJapanese": "“从……到……”は時間詞を結んで、始めからある時点までの時間を表す。"
+      },
+      {
+        "id": "grammar-4-b",
+        "title": "b. 从……到……：場所",
+        "sentences": [
+          {
+            "zh": "从圆明园到颐和园远吗？",
+            "pinyin": "Cóng Yuánmíngyuán dào Yíhéyuán yuǎn ma?",
+            "ja": "円明園から頤和園までは遠いですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 b (3)–(4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "从这儿到桂林交通方便吗？",
+            "pinyin": "Cóng zhèr dào Guìlín jiāotōng fāngbiàn ma?",
+            "ja": "ここから桂林までは交通の便がよいですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 b (3)–(4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "場所をつなぐと出発地と到着地を表します。距離だけでなく、交通が便利かどうかもこの形で尋ねられます。",
+        "sourceRef": "p.17 注釈4 b (3)–(4)",
+        "textbookExplanation": "b. “从……到……”可以连接处所词，表示从一个地方到另一个地方。",
+        "textbookJapanese": "“从……到……”は場所詞を結んで、あるところからあるところまでを表す。"
+      },
+      {
+        "id": "grammar-4-c",
+        "title": "c. 从……到……：範囲",
+        "sentences": [
+          {
+            "zh": "从小孩儿到大人都喜欢听他讲故事。",
+            "pinyin": "Cóng xiǎoháir dào dàrén dōu xǐhuan tīng tā jiǎng gùshi.",
+            "ja": "子供から大人まで、みんな彼の話す物語を聞くのが好きです。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 c (5)–(7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "从上大学到工作他都坚持锻炼身体。",
+            "pinyin": "Cóng shàng dàxué dào gōngzuò tā dōu jiānchí duànliàn shēntǐ.",
+            "ja": "大学に入ってから就職するまで、彼はずっと体を鍛えることを続けています。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 c (5)–(7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他谈了很多问题，从孩子上学到老人看病都说到了。",
+            "pinyin": "Tā tánle hěn duō wèntí, cóng háizi shàngxué dào lǎorén kànbìng dōu shuōdào le.",
+            "ja": "彼は多くの問題について話し、子供の就学から高齢者の受診まで、すべてに触れました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.17 注釈4 c (5)–(7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "時間や場所のほか、「子供から大人まで」のような人の範囲や、話題の幅にも使えます。前後を同じ種類のまとまりにすると意味を捉えやすくなります。",
+        "sourceRef": "p.17 注釈4 c (5)–(7)",
+        "textbookExplanation": "c. “从……到……”还可以连接名词、动词短语或主谓短语，表示范围。",
+        "textbookJapanese": "“从……到……”は名詞・動詞句或いは主述句を結んで、範囲を表す。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "工作制",
+            "pinyin": "gōngzuòzhì",
+            "ja": "労働制度",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞1",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞1"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "周",
+            "pinyin": "zhōu",
+            "ja": "週",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞2",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞2"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "礼拜六",
+            "pinyin": "lǐbàiliù",
+            "ja": "土曜日",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞3",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞3"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "礼拜天",
+            "pinyin": "lǐbàitiān",
+            "ja": "日曜日",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞4",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞4"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "不过",
+            "pinyin": "bùguò",
+            "ja": "しかし、ただ",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞5",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "連",
+        "meaningOrigin": "textbook",
+        "notes": "単語欄では原本の拼音表記を保持しています。文中では一・不の変調に応じた学習用表記を用いる場合があります。",
+        "sourceRef": "p.13 生詞5"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "备课",
+            "pinyin": "bèikè",
+            "ja": "授業・講義の準備をする",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞6",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "動",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞6"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "郊区",
+            "pinyin": "jiāoqū",
+            "ja": "郊外",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞7",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞7"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "上班",
+            "pinyin": "shàngbān",
+            "ja": "出勤（する）",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞8",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "品詞は原本の「名」を保持しています。文中では「出勤する・退勤する」という動作を表す使い方もあります。",
+        "sourceRef": "p.13 生詞8"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "下班",
+            "pinyin": "xiàbān",
+            "ja": "退勤（する）",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞9",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "品詞は原本の「名」を保持しています。文中では「出勤する・退勤する」という動作を表す使い方もあります。",
+        "sourceRef": "p.13 生詞9"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "花",
+            "pinyin": "huā",
+            "ja": "費やす、使う",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞10",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "動",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞10"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "班车",
+            "pinyin": "bānchē",
+            "ja": "会社のバス",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞11",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞11"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "先",
+            "pinyin": "xiān",
+            "ja": "先に、まず",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞12",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "副",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞12"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "地铁",
+            "pinyin": "dìtiě",
+            "ja": "地下鉄",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞13",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞13"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "假期",
+            "pinyin": "jiàqī",
+            "ja": "休暇の期間",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞14",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞14"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "放假",
+            "pinyin": "fàngjià",
+            "ja": "休む",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞15",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "動",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞15"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "重要",
+            "pinyin": "zhòngyào",
+            "ja": "重要である",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞16",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "形",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞16"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "传统",
+            "pinyin": "chuántǒng",
+            "ja": "伝統",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞17",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞17"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "节日",
+            "pinyin": "jiérì",
+            "ja": "祝祭日、記念日",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞18",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞18"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "暑假",
+            "pinyin": "shǔjià",
+            "ja": "夏休み",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞19",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞19"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "寒假",
+            "pinyin": "hánjià",
+            "ja": "冬休み",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞20",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞20"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "一般",
+            "pinyin": "yībān",
+            "ja": "一般的な、通常の",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞21",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "形",
+        "meaningOrigin": "textbook",
+        "notes": "単語欄では原本の拼音表記を保持しています。文中では一・不の変調に応じた学習用表記を用いる場合があります。",
+        "sourceRef": "p.13 生詞21"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "旬",
+            "pinyin": "xún",
+            "ja": "旬",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞22",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞22"
+      },
+      {
+        "id": "word-23",
+        "title": "23",
+        "sentences": [
+          {
+            "zh": "底",
+            "pinyin": "dǐ",
+            "ja": "末、終わり",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.13 生詞23",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.13 生詞23"
+      },
+      {
+        "id": "word-24",
+        "title": "24",
+        "sentences": [
+          {
+            "zh": "羡慕",
+            "pinyin": "xiànmù",
+            "ja": "うらやましく思う",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 生詞24",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "動",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.14 生詞24"
+      },
+      {
+        "id": "word-25",
+        "title": "25",
+        "sentences": [
+          {
+            "zh": "爱人",
+            "pinyin": "àiren",
+            "ja": "夫又は妻、呼称に用いる",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 生詞25",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "名",
+        "meaningOrigin": "textbook",
+        "notes": "",
+        "sourceRef": "p.14 生詞25"
+      },
+      {
+        "id": "word-spring-festival",
+        "title": "固有名詞 · 春节",
+        "sentences": [
+          {
+            "zh": "春节",
+            "pinyin": "Chūn Jié",
+            "ja": "旧暦の正月",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.14 固有名詞",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "wordClass": "固有名詞",
+        "meaningOrigin": "textbook",
+        "notes": "原本では「专名（固有名詞）」として生詞1〜25と別に掲載されています。",
+        "sourceRef": "p.14 固有名詞"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你们国家是几小时工作制？",
+            "pinyin": "Nǐmen guójiā shì jǐ xiǎoshí gōngzuòzhì?",
+            "ja": "あなたの国は何時間労働制ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我们国家一般是八小时工作制。",
+              "pinyin": "Wǒmen guójiā yìbān shì bā xiǎoshí gōngzuòzhì.",
+              "ja": "私の国は一般的に8時間労働制です。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "一般",
+              "pinyin": "yìbān",
+              "ja": "一般的な、通常の"
+            },
+            {
+              "zh": "小时",
+              "pinyin": "xiǎoshí",
+              "ja": "時間（長さの単位）"
+            },
+            {
+              "zh": "工作制",
+              "pinyin": "gōngzuòzhì",
+              "ja": "労働制度"
+            }
+          ],
+          "grammar": "「是＋時間数＋工作制」で労働時間制度を述べます。",
+          "reason": "「几小时」への答えに具体的な時間数を使った一例です。国・職場に合わせて答えを変えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "你一星期工作几天？",
+            "pinyin": "Nǐ yì xīngqī gōngzuò jǐ tiān?",
+            "ja": "1週間に何日働きますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我一星期工作五天。",
+              "pinyin": "Wǒ yì xīngqī gōngzuò wǔ tiān.",
+              "ja": "私は1週間に5日働きます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "働く、仕事"
+            },
+            {
+              "zh": "五天",
+              "pinyin": "wǔ tiān",
+              "ja": "5日"
+            },
+            {
+              "zh": "每周",
+              "pinyin": "měi zhōu",
+              "ja": "毎週"
+            }
+          ],
+          "grammar": "「一星期」で頻度の範囲、「五天」で日数を示します。",
+          "reason": "「几天」と聞かれたので、働く日数を具体的に答えています。実際の日数に置き換えて構いません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-3",
+        "title": "1（3）",
+        "sentences": [
+          {
+            "zh": "你工作（学习）的地方在城里还是在郊区？离家多远？",
+            "pinyin": "Nǐ gōngzuò (xuéxí) de dìfang zài chénglǐ háishi zài jiāoqū? Lí jiā duō yuǎn?",
+            "ja": "仕事（勉強）をする場所は市内ですか、郊外ですか。家からどのくらい離れていますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我工作的地方在郊区，离家三公里。",
+              "pinyin": "Wǒ gōngzuò de dìfang zài jiāoqū, lí jiā sān gōnglǐ.",
+              "ja": "私の職場は郊外にあり、家から3キロ離れています。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "郊区",
+              "pinyin": "jiāoqū",
+              "ja": "郊外"
+            },
+            {
+              "zh": "离",
+              "pinyin": "lí",
+              "ja": "〜から（距離）"
+            },
+            {
+              "zh": "三公里",
+              "pinyin": "sān gōnglǐ",
+              "ja": "3キロメートル"
+            }
+          ],
+          "grammar": "「还是」の選択疑問と、「离＋起点＋距離」を組み合わせます。",
+          "reason": "場所の選択と距離の両方に答えています。学生なら「我学习的地方」としても答えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-4",
+        "title": "1（4）",
+        "sentences": [
+          {
+            "zh": "你怎么去上班（上学）？",
+            "pinyin": "Nǐ zěnme qù shàngbān (shàngxué)?",
+            "ja": "どうやって出勤（通学）しますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我骑自行车去上班。",
+              "pinyin": "Wǒ qí zìxíngchē qù shàngbān.",
+              "ja": "私は自転車で出勤します。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "骑自行车",
+              "pinyin": "qí zìxíngchē",
+              "ja": "自転車に乗る"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            }
+          ],
+          "grammar": "「怎么」で手段を聞かれたら、乗り物や方法を動詞句で答えます。",
+          "reason": "自転車という通勤手段を示しています。通学・バス・徒歩など実際の状況に変えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-5",
+        "title": "1（5）",
+        "sentences": [
+          {
+            "zh": "你一年有多长时间的假期？",
+            "pinyin": "Nǐ yì nián yǒu duō cháng shíjiān de jiàqī?",
+            "ja": "1年間にどのくらいの休暇がありますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (5)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我一年有十天的假期。",
+              "pinyin": "Wǒ yì nián yǒu shí tiān de jiàqī.",
+              "ja": "私は1年間に10日の休暇があります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (5) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "十天",
+              "pinyin": "shí tiān",
+              "ja": "10日"
+            },
+            {
+              "zh": "假期",
+              "pinyin": "jiàqī",
+              "ja": "休暇の期間"
+            }
+          ],
+          "grammar": "「有＋時間の長さ＋的＋假期」で休暇の期間を述べます。",
+          "reason": "「多长时间」を具体的な日数で答えた一例です。各自の休暇日数に合わせて答えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-6",
+        "title": "1（6）",
+        "sentences": [
+          {
+            "zh": "你们国家最重要的节日是什么节？节日放多长时间的假？",
+            "pinyin": "Nǐmen guójiā zuì zhòngyào de jiérì shì shénme jié? Jiérì fàng duō cháng shíjiān de jià?",
+            "ja": "あなたの国で最も重要な祝日は何ですか。その祝日はどのくらい休みになりますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18 練習1 (6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我们国家最重要的节日是春节，一般放七天假。",
+              "pinyin": "Wǒmen guójiā zuì zhòngyào de jiérì shì Chūnjié, yìbān fàng qī tiān jià.",
+              "ja": "私の国で最も重要な祝日は春節で、一般的に7日休みます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18 練習1 (6) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "重要",
+              "pinyin": "zhòngyào",
+              "ja": "重要である"
+            },
+            {
+              "zh": "节日",
+              "pinyin": "jiérì",
+              "ja": "祝祭日、記念日"
+            },
+            {
+              "zh": "春节",
+              "pinyin": "Chūnjié",
+              "ja": "春節、旧暦の正月"
+            },
+            {
+              "zh": "放假",
+              "pinyin": "fàngjià",
+              "ja": "休む"
+            }
+          ],
+          "grammar": "前半の「是什么」と後半の休暇の長さを、2つとも答えます。",
+          "reason": "中国を想定した会話用の一例です。現在の法定休日を断定するものではなく、国・年・職場に合わせて内容を変えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（几）\nB：他每周工作五天。",
+            "pinyin": "A: ____? (Jǐ) B: Tā měi zhōu gōngzuò wǔ tiān.",
+            "ja": "A：＿＿＿＿？（「几」を使う） B：彼は毎週5日働きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿？（几）\nB：他在这儿工作五年了。",
+            "pinyin": "A: ____? (Jǐ) B: Tā zài zhèr gōngzuò wǔ nián le.",
+            "ja": "A：＿＿＿＿？（「几」を使う） B：彼はここで働いて5年になります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿？＿＿＿＿？（几）\nB：他上午九点上班，下午五点下班。",
+            "pinyin": "A: ____? ____? (Jǐ) B: Tā shàngwǔ jiǔ diǎn shàngbān, xiàwǔ wǔ diǎn xiàbān.",
+            "ja": "A：＿＿＿＿？＿＿＿＿？（「几」を使う） B：彼は午前9時に出勤し、午後5時に退勤します。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他每周工作几天？",
+              "pinyin": "Tā měi zhōu gōngzuò jǐ tiān?",
+              "ja": "彼は毎週何日働きますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "他在这儿工作几年了？",
+              "pinyin": "Tā zài zhèr gōngzuò jǐ nián le?",
+              "ja": "彼はここで働いて何年になりますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "他上午几点上班？下午几点下班？",
+              "pinyin": "Tā shàngwǔ jǐ diǎn shàngbān? Xiàwǔ jǐ diǎn xiàbān?",
+              "ja": "彼は午前何時に出勤しますか。午後何時に退勤しますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "几天",
+              "pinyin": "jǐ tiān",
+              "ja": "何日"
+            },
+            {
+              "zh": "几年",
+              "pinyin": "jǐ nián",
+              "ja": "何年"
+            },
+            {
+              "zh": "几点",
+              "pinyin": "jǐ diǎn",
+              "ja": "何時"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            },
+            {
+              "zh": "下班",
+              "pinyin": "xiàbān",
+              "ja": "退勤（する）"
+            }
+          ],
+          "grammar": "「几＋時間の単位」。日数は几天、年数は几年、時刻は几点です。",
+          "reason": "原本の3組すべてに答えています。「五天」「五年」「九点・五点」に対応する単位を使い、3組目では出勤・退勤の両方を尋ねます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多长）\nB：我每天上下班要花三个多小时。",
+            "pinyin": "A: ____? (Duō cháng) B: Wǒ měitiān shàng xià bān yào huā sān ge duō xiǎoshí.",
+            "ja": "A：＿＿＿＿？（「多长」を使う） B：私は毎日の通勤に3時間あまりかかります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你每天上下班要花多长时间？",
+              "pinyin": "Nǐ měitiān shàng xià bān yào huā duō cháng shíjiān?",
+              "ja": "毎日の通勤にどのくらいの時間がかかりますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どのくらいの時間・期間"
+            },
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            },
+            {
+              "zh": "下班",
+              "pinyin": "xiàbān",
+              "ja": "退勤（する）"
+            }
+          ],
+          "grammar": "「花＋多长时间」で必要な時間の長さを尋ねます。",
+          "reason": "答えの「三个多小时」に対応する期間の疑問表現を使っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-3",
+        "title": "2（3）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多长）\nB：我学汉语学了一年多。",
+            "pinyin": "A: ____? (Duō cháng) B: Wǒ xué Hànyǔ xuéle yì nián duō.",
+            "ja": "A：＿＿＿＿？（「多长」を使う） B：中国語を1年あまり勉強しました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你学汉语学了多长时间？",
+              "pinyin": "Nǐ xué Hànyǔ xuéle duō cháng shíjiān?",
+              "ja": "中国語をどのくらいの期間勉強しましたか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "学汉语",
+              "pinyin": "xué Hànyǔ",
+              "ja": "中国語を学ぶ"
+            },
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どのくらいの時間・期間"
+            }
+          ],
+          "grammar": "動詞を繰り返す「学汉语＋学了＋時間」の形で尋ねます。",
+          "reason": "「一年多」という長さに対して「多长时间」を使い、目的語の位置も原本の語順に対応させています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-4",
+        "title": "2（4）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多）\nB：他今年二十了。",
+            "pinyin": "A: ____? (Duō) B: Tā jīnnián èrshí le.",
+            "ja": "A：＿＿＿＿？（「多」を使う） B：彼は今年20歳です。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他今年多大了？",
+              "pinyin": "Tā jīnnián duō dà le?",
+              "ja": "彼は今年何歳ですか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多大",
+              "pinyin": "duō dà",
+              "ja": "何歳、どのくらい大きい"
+            }
+          ],
+          "grammar": "年齢には「多大」を使います。",
+          "reason": "「二十」はこの会話では年齢の答えなので、「多少」ではなく「多大」で尋ねます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-5",
+        "title": "2（5）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多远）＿＿＿＿？（多长）\nB：不太远，再走五分钟就到了。",
+            "pinyin": "A: ____? (Duō yuǎn) ____? (Duō cháng) B: Bú tài yuǎn, zài zǒu wǔ fēnzhōng jiù dào le.",
+            "ja": "A：＿＿＿＿？（距離）＿＿＿＿？（時間） B：あまり遠くありません。あと5分歩けば着きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (5)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "离这儿有多远？还要走多长时间？",
+              "pinyin": "Lí zhèr yǒu duō yuǎn? Hái yào zǒu duō cháng shíjiān?",
+              "ja": "ここからどのくらい遠いですか。あとどのくらい歩く必要がありますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (5) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多远",
+              "pinyin": "duō yuǎn",
+              "ja": "どのくらい遠い"
+            },
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どのくらいの時間・期間"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            }
+          ],
+          "grammar": "「多远」は距離、「多长时间」は所要時間です。",
+          "reason": "「不太远」と「五分钟」の2つの答えに対応する疑問文を両方完成させています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-6",
+        "title": "2（6）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多少）\nB：每个月我工作二十六天。",
+            "pinyin": "A: ____? (Duōshao) B: Měi ge yuè wǒ gōngzuò èrshíliù tiān.",
+            "ja": "A：＿＿＿＿？（「多少」を使う） B：私は毎月26日働きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "每个月你工作多少天？",
+              "pinyin": "Měi ge yuè nǐ gōngzuò duōshao tiān?",
+              "ja": "毎月何日働きますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (6) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多少天",
+              "pinyin": "duōshao tiān",
+              "ja": "何日間"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "働く、仕事"
+            }
+          ],
+          "grammar": "「多少＋単位」で日数を尋ねます。",
+          "reason": "指定語「多少」を使い、答えの「二十六天」と同じ時間単位で尋ねています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-7",
+        "title": "2（7）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（多少）\nB：我们班有十一个人。",
+            "pinyin": "A: ____? (Duōshao) B: Wǒmen bān yǒu shíyí ge rén.",
+            "ja": "A：＿＿＿＿？（「多少」を使う） B：私たちのクラスは11人です。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.18–19 練習2 (7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你们班有多少人？",
+              "pinyin": "Nǐmen bān yǒu duōshao rén?",
+              "ja": "あなたたちのクラスには何人いますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.18–19 練習2 (7) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多少人",
+              "pinyin": "duōshao rén",
+              "ja": "何人"
+            }
+          ],
+          "grammar": "「有多少人」で人数を尋ねます。",
+          "reason": "答えの「十一个人」は人数なので「多少人」を用います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "学校离家远一点儿，但坐车还是很方便的。",
+            "pinyin": "Xuéxiào lí jiā yuǎn yìdiǎnr, dàn zuò chē háishi hěn fāngbiàn de.",
+            "ja": "学校は家から少し遠いですが、車に乗ればやはり便利です。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "学校离家远一点儿，不过坐车还是很方便的。",
+              "pinyin": "Xuéxiào lí jiā yuǎn yìdiǎnr, búguò zuò chē háishi hěn fāngbiàn de.",
+              "ja": "学校は家から少し遠いです。ただ、車に乗ればやはり便利です。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "不过",
+              "pinyin": "búguò",
+              "ja": "ただし、しかし"
+            },
+            {
+              "zh": "离",
+              "pinyin": "lí",
+              "ja": "〜から（距離）"
+            },
+            {
+              "zh": "很方便",
+              "pinyin": "hěn fāngbiàn",
+              "ja": "とても便利"
+            }
+          ],
+          "grammar": "見本に従い、逆接の「但」を「不过」に置き換えます。",
+          "reason": "距離はあるが交通は便利、という元の意味を保って「不过」を使っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-2",
+        "title": "3（2）",
+        "sentences": [
+          {
+            "zh": "这几天他非常忙，但明天可以休息。",
+            "pinyin": "Zhè jǐ tiān tā fēicháng máng, dàn míngtiān kěyǐ xiūxi.",
+            "ja": "ここ数日彼は非常に忙しいですが、明日は休めます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这几天他非常忙，不过明天可以休息。",
+              "pinyin": "Zhè jǐ tiān tā fēicháng máng, búguò míngtiān kěyǐ xiūxi.",
+              "ja": "ここ数日彼は非常に忙しいです。ただ、明日は休めます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "非常忙",
+              "pinyin": "fēicháng máng",
+              "ja": "非常に忙しい"
+            },
+            {
+              "zh": "不过",
+              "pinyin": "búguò",
+              "ja": "ただし、しかし"
+            },
+            {
+              "zh": "休息",
+              "pinyin": "xiūxi",
+              "ja": "休む"
+            }
+          ],
+          "grammar": "「但」と「不过」はここでは前後を逆接で結びます。",
+          "reason": "忙しいことと明日休めることの対比を保っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-3",
+        "title": "3（3）",
+        "sentences": [
+          {
+            "zh": "他病了很长时间，但这几天好多了。",
+            "pinyin": "Tā bìngle hěn cháng shíjiān, dàn zhè jǐ tiān hǎo duō le.",
+            "ja": "彼は長い間病気でしたが、この数日でずっとよくなりました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他病了很长时间，不过这几天好多了。",
+              "pinyin": "Tā bìngle hěn cháng shíjiān, búguò zhè jǐ tiān hǎo duō le.",
+              "ja": "彼は長い間病気でした。ただ、この数日でずっとよくなりました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "不过",
+              "pinyin": "búguò",
+              "ja": "ただし、しかし"
+            },
+            {
+              "zh": "好多了",
+              "pinyin": "hǎo duō le",
+              "ja": "ずっとよくなった"
+            }
+          ],
+          "grammar": "「好多了」は状態が大きく改善したことを表します。",
+          "reason": "逆接を「不过」に変え、回復したという後半の内容をそのまま残しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-4",
+        "title": "3（4）",
+        "sentences": [
+          {
+            "zh": "他每天用一小时听音乐。",
+            "pinyin": "Tā měitiān yòng yì xiǎoshí tīng yīnyuè.",
+            "ja": "彼は毎日1時間を音楽を聴くことに使います。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他每天花一个小时听音乐。",
+              "pinyin": "Tā měitiān huā yí ge xiǎoshí tīng yīnyuè.",
+              "ja": "彼は毎日音楽を聴くのに1時間を費やします。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "每天",
+              "pinyin": "měitiān",
+              "ja": "毎日"
+            },
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "小时",
+              "pinyin": "xiǎoshí",
+              "ja": "時間（長さの単位）"
+            },
+            {
+              "zh": "听音乐",
+              "pinyin": "tīng yīnyuè",
+              "ja": "音楽を聴く"
+            }
+          ],
+          "grammar": "見本の「花＋時間＋動詞句」を使います。「一个小时」は1時間です。",
+          "reason": "「用一小时」を「花一个小时」にして、何に時間を使うかを後ろに置きました。元の時間の長さは変えていません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-5",
+        "title": "3（5）",
+        "sentences": [
+          {
+            "zh": "我上下班路上要用三个多小时。",
+            "pinyin": "Wǒ shàng xià bān lùshang yào yòng sān ge duō xiǎoshí.",
+            "ja": "私の通勤の道中には3時間あまりかかります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (5)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我上下班路上要花三个多小时的时间。",
+              "pinyin": "Wǒ shàng xià bān lùshang yào huā sān ge duō xiǎoshí de shíjiān.",
+              "ja": "私の通勤の道中には3時間あまりの時間がかかります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (5) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            },
+            {
+              "zh": "下班",
+              "pinyin": "xiàbān",
+              "ja": "退勤（する）"
+            },
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "三个多小时",
+              "pinyin": "sān ge duō xiǎoshí",
+              "ja": "3時間あまり"
+            }
+          ],
+          "grammar": "「花＋時間」で所要時間を言い表せます。",
+          "reason": "原文の「三个多小时」という長さを変えず、「用」を「花」に書き換えています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-6",
+        "title": "3（6）",
+        "sentences": [
+          {
+            "zh": "我买了两本书，一共四十五块四。",
+            "pinyin": "Wǒ mǎile liǎng běn shū, yígòng sìshíwǔ kuài sì.",
+            "ja": "私は本を2冊買い、合計45元4角でした。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我花了四十五块四买了两本书。",
+              "pinyin": "Wǒ huāle sìshíwǔ kuài sì mǎile liǎng běn shū.",
+              "ja": "私は45元4角を使って本を2冊買いました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (6) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "四十五块四",
+              "pinyin": "sìshíwǔ kuài sì",
+              "ja": "45元4角"
+            },
+            {
+              "zh": "买",
+              "pinyin": "mǎi",
+              "ja": "買う"
+            },
+            {
+              "zh": "两本书",
+              "pinyin": "liǎng běn shū",
+              "ja": "本2冊"
+            }
+          ],
+          "grammar": "「花」は時間だけでなくお金を費やす場合にも使います。",
+          "reason": "金額と購入内容の両方を残し、「花了＋金額＋買ったもの」の形にしました。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-7",
+        "title": "3（7）",
+        "sentences": [
+          {
+            "zh": "我的朋友用了很多钱修理他那辆车。",
+            "pinyin": "Wǒ de péngyou yòngle hěn duō qián xiūlǐ tā nà liàng chē.",
+            "ja": "私の友人はあの車を修理するのに多くのお金を使いました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我的朋友花了很多钱修理他那辆车。",
+              "pinyin": "Wǒ de péngyou huāle hěn duō qián xiūlǐ tā nà liàng chē.",
+              "ja": "私の友人はあの車を修理するのに多くのお金を費やしました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (7) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "修理",
+              "pinyin": "xiūlǐ",
+              "ja": "修理する"
+            },
+            {
+              "zh": "那辆车",
+              "pinyin": "nà liàng chē",
+              "ja": "あの車"
+            }
+          ],
+          "grammar": "「花＋金額＋動詞句」で支出の目的を続けます。",
+          "reason": "「用了很多钱」を「花了很多钱」にして、修理した車の情報を保っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-8",
+        "title": "3（8）",
+        "sentences": [
+          {
+            "zh": "你去教室吧，我马上就到。",
+            "pinyin": "Nǐ qù jiàoshì ba, wǒ mǎshàng jiù dào.",
+            "ja": "教室へ行っていてください。私はすぐに着きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (8)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你先去教室吧，我马上就到。",
+              "pinyin": "Nǐ xiān qù jiàoshì ba, wǒ mǎshàng jiù dào.",
+              "ja": "先に教室へ行っていてください。私はすぐに着きます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (8) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "先",
+              "pinyin": "xiān",
+              "ja": "まず"
+            },
+            {
+              "zh": "教室",
+              "pinyin": "jiàoshì",
+              "ja": "教室"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            }
+          ],
+          "grammar": "見本の「先」で、後の動作より先にすることを示します。",
+          "reason": "相手が先に教室へ行き、自分はすぐ後に到着するという順序を明確にしました。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-9",
+        "title": "3（9）",
+        "sentences": [
+          {
+            "zh": "谁最早到教室的？",
+            "pinyin": "Shéi zuì zǎo dào jiàoshì de?",
+            "ja": "誰がいちばん早く教室に着いたのですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (9)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "谁最先到教室的？",
+              "pinyin": "Shéi zuì xiān dào jiàoshì de?",
+              "ja": "誰がいちばん先に教室に着いたのですか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (9) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "先",
+              "pinyin": "xiān",
+              "ja": "まず"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "教室",
+              "pinyin": "jiàoshì",
+              "ja": "教室"
+            }
+          ],
+          "grammar": "「最先」は順序が最も前であることを表します。",
+          "reason": "到着の順序を「最先」で言い換えています。原文の「的」を残しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-10",
+        "title": "3（10）",
+        "sentences": [
+          {
+            "zh": "你吃点儿东西以后再喝酒。",
+            "pinyin": "Nǐ chī diǎnr dōngxi yǐhòu zài hē jiǔ.",
+            "ja": "何か少し食べてからお酒を飲んでください。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (10)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你喝酒以前先吃点儿东西。",
+              "pinyin": "Nǐ hē jiǔ yǐqián xiān chī diǎnr dōngxi.",
+              "ja": "お酒を飲む前に、まず何か少し食べてください。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (10) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "以前",
+              "pinyin": "yǐqián",
+              "ja": "〜する前"
+            },
+            {
+              "zh": "先",
+              "pinyin": "xiān",
+              "ja": "まず"
+            },
+            {
+              "zh": "吃",
+              "pinyin": "chī",
+              "ja": "食べる"
+            },
+            {
+              "zh": "喝酒",
+              "pinyin": "hē jiǔ",
+              "ja": "酒を飲む"
+            }
+          ],
+          "grammar": "「A以后再B」は「B以前先A」に書き換えられます。",
+          "reason": "食べるのが先で飲むのが後、という元の順序を変えていません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-11",
+        "title": "3（11）",
+        "sentences": [
+          {
+            "zh": "上星期五以后我就没见过他。",
+            "pinyin": "Shàng xīngqīwǔ yǐhòu wǒ jiù méi jiànguo tā.",
+            "ja": "先週の金曜日以降、彼に会っていません。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (11)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "从上星期五到现在我就没见过他。",
+              "pinyin": "Cóng shàng xīngqīwǔ dào xiànzài wǒ jiù méi jiànguo tā.",
+              "ja": "先週の金曜日から今まで、彼に会っていません。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (11) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从",
+              "pinyin": "cóng",
+              "ja": "〜から"
+            },
+            {
+              "zh": "上星期五",
+              "pinyin": "shàng xīngqīwǔ",
+              "ja": "先週の金曜日"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "现在",
+              "pinyin": "xiànzài",
+              "ja": "今"
+            },
+            {
+              "zh": "没见过",
+              "pinyin": "méi jiànguo",
+              "ja": "会っていない"
+            }
+          ],
+          "grammar": "「从＋開始時点＋到＋終了時点」で期間を示します。",
+          "reason": "元の「以后」を、先週金曜日から今までという範囲で表しました。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-12",
+        "title": "3（12）",
+        "sentences": [
+          {
+            "zh": "他小时候喜欢看书，现在也喜欢看书。",
+            "pinyin": "Tā xiǎoshíhou xǐhuan kàn shū, xiànzài yě xǐhuan kàn shū.",
+            "ja": "彼は子供のころ本を読むのが好きで、今も好きです。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (12)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他从小时候到现在都喜欢看书。",
+              "pinyin": "Tā cóng xiǎoshíhou dào xiànzài dōu xǐhuan kàn shū.",
+              "ja": "彼は子供のころから今まで、ずっと本を読むのが好きです。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (12) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从",
+              "pinyin": "cóng",
+              "ja": "〜から"
+            },
+            {
+              "zh": "小时候",
+              "pinyin": "xiǎoshíhou",
+              "ja": "子供のころ"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "现在",
+              "pinyin": "xiànzài",
+              "ja": "今"
+            },
+            {
+              "zh": "都",
+              "pinyin": "dōu",
+              "ja": "どの範囲にも当てはまる"
+            },
+            {
+              "zh": "看书",
+              "pinyin": "kàn shū",
+              "ja": "本を読む"
+            }
+          ],
+          "grammar": "「从……到……都……」で範囲全体に共通することを述べます。",
+          "reason": "子供時代と現在の両方で読書が好き、という内容をまとめています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-13",
+        "title": "3（13）",
+        "sentences": [
+          {
+            "zh": "美国离中国有多远？",
+            "pinyin": "Měiguó lí Zhōngguó yǒu duō yuǎn?",
+            "ja": "アメリカは中国からどのくらい離れていますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.19–20 練習3 (13)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "从美国到中国有多远？",
+              "pinyin": "Cóng Měiguó dào Zhōngguó yǒu duō yuǎn?",
+              "ja": "アメリカから中国まではどのくらいの距離ですか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.19–20 練習3 (13) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从",
+              "pinyin": "cóng",
+              "ja": "〜から"
+            },
+            {
+              "zh": "美国",
+              "pinyin": "Měiguó",
+              "ja": "アメリカ"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "中国",
+              "pinyin": "Zhōngguó",
+              "ja": "中国"
+            },
+            {
+              "zh": "多远",
+              "pinyin": "duō yuǎn",
+              "ja": "どのくらい遠い"
+            }
+          ],
+          "grammar": "「A离B有多远」と「从A到B有多远」は距離を尋ねる形です。",
+          "reason": "起点と終点を変えず、「从……到……」で同じ距離を尋ねています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "他说今天没空儿，不去商店了，＿＿＿＿明天可以去。（因为／不过／只是）",
+            "pinyin": "Tā shuō jīntiān méi kòngr, bú qù shāngdiàn le, ____ míngtiān kěyǐ qù. (Yīnwèi / búguò / zhǐshì)",
+            "ja": "彼は今日は暇がなく店に行かないが、＿＿＿＿明日は行けると言いました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他说今天没空儿，不去商店了，不过明天可以去。",
+              "pinyin": "Tā shuō jīntiān méi kòngr, bú qù shāngdiàn le, búguò míngtiān kěyǐ qù.",
+              "ja": "彼は今日は暇がなく店に行かないが、明日は行けると言いました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "有空儿",
+              "pinyin": "yǒu kòngr",
+              "ja": "暇がある"
+            },
+            {
+              "zh": "不过",
+              "pinyin": "búguò",
+              "ja": "ただし、しかし"
+            },
+            {
+              "zh": "商店",
+              "pinyin": "shāngdiàn",
+              "ja": "店"
+            }
+          ],
+          "grammar": "「不过」で前の内容に対する補足・逆接を示します。",
+          "reason": "今日は行けないが明日は行ける、という対比なので「不过」を選びます。ここで「只是」は制限を加える意味になり、意図に合いません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "今天我不上班，＿＿＿＿是休息日。（还是／因为／不过）",
+            "pinyin": "Jīntiān wǒ bú shàngbān, ____ shì xiūxirì. (Háishi / yīnwèi / búguò)",
+            "ja": "今日は出勤しません。＿＿＿＿休日だからです。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "今天我不上班，因为是休息日。",
+              "pinyin": "Jīntiān wǒ bú shàngbān, yīnwèi shì xiūxirì.",
+              "ja": "今日は休日なので出勤しません。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            },
+            {
+              "zh": "休息",
+              "pinyin": "xiūxi",
+              "ja": "休む"
+            }
+          ],
+          "grammar": "「因为」は理由を導きます。",
+          "reason": "出勤しない理由が休日であることなので、原因・理由を表す「因为」を選びます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-3",
+        "title": "4（3）",
+        "sentences": [
+          {
+            "zh": "格林放＿＿＿＿时间的假？（多少／多／多长）",
+            "pinyin": "Gélín fàng ____ shíjiān de jià? (Duōshao / duō / duō cháng)",
+            "ja": "グリーンさんはどのくらいの期間休暇を取りますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "格林放多长时间的假？",
+              "pinyin": "Gélín fàng duō cháng shíjiān de jià?",
+              "ja": "グリーンさんはどのくらいの期間休暇を取りますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どのくらいの時間・期間"
+            },
+            {
+              "zh": "放假",
+              "pinyin": "fàngjià",
+              "ja": "休む"
+            }
+          ],
+          "grammar": "「多长时间」は時間の長さを問う基本表現です。",
+          "reason": "後ろが「时间」なので、期間の長さを表す「多长」が教科書の文型に合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-4",
+        "title": "4（4）",
+        "sentences": [
+          {
+            "zh": "我学汉语＿＿＿＿。（两年／学了两年／两年时间）",
+            "pinyin": "Wǒ xué Hànyǔ ____. (Liǎng nián / xuéle liǎng nián / liǎng nián shíjiān)",
+            "ja": "私は中国語を＿＿＿＿。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我学汉语学了两年。",
+              "pinyin": "Wǒ xué Hànyǔ xuéle liǎng nián.",
+              "ja": "私は中国語を2年間勉強しました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "学汉语",
+              "pinyin": "xué Hànyǔ",
+              "ja": "中国語を学ぶ"
+            },
+            {
+              "zh": "两年",
+              "pinyin": "liǎng nián",
+              "ja": "2年"
+            }
+          ],
+          "grammar": "「動詞＋目的語＋動詞＋了＋時量補語」の形です。",
+          "reason": "目的語「汉语」がすでにあるので、選択肢では動詞を繰り返す「学了两年」が合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-5",
+        "title": "4（5）",
+        "sentences": [
+          {
+            "zh": "这顿饭＿＿＿＿。（两个小时我们吃了／我们两个小时吃了／我们吃了两个小时）",
+            "pinyin": "Zhè dùn fàn ____. (Liǎng ge xiǎoshí wǒmen chīle / wǒmen liǎng ge xiǎoshí chīle / wǒmen chīle liǎng ge xiǎoshí)",
+            "ja": "この食事を＿＿＿＿。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (5)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这顿饭我们吃了两个小时。",
+              "pinyin": "Zhè dùn fàn wǒmen chīle liǎng ge xiǎoshí.",
+              "ja": "この食事には2時間かかりました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (5) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "这顿饭",
+              "pinyin": "zhè dùn fàn",
+              "ja": "この食事"
+            },
+            {
+              "zh": "吃",
+              "pinyin": "chī",
+              "ja": "食べる"
+            },
+            {
+              "zh": "两个小时",
+              "pinyin": "liǎng ge xiǎoshí",
+              "ja": "2時間"
+            }
+          ],
+          "grammar": "目的語を話題として先に置き、「主語＋動詞＋了＋時間」を続けます。",
+          "reason": "食べていた時間は動詞「吃了」の後に置くので、3番目の語順を選びます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-6",
+        "title": "4（6）",
+        "sentences": [
+          {
+            "zh": "我没听＿＿＿＿他说的话。（得懂／懂／懂了）",
+            "pinyin": "Wǒ méi tīng ____ tā shuō de huà. (Dedǒng / dǒng / dǒng le)",
+            "ja": "私は彼の話したことを聞いて＿＿＿＿。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20 練習4 (6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我没听懂他说的话。",
+              "pinyin": "Wǒ méi tīngdǒng tā shuō de huà.",
+              "ja": "私は彼の話したことを聞き取って理解できませんでした。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20 練習4 (6) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "听懂",
+              "pinyin": "tīngdǒng",
+              "ja": "聞いて理解する"
+            },
+            {
+              "zh": "说的话",
+              "pinyin": "shuō de huà",
+              "ja": "話した内容"
+            }
+          ],
+          "grammar": "実際の結果の否定は「没＋動詞＋結果補語」。",
+          "reason": "理解という結果に至らなかったので「没听懂」です。可能補語の「听得懂」や完了の「了」をこの空欄に入れません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "我不坐公司的＿＿＿＿上班，我骑车去。",
+            "pinyin": "Wǒ bú zuò gōngsī de ____ shàngbān, wǒ qí chē qù.",
+            "ja": "私は会社の＿＿＿＿で出勤せず、自転車で行きます。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我不坐公司的班车上班，我骑车去。",
+              "pinyin": "Wǒ bú zuò gōngsī de bānchē shàngbān, wǒ qí chē qù.",
+              "ja": "私は会社の送迎バスで出勤せず、自転車で行きます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "班车",
+              "pinyin": "bānchē",
+              "ja": "会社のバス"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            }
+          ],
+          "grammar": "「坐＋乗り物」で乗車を表します。",
+          "reason": "会社が用意する通勤用の乗り物は「班车」です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "欧美国家最＿＿＿＿的＿＿＿＿节日是圣诞节。",
+            "pinyin": "Ōuměi guójiā zuì ____ de ____ jiérì shì Shèngdànjié.",
+            "ja": "欧米諸国で最も＿＿＿＿な＿＿＿＿的祝日はクリスマスです。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "欧美国家最重要的传统节日是圣诞节。",
+              "pinyin": "Ōuměi guójiā zuì zhòngyào de chuántǒng jiérì shì Shèngdànjié.",
+              "ja": "欧米諸国で最も重要な伝統的祝日はクリスマスです。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "重要",
+              "pinyin": "zhòngyào",
+              "ja": "重要である"
+            },
+            {
+              "zh": "传统",
+              "pinyin": "chuántǒng",
+              "ja": "伝統"
+            },
+            {
+              "zh": "节日",
+              "pinyin": "jiérì",
+              "ja": "祝祭日、記念日"
+            },
+            {
+              "zh": "圣诞节",
+              "pinyin": "Shèngdànjié",
+              "ja": "クリスマス"
+            }
+          ],
+          "grammar": "「最＋形容詞＋的＋名詞」で最上級の修飾を作ります。",
+          "reason": "語群の「重要」と「传统」を使い、2つの空欄を両方埋めています。内容は原本の練習文として保持しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "这个月我＿＿＿＿看完这本书。",
+            "pinyin": "Zhè ge yuè wǒ ____ kànwán zhè běn shū.",
+            "ja": "今月、私はこの本を読み終える＿＿＿＿。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这个月我要看完这本书。",
+              "pinyin": "Zhè ge yuè wǒ yào kànwán zhè běn shū.",
+              "ja": "今月、私はこの本を読み終えるつもりです。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "这个月",
+              "pinyin": "zhè ge yuè",
+              "ja": "今月"
+            },
+            {
+              "zh": "要",
+              "pinyin": "yào",
+              "ja": "必要がある、〜するつもり"
+            }
+          ],
+          "grammar": "「要＋動詞句」は意志・予定を表せます。「看完」は読み終える結果です。",
+          "reason": "今月の予定を述べる文脈として「要」を選びました。「能」を使って可能性を述べる読み方も成り立ち、語群問題には別解があり得ます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "我的公司离家很远，在＿＿＿＿，上下班＿＿＿＿坐三小时公共汽车。",
+            "pinyin": "Wǒ de gōngsī lí jiā hěn yuǎn, zài ____, shàng xià bān ____ zuò sān xiǎoshí gōnggòng qìchē.",
+            "ja": "私の会社は家から遠い＿＿＿＿にあり、通勤には3時間バスに乗る＿＿＿＿があります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我的公司离家很远，在郊区，上下班要坐三小时公共汽车。",
+              "pinyin": "Wǒ de gōngsī lí jiā hěn yuǎn, zài jiāoqū, shàng xià bān yào zuò sān xiǎoshí gōnggòng qìchē.",
+              "ja": "私の会社は家から遠く郊外にあり、通勤には3時間バスに乗る必要があります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "离",
+              "pinyin": "lí",
+              "ja": "〜から（距離）"
+            },
+            {
+              "zh": "郊区",
+              "pinyin": "jiāoqū",
+              "ja": "郊外"
+            },
+            {
+              "zh": "要",
+              "pinyin": "yào",
+              "ja": "必要がある、〜するつもり"
+            },
+            {
+              "zh": "三小时",
+              "pinyin": "sān xiǎoshí",
+              "ja": "3時間"
+            }
+          ],
+          "grammar": "「在＋場所」と「要＋動詞句」で所在地と必要を述べます。",
+          "reason": "1つ目は場所の「郊区」、2つ目は必要を表す「要」です。2空欄とも完成させています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "上个月＿＿＿＿我的朋友去上海了，这个月＿＿＿＿回北京。",
+            "pinyin": "Shàng ge yuè ____ wǒ de péngyou qù Shànghǎi le, zhè ge yuè ____ huí Běijīng.",
+            "ja": "先月の＿＿＿＿に友人が上海へ行き、今月の＿＿＿＿に北京へ戻ります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (5)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "上个月中旬我的朋友去上海了，这个月月底回北京。",
+              "pinyin": "Shàng ge yuè zhōngxún wǒ de péngyou qù Shànghǎi le, zhè ge yuè yuèdǐ huí Běijīng.",
+              "ja": "先月中旬に友人が上海へ行き、今月末に北京へ戻ります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (5) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "中旬",
+              "pinyin": "zhōngxún",
+              "ja": "中旬"
+            },
+            {
+              "zh": "月底",
+              "pinyin": "yuèdǐ",
+              "ja": "月末"
+            },
+            {
+              "zh": "上海",
+              "pinyin": "Shànghǎi",
+              "ja": "上海"
+            }
+          ],
+          "grammar": "「月＋中旬」「这个月＋月底」で月内の時期を表します。",
+          "reason": "語群の「中旬」と「月底」を使う一例です。元文だけでは前後の時期を一意には決められないため、逆に入れる別解も可能です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "他到北京以后，就＿＿＿＿来我家了。",
+            "pinyin": "Tā dào Běijīng yǐhòu, jiù ____ lái wǒ jiā le.",
+            "ja": "彼は北京に着いてから、＿＿＿＿私の家へ来ました。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (6)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他到北京以后，就先来我家了。",
+              "pinyin": "Tā dào Běijīng yǐhòu, jiù xiān lái wǒ jiā le.",
+              "ja": "彼は北京に着くと、まず私の家へ来ました。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (6) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "先",
+              "pinyin": "xiān",
+              "ja": "まず"
+            },
+            {
+              "zh": "家",
+              "pinyin": "jiā",
+              "ja": "家"
+            }
+          ],
+          "grammar": "「先」は、ほかのことより前に行う動作を示します。",
+          "reason": "到着後まずしたことを述べるので「先」が合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-7",
+        "title": "5（7）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿坐车太麻烦，所以我常骑车。",
+            "pinyin": "____ zuò chē tài máfan, suǒyǐ wǒ cháng qí chē.",
+            "ja": "＿＿＿＿車に乗るのが面倒なので、よく自転車に乗ります。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (7)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "因为坐车太麻烦，所以我常骑车。",
+              "pinyin": "Yīnwèi zuò chē tài máfan, suǒyǐ wǒ cháng qí chē.",
+              "ja": "車に乗るのが面倒なので、よく自転車に乗ります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (7) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "〜だから"
+            },
+            {
+              "zh": "太麻烦",
+              "pinyin": "tài máfan",
+              "ja": "面倒すぎる"
+            }
+          ],
+          "grammar": "「因为A，所以B」はAが原因でBが結果です。",
+          "reason": "後ろの「所以」と対応する理由の導入に「因为」を使います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-8",
+        "title": "5（8）",
+        "sentences": [
+          {
+            "zh": "你们国家是几小时＿＿＿＿？",
+            "pinyin": "Nǐmen guójiā shì jǐ xiǎoshí ____?",
+            "ja": "あなたの国は何時間＿＿＿＿ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.20–21 練習5 (8)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你们国家是几小时工作制？",
+              "pinyin": "Nǐmen guójiā shì jǐ xiǎoshí gōngzuòzhì?",
+              "ja": "あなたの国は何時間労働制ですか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.20–21 練習5 (8) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "小时",
+              "pinyin": "xiǎoshí",
+              "ja": "時間（長さの単位）"
+            },
+            {
+              "zh": "工作制",
+              "pinyin": "gōngzuòzhì",
+              "ja": "労働制度"
+            }
+          ],
+          "grammar": "「時間数＋工作制」で労働時間制度を表します。",
+          "reason": "「几小时」と結び付く語群の名詞は「工作制」です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-1",
+        "title": "6（1）",
+        "sentences": [
+          {
+            "zh": "你工作累吗？",
+            "pinyin": "Nǐ gōngzuò lèi ma?",
+            "ja": "仕事は疲れますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.21 練習6 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你工作累吗？每天工作几个小时？",
+              "pinyin": "A: Nǐ gōngzuò lèi ma? Měitiān gōngzuò jǐ ge xiǎoshí?",
+              "ja": "A：仕事は疲れますか。毎日何時間働きますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：有点儿累，每天工作八个小时。",
+              "pinyin": "B: Yǒu diǎnr lèi, měitiān gōngzuò bā ge xiǎoshí.",
+              "ja": "B：少し疲れます。毎日8時間働きます。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "每天",
+              "pinyin": "měitiān",
+              "ja": "毎日"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "働く、仕事"
+            },
+            {
+              "zh": "小时",
+              "pinyin": "xiǎoshí",
+              "ja": "時間（長さの単位）"
+            }
+          ],
+          "grammar": "「几＋量詞＋時間単位」で勤務時間を尋ねます。",
+          "reason": "指定語「几」を使って具体的な会話へ広げた一例です。各自の勤務時間で答えて構いません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-2",
+        "title": "6（2）",
+        "sentences": [
+          {
+            "zh": "你每天学习紧张吗？",
+            "pinyin": "Nǐ měitiān xuéxí jǐnzhāng ma?",
+            "ja": "毎日の勉強は忙しくて大変ですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.21 練習6 (2)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你每天学习紧张吗？每天学习多长时间？",
+              "pinyin": "A: Nǐ měitiān xuéxí jǐnzhāng ma? Měitiān xuéxí duō cháng shíjiān?",
+              "ja": "A：毎日の勉強は大変ですか。毎日どのくらい勉強しますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：有点儿紧张，每天学习三个小时。",
+              "pinyin": "B: Yǒu diǎnr jǐnzhāng, měitiān xuéxí sān ge xiǎoshí.",
+              "ja": "B：少し大変です。毎日3時間勉強します。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (2) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "学习",
+              "pinyin": "xuéxí",
+              "ja": "勉強する"
+            },
+            {
+              "zh": "多长时间",
+              "pinyin": "duō cháng shíjiān",
+              "ja": "どのくらいの時間・期間"
+            },
+            {
+              "zh": "三个小时",
+              "pinyin": "sān ge xiǎoshí",
+              "ja": "3時間"
+            }
+          ],
+          "grammar": "時間の長さを「多长时间」で尋ねます。",
+          "reason": "指定語「多长」を使い、学習時間を質問と答えの形にしました。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-3",
+        "title": "6（3）",
+        "sentences": [
+          {
+            "zh": "从你家到公司远吗？",
+            "pinyin": "Cóng nǐ jiā dào gōngsī yuǎn ma?",
+            "ja": "あなたの家から会社までは遠いですか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.21 練習6 (3)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：从你家到公司有多远？",
+              "pinyin": "A: Cóng nǐ jiā dào gōngsī yǒu duō yuǎn?",
+              "ja": "A：あなたの家から会社まで、どのくらいの距離ですか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：不太远，大概三公里。",
+              "pinyin": "B: Bú tài yuǎn, dàgài sān gōnglǐ.",
+              "ja": "B：あまり遠くありません。約3キロです。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (3) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "从",
+              "pinyin": "cóng",
+              "ja": "〜から"
+            },
+            {
+              "zh": "到",
+              "pinyin": "dào",
+              "ja": "〜まで、到着する"
+            },
+            {
+              "zh": "多远",
+              "pinyin": "duō yuǎn",
+              "ja": "どのくらい遠い"
+            },
+            {
+              "zh": "三公里",
+              "pinyin": "sān gōnglǐ",
+              "ja": "3キロメートル"
+            }
+          ],
+          "grammar": "「从……到……有多远」で2地点間の距離を尋ねます。",
+          "reason": "指定語「多」を「多远」にして、具体的な距離で答えています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-4",
+        "title": "6（4）",
+        "sentences": [
+          {
+            "zh": "你怎么去上班？",
+            "pinyin": "Nǐ zěnme qù shàngbān?",
+            "ja": "どうやって出勤しますか。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.21 練習6 (4)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你怎么去上班？路上要花多少钱？",
+              "pinyin": "A: Nǐ zěnme qù shàngbān? Lùshang yào huā duōshao qián?",
+              "ja": "A：どうやって出勤しますか。道中にいくらかかりますか。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：我坐公交车去，单程花两块钱。",
+              "pinyin": "B: Wǒ zuò gōngjiāochē qù, dānchéng huā liǎng kuài qián.",
+              "ja": "B：バスで行きます。片道2元かかります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習6 (4) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "公交车",
+              "pinyin": "gōngjiāochē",
+              "ja": "路線バス"
+            },
+            {
+              "zh": "花",
+              "pinyin": "huā",
+              "ja": "費やす、使う"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            }
+          ],
+          "grammar": "「多少＋钱」は金額を尋ねます。",
+          "reason": "指定語「多少」を使い、通勤手段から費用の話へ広げた会話の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-1",
+        "title": "7（1）",
+        "sentences": [
+          {
+            "zh": "谈谈你认为最忙的工作。",
+            "pinyin": "Tántan nǐ rènwéi zuì máng de gōngzuò.",
+            "ja": "最も忙しいと思う仕事について話してください。",
+            "origin": "textbook",
+            "status": "verified",
+            "sourceRef": "p.21 練習7 (1)",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我认为医生的工作很忙。他们每天要给很多病人看病，有时节假日也要上班。",
+              "pinyin": "Wǒ rènwéi yīshēng de gōngzuò hěn máng. Tāmen měitiān yào gěi hěn duō bìngrén kànbìng, yǒushí jiéjiàrì yě yào shàngbān.",
+              "ja": "私は医者の仕事がとても忙しいと思います。毎日多くの患者を診察し、ときには祝祭日にも出勤する必要があります。",
+              "origin": "ai",
+              "status": "supplement",
+              "sourceRef": "p.21 練習7 (1) / AI解答例",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "医生",
+              "pinyin": "yīshēng",
+              "ja": "医者"
+            },
+            {
+              "zh": "病人",
+              "pinyin": "bìngrén",
+              "ja": "患者"
+            },
+            {
+              "zh": "看病",
+              "pinyin": "kànbìng",
+              "ja": "診察する、診察を受ける"
+            },
+            {
+              "zh": "节假日",
+              "pinyin": "jiéjiàrì",
+              "ja": "祝祭日や休日"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤（する）"
+            }
+          ],
+          "grammar": "「我认为……」で意見を示し、仕事の内容や勤務時間を理由として続けます。",
+          "reason": "自由発話の一例です。特定の職業を唯一の正解とはせず、自分が忙しいと思う仕事と理由を説明すれば答えになります。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "title": "第2課「我工作很忙」公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52113",
+    "sourceUrl": "https://www.blcup.com/File/Res3/489022b8-36dd-4fbf-915c-539d1331e13d.mp3",
+    "description": "出版社「说汉语：日文注释本（上） 第二课」の公開試聴を直接再生します。音声ファイルを保存・再配布していません。",
+    "verifiedAt": "2026-12-01"
+  }
+}

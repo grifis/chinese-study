@@ -43,6 +43,7 @@ for(const path of output){
   assert(link===`${base}/`||link.startsWith(`${base}/`),`${path}: baseを外れた参照 ${link}`);
   const target=join('build',decodeURI(link.slice(base.length)));
   assert(existsSync(target),`${path}: リンク先がありません ${link}`);
+  if(statSync(target).isDirectory())assert(link.endsWith('/'),`${path}: 教材リンクの末尾に / が必要です ${link}`);
  }
 }
 console.log(`静的公開チェックOK: 全課・全項目・クイズ・baseリンク・表示切り替え / BASE_PATH=${base||'/'}`);
