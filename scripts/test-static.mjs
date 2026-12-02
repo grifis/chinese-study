@@ -5,6 +5,7 @@ const base=process.env.BASE_PATH??'';
 const read=path=>readFileSync(path,'utf8');
 const assertPage=path=>{const file=join('build',path,'index.html');assert(existsSync(file),`静的HTMLがありません: ${file}`);return read(file);};
 const home=assertPage('');
+assert(JSON.parse(read('build/_app/version.json')).version,'更新確認用の版情報がありません');
 function assertDisplayControls(html){
  assert(!html.includes('id="pinyin-toggle"')&&!html.includes('id="japanese-toggle"'),'一括チェックではなく各行の下で開閉します');
  const annotations=[...html.matchAll(/<details\s+class="annotation"[^>]*>/g)];
