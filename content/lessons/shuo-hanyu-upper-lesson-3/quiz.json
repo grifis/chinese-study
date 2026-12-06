@@ -1,0 +1,90 @@
+[
+  {
+    "id": "shuo3-quiz-1",
+    "prompt": "「かなり暑い」という感想はどれ？",
+    "options": [
+      "今天够热的。",
+      "今天不比昨天热。",
+      "昨天很凉快。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「够……的」で程度の高さを表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "今天够热的。",
+      "pinyin": "Jīntiān gòu rè de.",
+      "ja": "今日はかなり暑いですね。",
+      "sourceRef": "第3課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo3-quiz-2",
+    "prompt": "「彼女は私よりも忙しい」はどれ？",
+    "options": [
+      "我比她还忙。",
+      "她比我还忙。",
+      "她没有我忙。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「比」の前に比較される人、後ろに基準を置きます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "她比我还忙。",
+      "pinyin": "Tā bǐ wǒ hái máng.",
+      "ja": "彼女は私よりも忙しいです。",
+      "sourceRef": "第3課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo3-quiz-3",
+    "prompt": "同意を示す返事はどれ？",
+    "options": [
+      "怎么办？",
+      "可不是。",
+      "对不起。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「可不是」は相手の話に同意するときに使えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "可不是，今天够热的。",
+      "pinyin": "Kě bú shì, jīntiān gòu rè de.",
+      "ja": "本当に。今日はかなり暑いですね。",
+      "sourceRef": "第3課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo3-quiz-4",
+    "prompt": "「だんだん暑くなってきた」はどれ？",
+    "options": [
+      "天气越来越热。",
+      "天气不如昨天热。",
+      "天气没有昨天热。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「越来越」は時間とともに進む変化を示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "天气越来越热。",
+      "pinyin": "Tiānqì yuèláiyuè rè.",
+      "ja": "だんだん暑くなってきました。",
+      "sourceRef": "第3課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]

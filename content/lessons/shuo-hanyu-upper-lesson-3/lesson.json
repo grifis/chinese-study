@@ -1,0 +1,3741 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-3",
+  "bookId": "shuo-hanyu-upper",
+  "number": 3,
+  "title": "她比我还忙",
+  "subtitle": "彼女は私よりもっと忙しい",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "够辛苦的",
+      "itemIds": [
+        "grammar-1"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「够……的」は、暑さや忙しさがかなりの程度だという感想を表します。「够辛苦的」は「ずいぶん大変ですね」。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "她在医院工作，比我还忙",
+      "itemIds": [
+        "grammar-2",
+        "grammar-3",
+        "grammar-4",
+        "grammar-5",
+        "grammar-6"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「A比B」の後に、何がどう違うかを置きます。「还」「更」は差を強調し、「一点儿」「得多」は差の大きさを示します。「不比」は「より上」を否定し、「不如／没有」は「〜ほどではない」と述べます。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "可不是",
+      "itemIds": [
+        "grammar-7"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「可不是」は相手に強く同意する返事です。「そうなんですよ」と答えてから、その理由や例を続けられます。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "现在婚后继续工作的人越来越多了",
+      "itemIds": [
+        "grammar-8"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「越来越＋状態」で、時間がたつにつれてその状態の程度が増すことを表します。「说得越来越流利」は話し方がだんだん流暢になるという意味です。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "用指定词语或句式完成问句。",
+      "instruction": "指定された語句と文型を使って次の疑問文を完成させなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2",
+        "practice-2-3",
+        "practice-2-4",
+        "practice-2-5",
+        "practice-2-6"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "完成对话，然后改成短文，介绍一个医生的家庭。",
+      "instruction": "会話を完成させた後、さらに短い文章に直して、ある医師の家庭を紹介しなさい。",
+      "itemIds": [
+        "practice-3-1"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2"
+      ],
+      "wordBank": [
+        {
+          "zh": "多",
+          "pinyin": "duō",
+          "ja": "どのくらい"
+        },
+        {
+          "zh": "几",
+          "pinyin": "jǐ",
+          "ja": "いくつ"
+        },
+        {
+          "zh": "是不是",
+          "pinyin": "shì bu shì",
+          "ja": "〜ですよね"
+        },
+        {
+          "zh": "还是",
+          "pinyin": "háishi",
+          "ja": "〜それとも〜"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "模仿例句改写句子。",
+      "instruction": "例にならって文を作りかえなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6",
+        "practice-5-7",
+        "practice-5-8"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-5-1",
+          "sentences": [
+            {
+              "zh": "昨天暖和，今天更暖和。",
+              "pinyin": "Zuótiān nuǎnhuo, jīntiān gèng nuǎnhuo.",
+              "ja": "昨日は暖かく、今日はもっと暖かいです。",
+              "sourceRef": "p.29–30 練習5 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "今天比昨天更暖和。",
+              "pinyin": "Jīntiān bǐ zuótiān gèng nuǎnhuo.",
+              "ja": "今日は昨日よりも暖かいです。",
+              "sourceRef": "p.29–30 練習5 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-5-5",
+          "sentences": [
+            {
+              "zh": "春天到了，天气一天比一天暖和了。",
+              "pinyin": "Chūntiān dào le, tiānqì yì tiān bǐ yì tiān nuǎnhuo le.",
+              "ja": "春が来て、日ごとに暖かくなってきました。",
+              "sourceRef": "p.29–30 練習5 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "春天到了，天气越来越暖和了。",
+              "pinyin": "Chūntiān dào le, tiānqì yuèláiyuè nuǎnhuo le.",
+              "ja": "春が来て、だんだん暖かくなってきました。",
+              "sourceRef": "p.29–30 練習5 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "用指定词语完成句子。",
+      "instruction": "指定された語句を使って文を完成させなさい。",
+      "itemIds": [
+        "practice-6-1",
+        "practice-6-2",
+        "practice-6-3",
+        "practice-6-4",
+        "practice-6-5",
+        "practice-6-6",
+        "practice-6-7",
+        "practice-6-8",
+        "practice-6-9",
+        "practice-6-10"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "选择恰当的词语填空。",
+      "instruction": "枠内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-7-1",
+        "practice-7-2",
+        "practice-7-3",
+        "practice-7-4",
+        "practice-7-5",
+        "practice-7-6",
+        "practice-7-7",
+        "practice-7-8",
+        "practice-7-9"
+      ],
+      "wordBank": [
+        {
+          "zh": "有时候",
+          "pinyin": "yǒu shíhou",
+          "ja": "ときどき"
+        },
+        {
+          "zh": "听说",
+          "pinyin": "tīngshuō",
+          "ja": "聞くところでは…だそうだ"
+        },
+        {
+          "zh": "还",
+          "pinyin": "hái",
+          "ja": "さらに、まだ"
+        },
+        {
+          "zh": "越来越",
+          "pinyin": "yuèláiyuè",
+          "ja": "ますます"
+        },
+        {
+          "zh": "大概",
+          "pinyin": "dàgài",
+          "ja": "多分、大抵"
+        },
+        {
+          "zh": "呢",
+          "pinyin": "ne",
+          "ja": "話題について尋ねる語気助詞"
+        },
+        {
+          "zh": "没什么",
+          "pinyin": "méi shénme",
+          "ja": "何でもない、大丈夫"
+        },
+        {
+          "zh": "继续",
+          "pinyin": "jìxù",
+          "ja": "継続する、続く、続ける"
+        },
+        {
+          "zh": "比",
+          "pinyin": "bǐ",
+          "ja": "〜より"
+        },
+        {
+          "zh": "小家伙",
+          "pinyin": "xiǎojiāhuo",
+          "ja": "俗語：子供"
+        },
+        {
+          "zh": "半夜",
+          "pinyin": "bànyè",
+          "ja": "夜中"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "source/p22-23.jpg",
+      "description": "利用者提供の原本写真 p.22–23"
+    },
+    {
+      "file": "source/p24-25.jpg",
+      "description": "利用者提供の原本写真 p.24–25"
+    },
+    {
+      "file": "source/p26-27.jpg",
+      "description": "利用者提供の原本写真 p.26–27"
+    },
+    {
+      "file": "source/p28-29.jpg",
+      "description": "利用者提供の原本写真 p.28–29"
+    },
+    {
+      "file": "source/p30-31.jpg",
+      "description": "利用者提供の原本写真 p.30–31"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotation-review",
+      "location": "拼音・日本語訳・AI解答",
+      "message": "写真で原文を照合。学習補足の専門家による校閲は未実施です。",
+      "status": "needs-review"
+    }
+  ],
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "您好，我想去北京饭店！",
+            "pinyin": "Nín hǎo, wǒ xiǎng qù Běijīng Fàndiàn!",
+            "ja": "こんにちは。北京飯店までお願いします！",
+            "sourceRef": "p.22 本文 発話1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "好，请上车！",
+            "pinyin": "Hǎo, qǐng shàng chē!",
+            "ja": "はい、どうぞお乗りください！",
+            "sourceRef": "p.22 本文 発話2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你们每天要工作到很晚吧？",
+            "pinyin": "Nǐmen měitiān yào gōngzuò dào hěn wǎn ba?",
+            "ja": "毎日遅くまで働くんでしょう？",
+            "sourceRef": "p.22 本文 発話3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "是啊，有时候到半夜呢。",
+            "pinyin": "Shì a, yǒu shíhou dào bànyè ne.",
+            "ja": "そうですね。夜中まで働くこともありますよ。",
+            "sourceRef": "p.22 本文 発話4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "够辛苦的。你结婚了吗？",
+            "pinyin": "Gòu xīnkǔ de. Nǐ jiéhūn le ma?",
+            "ja": "ずいぶん大変ですね。ご結婚されているんですか。",
+            "sourceRef": "p.22 本文 発話5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "结婚已经五年了。",
+            "pinyin": "Jiéhūn yǐjīng wǔ nián le.",
+            "ja": "結婚してもう5年になります。",
+            "sourceRef": "p.22 本文 発話6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "你爱人也工作吗？",
+            "pinyin": "Nǐ àiren yě gōngzuò ma?",
+            "ja": "奥さんも働いているんですか。",
+            "sourceRef": "p.22 本文 発話7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "嗯，她在医院工作，比我还忙。",
+            "pinyin": "Èn, tā zài yīyuàn gōngzuò, bǐ wǒ hái máng.",
+            "ja": "ええ、病院で働いていて、私よりも忙しいです。",
+            "sourceRef": "p.22 本文 発話8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "两个人都工作，家里有不少困难吧？",
+            "pinyin": "Liǎng ge rén dōu gōngzuò, jiālǐ yǒu bù shǎo kùnnan ba?",
+            "ja": "お二人とも働いていると、家庭では何かと大変でしょう？",
+            "sourceRef": "p.22 本文 発話9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "可不是！听说外国不少妇女结婚以后就不工作了，是吗？",
+            "pinyin": "Kě bú shì! Tīngshuō wàiguó bù shǎo fùnǚ jiéhūn yǐhòu jiù bù gōngzuò le, shì ma?",
+            "ja": "まったくです！ 外国では結婚すると仕事を辞める女性が少なくないと聞きましたが、本当ですか。",
+            "sourceRef": "p.22 本文 発話10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "以前是这样，现在婚后继续工作的人越来越多了。",
+            "pinyin": "Yǐqián shì zhèyàng, xiànzài hūnhòu jìxù gōngzuò de rén yuèláiyuè duō le.",
+            "ja": "以前はそうでしたが、今では結婚後も働き続ける人が増えてきました。",
+            "sourceRef": "p.22 本文 発話11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "你爱人呢？",
+            "pinyin": "Nǐ àiren ne?",
+            "ja": "あなたの配偶者はどうですか。",
+            "sourceRef": "p.23 本文 発話12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我现在还没有爱人呢。",
+            "pinyin": "Wǒ xiànzài hái méiyǒu àiren ne.",
+            "ja": "私はまだ結婚していません。",
+            "sourceRef": "p.23 本文 発話13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "对不起，请原谅。",
+            "pinyin": "Duìbuqǐ, qǐng yuánliàng.",
+            "ja": "すみません、失礼しました。",
+            "sourceRef": "p.23 本文 発話14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "没什么。你们都工作，孩子怎么办？",
+            "pinyin": "Méi shénme. Nǐmen dōu gōngzuò, háizi zěnme bàn?",
+            "ja": "大丈夫です。お二人とも働いている間、お子さんはどうしているんですか。",
+            "sourceRef": "p.23 本文 発話15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "送幼儿园，每天早晚接送。",
+            "pinyin": "Sòng yòu'éryuán, měitiān zǎowǎn jiēsòng.",
+            "ja": "幼稚園に通わせていて、毎日朝夕に送り迎えしています。",
+            "sourceRef": "p.23 本文 発話16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-17",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "如果刮风下雨呢？",
+            "pinyin": "Rúguǒ guā fēng xià yǔ ne?",
+            "ja": "風が吹いたり雨が降ったりしたらどうしますか。",
+            "sourceRef": "p.23 本文 発話17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-18",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "那也得去啊。",
+            "pinyin": "Nà yě děi qù a.",
+            "ja": "それでも行かなきゃいけませんよ。",
+            "sourceRef": "p.23 本文 発話18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-19",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "孩子大概更喜欢妈妈吧？",
+            "pinyin": "Háizi dàgài gèng xǐhuan māma ba?",
+            "ja": "お子さんはたぶん、お母さんのほうが好きでしょう？",
+            "sourceRef": "p.23 本文 発話19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-20",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "他说爸爸、妈妈他都喜欢。",
+            "pinyin": "Tā shuō bàba, māma tā dōu xǐhuan.",
+            "ja": "お父さんもお母さんも、どちらも好きだと言っています。",
+            "sourceRef": "p.23 本文 発話20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-21",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "小家伙真聪明。几岁了？",
+            "pinyin": "Xiǎo jiāhuo zhēn cōngming. Jǐ suì le?",
+            "ja": "賢い子ですね。何歳ですか。",
+            "sourceRef": "p.23 本文 発話21",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-22",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "明天是他的四岁生日，瞧，这是我给他买的生日礼物。",
+            "pinyin": "Míngtiān shì tā de sì suì shēngrì, qiáo, zhè shì wǒ gěi tā mǎi de shēngrì lǐwù.",
+            "ja": "明日は4歳の誕生日です。ほら、これがあの子に買った誕生日プレゼントです。",
+            "sourceRef": "p.23 本文 発話22",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1",
+        "title": "程度の強調",
+        "sentences": [
+          {
+            "zh": "今天够热的。",
+            "pinyin": "Jīntiān gòu rè de.",
+            "ja": "今日はかなり暑いですね。",
+            "sourceRef": "p.25 注釈1 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "你穿的真够多的。",
+            "pinyin": "Nǐ chuān de zhēn gòu duō de.",
+            "ja": "ずいぶんたくさん着込んでいますね。",
+            "sourceRef": "p.25 注釈1 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我的车丢了，真够让人着急的。",
+            "pinyin": "Wǒ de chē diū le, zhēn gòu ràng rén zháojí de.",
+            "ja": "私の車がなくなって、本当に気が気ではありません。",
+            "sourceRef": "p.25 注釈1 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.25 注釈1",
+        "textbookExplanation": "“够……的”表示达到一种很高的程度。",
+        "textbookJapanese": "“够……的”は高い程度に達したことを表す。"
+      },
+      {
+        "id": "grammar-2",
+        "title": "比較の基本",
+        "sentences": [
+          {
+            "zh": "今天比昨天凉快。",
+            "pinyin": "Jīntiān bǐ zuótiān liángkuai.",
+            "ja": "今日は昨日より涼しいです。",
+            "sourceRef": "p.25 注釈2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他比我走得快。",
+            "pinyin": "Tā bǐ wǒ zǒu de kuài.",
+            "ja": "彼は私より歩くのが速いです。",
+            "sourceRef": "p.25 注釈2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我比他身体好。",
+            "pinyin": "Wǒ bǐ tā shēntǐ hǎo.",
+            "ja": "私は彼より体が丈夫です。",
+            "sourceRef": "p.25 注釈2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.25 注釈2",
+        "textbookExplanation": "用“比”表示比较的句子，一般格式是“A比B→差别”。",
+        "textbookJapanese": "“比”を使って比較を表す文の一般的な構文の形式は“A 比 B→差”である。"
+      },
+      {
+        "id": "grammar-3",
+        "title": "差の大きさ",
+        "sentences": [
+          {
+            "zh": "今天比昨天凉快得多。（一点儿　一些　多了）",
+            "pinyin": "Jīntiān bǐ zuótiān liángkuai de duō. (yìdiǎnr, yìxiē, duō le)",
+            "ja": "今日は昨日よりずっと涼しいです。（少し、いくらか、ずっと）",
+            "sourceRef": "p.26 注釈2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他比我走得快得多。（一点儿　一些　多了）",
+            "pinyin": "Tā bǐ wǒ zǒu de kuài de duō. (yìdiǎnr, yìxiē, duō le)",
+            "ja": "彼は私よりずっと歩くのが速いです。（少し、いくらか、ずっと）",
+            "sourceRef": "p.26 注釈2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我比他身体好得多。（一点儿　一些　多了）",
+            "pinyin": "Wǒ bǐ tā shēntǐ hǎo de duō. (yìdiǎnr, yìxiē, duō le)",
+            "ja": "私は彼よりずっと体が丈夫です。（少し、いくらか、ずっと）",
+            "sourceRef": "p.26 注釈2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.26 注釈2",
+        "textbookExplanation": "如果要表示具体差别，还可以在表示差别的词语后加“一点儿”“一些”“多了”“得多”等。",
+        "textbookJapanese": "具体的な差を表したい場合は、差を表す語句の後に“一点儿”“一些”“多了”“得多”などをつけてもよい。"
+      },
+      {
+        "id": "grammar-4",
+        "title": "程度副詞",
+        "sentences": [
+          {
+            "zh": "今天比昨天更（还）凉快。",
+            "pinyin": "Jīntiān bǐ zuótiān gèng (hái) liángkuai.",
+            "ja": "今日は昨日よりさらに涼しいです。",
+            "sourceRef": "p.26 注釈2 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他比我走得更（还）快。",
+            "pinyin": "Tā bǐ wǒ zǒu de gèng (hái) kuài.",
+            "ja": "彼は私よりさらに歩くのが速いです。",
+            "sourceRef": "p.26 注釈2 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我比他身体更（还）好。",
+            "pinyin": "Wǒ bǐ tā shēntǐ gèng (hái) hǎo.",
+            "ja": "私は彼よりさらに体が丈夫です。",
+            "sourceRef": "p.26 注釈2 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.26 注釈2",
+        "textbookExplanation": "在表示差别的词语前一定不能用“很”“非常”“极”等程度副词，可以用“还”“更”等程度副词。",
+        "textbookJapanese": "差を表す語句の前では決して“很”“非常”“极”などの程度副詞を用いることはできない。“还”“更”などの程度副詞が用いられる。"
+      },
+      {
+        "id": "grammar-5",
+        "title": "不比",
+        "sentences": [
+          {
+            "zh": "今天不比昨天凉快。",
+            "pinyin": "Jīntiān bù bǐ zuótiān liángkuai.",
+            "ja": "今日が昨日より涼しいというわけではありません。",
+            "sourceRef": "p.26 注釈2 (10)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他不比我走得快。",
+            "pinyin": "Tā bù bǐ wǒ zǒu de kuài.",
+            "ja": "彼が私より速く歩くというわけではありません。",
+            "sourceRef": "p.26 注釈2 (11)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我不比他身体好。",
+            "pinyin": "Wǒ bù bǐ tā shēntǐ hǎo.",
+            "ja": "私が彼より体が丈夫というわけではありません。",
+            "sourceRef": "p.26 注釈2 (12)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.26 注釈2",
+        "textbookExplanation": "“A比B→差别”的否定形式可以用“A不比B→差别”。",
+        "textbookJapanese": "“A 比 B→差”の否定形は“A 不比 B→差”である。"
+      },
+      {
+        "id": "grammar-6",
+        "title": "不如・没有",
+        "sentences": [
+          {
+            "zh": "今天不如（没有）昨天凉快。",
+            "pinyin": "Jīntiān bùrú (méiyǒu) zuótiān liángkuai.",
+            "ja": "今日は昨日ほど涼しくありません。",
+            "sourceRef": "p.26 注釈2 (13)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他不如（没有）我走得快。",
+            "pinyin": "Tā bùrú (méiyǒu) wǒ zǒu de kuài.",
+            "ja": "彼は私ほど歩くのが速くありません。",
+            "sourceRef": "p.26 注釈2 (14)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我不如（没有）他身体好。",
+            "pinyin": "Wǒ bùrú (méiyǒu) tā shēntǐ hǎo.",
+            "ja": "私は彼ほど体が丈夫ではありません。",
+            "sourceRef": "p.26 注釈2 (15)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.26 注釈2",
+        "textbookExplanation": "另外，还可以用“不如”“没有”来否定。",
+        "textbookJapanese": "そのほかに、“不如”“没有”を用いて否定することもできる。"
+      },
+      {
+        "id": "grammar-7",
+        "title": "同意と補足",
+        "sentences": [
+          {
+            "zh": "A：今天够热的。",
+            "pinyin": "Jīntiān gòu rè de.",
+            "ja": "今日はかなり暑いですね。",
+            "sourceRef": "p.27 注釈3 (1 A)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：可不（是）（吗），听说有三十八度呢。",
+            "pinyin": "Kě bù (shì) (ma), tīngshuō yǒu sānshíbā dù ne.",
+            "ja": "本当に。38度もあるそうですよ。",
+            "sourceRef": "p.27 注釈3 (1 B)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：你工作很忙吧？",
+            "pinyin": "Nǐ gōngzuò hěn máng ba?",
+            "ja": "お仕事、忙しいでしょう？",
+            "sourceRef": "p.27 注釈3 (2 A)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：可不（是）（吗），每天晚上七点才能吃晚饭。",
+            "pinyin": "Kě bù (shì) (ma), měitiān wǎnshang qī diǎn cái néng chī wǎnfàn.",
+            "ja": "そうなんですよ。毎晩7時になってようやく夕食が食べられます。",
+            "sourceRef": "p.27 注釈3 (2 B)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.27 注釈3",
+        "textbookExplanation": "“可不（是）（吗）”用于对话时，表示同意对方的话，可以进一步补充说明。",
+        "textbookJapanese": "“可不（是）（吗）”は会話において、相手の話に同意したり、補足説明したりする場合に用いられる。"
+      },
+      {
+        "id": "grammar-8",
+        "title": "時間とともに進む変化",
+        "sentences": [
+          {
+            "zh": "天气越来越热。",
+            "pinyin": "Tiānqì yuèláiyuè rè.",
+            "ja": "だんだん暑くなってきました。",
+            "sourceRef": "p.27 注釈4 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他的身体越来越好。",
+            "pinyin": "Tā de shēntǐ yuèláiyuè hǎo.",
+            "ja": "彼はますます元気になっています。",
+            "sourceRef": "p.27 注釈4 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他说汉语说得越来越流利。",
+            "pinyin": "Tā shuō Hànyǔ shuō de yuèláiyuè liúlì.",
+            "ja": "彼は中国語をますます流暢に話すようになっています。",
+            "sourceRef": "p.27 注釈4 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "sourceRef": "p.27 注釈4",
+        "textbookExplanation": "“越来越”表示事物发展的程度随着时间的推移而增加。",
+        "textbookJapanese": "“越来越”は物事の程度が時間の経過につれて増加することを表す。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "上车",
+            "pinyin": "shàng chē",
+            "ja": "乗車する",
+            "sourceRef": "p.23 生詞1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "半夜",
+            "pinyin": "bànyè",
+            "ja": "夜中",
+            "sourceRef": "p.23 生詞2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "够",
+            "pinyin": "gòu",
+            "ja": "非常に",
+            "sourceRef": "p.23 生詞3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "辛苦",
+            "pinyin": "xīnkǔ",
+            "ja": "苦労（する）",
+            "sourceRef": "p.23 生詞4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "结婚",
+            "pinyin": "jié hūn",
+            "ja": "結婚（する）",
+            "sourceRef": "p.24 生詞5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "嗯",
+            "pinyin": "ńg",
+            "ja": "肯定・承諾の意を表す感動詞",
+            "sourceRef": "p.24 生詞6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "嘆"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "医院",
+            "pinyin": "yīyuàn",
+            "ja": "病院",
+            "sourceRef": "p.24 生詞7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "困难",
+            "pinyin": "kùnnan",
+            "ja": "困難（である）",
+            "sourceRef": "p.24 生詞8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名、形"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "听说",
+            "pinyin": "tīngshuō",
+            "ja": "聞くところでは…だそうだ",
+            "sourceRef": "p.24 生詞9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "外国",
+            "pinyin": "wàiguó",
+            "ja": "外国",
+            "sourceRef": "p.24 生詞10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "妇女",
+            "pinyin": "fùnǚ",
+            "ja": "婦人",
+            "sourceRef": "p.24 生詞11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "以前",
+            "pinyin": "yǐqián",
+            "ja": "以前",
+            "sourceRef": "p.24 生詞12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "继续",
+            "pinyin": "jìxù",
+            "ja": "継続する、続く、続ける",
+            "sourceRef": "p.24 生詞13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "越来越……",
+            "pinyin": "yuè lái yuè……",
+            "ja": "ますます…",
+            "sourceRef": "p.24 生詞14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "对不起",
+            "pinyin": "duìbuqǐ",
+            "ja": "申しわけない、済まない",
+            "sourceRef": "p.24 生詞15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "原谅",
+            "pinyin": "yuánliàng",
+            "ja": "許す、勘弁する",
+            "sourceRef": "p.24 生詞16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "孩子",
+            "pinyin": "háizi",
+            "ja": "子供",
+            "sourceRef": "p.24 生詞17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "怎么办",
+            "pinyin": "zěnme bàn",
+            "ja": "どうする",
+            "sourceRef": "p.24 生詞18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "幼儿园",
+            "pinyin": "yòu'éryuán",
+            "ja": "幼稚園",
+            "sourceRef": "p.24 生詞19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "得",
+            "pinyin": "děi",
+            "ja": "…しなければならない",
+            "sourceRef": "p.24 生詞20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "能動"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "大概",
+            "pinyin": "dàgài",
+            "ja": "多分、大抵",
+            "sourceRef": "p.24 生詞21",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "小家伙",
+            "pinyin": "xiǎojiāhuo",
+            "ja": "俗語：子供",
+            "sourceRef": "p.24 生詞22",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-23",
+        "title": "23",
+        "sentences": [
+          {
+            "zh": "真",
+            "pinyin": "zhēn",
+            "ja": "まことに、本当に",
+            "sourceRef": "p.24 生詞23",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-24",
+        "title": "24",
+        "sentences": [
+          {
+            "zh": "聪明",
+            "pinyin": "cōngming",
+            "ja": "頭がよい、賢い、利口だ",
+            "sourceRef": "p.24 生詞24",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-25",
+        "title": "25",
+        "sentences": [
+          {
+            "zh": "生日",
+            "pinyin": "shēngrì",
+            "ja": "誕生日",
+            "sourceRef": "p.24 生詞25",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-26",
+        "title": "26",
+        "sentences": [
+          {
+            "zh": "瞧",
+            "pinyin": "qiáo",
+            "ja": "見る",
+            "sourceRef": "p.25 生詞26",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-27",
+        "title": "27",
+        "sentences": [
+          {
+            "zh": "礼物",
+            "pinyin": "lǐwù",
+            "ja": "贈り物",
+            "sourceRef": "p.25 生詞27",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-proper",
+        "title": "固有名詞",
+        "sentences": [
+          {
+            "zh": "北京饭店",
+            "pinyin": "Běijīng Fàndiàn",
+            "ja": "北京ホテル",
+            "sourceRef": "p.25 固有名詞",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "固有名詞"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你认为妇女结婚以后继续工作好还是在家做家务好，为什么？",
+            "pinyin": "Nǐ rènwéi fùnǚ jiéhūn yǐhòu jìxù gōngzuò hǎo háishi zài jiā zuò jiāwù hǎo, wèishénme?",
+            "ja": "女性は結婚後も働き続けるほうがよいと思いますか、それとも家で家事をするほうがよいと思いますか。なぜですか。",
+            "sourceRef": "p.27 練習1 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我觉得结婚后可以继续工作，因为夫妻可以互相帮忙，一起做家务。",
+              "pinyin": "Wǒ juéde jiéhūn hòu kěyǐ jìxù gōngzuò, yīnwèi fūqī kěyǐ hùxiāng bāngmáng, yìqǐ zuò jiāwù.",
+              "ja": "結婚後も仕事を続けられると思います。夫婦が助け合って家事を分担できるからです。",
+              "sourceRef": "p.27 練習1 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "结婚",
+              "pinyin": "jié hūn",
+              "ja": "結婚（する）"
+            },
+            {
+              "zh": "继续",
+              "pinyin": "jìxù",
+              "ja": "継続する、続く、続ける"
+            },
+            {
+              "zh": "因为",
+              "pinyin": "yīnwèi",
+              "ja": "〜だから"
+            },
+            {
+              "zh": "互相",
+              "pinyin": "hùxiāng",
+              "ja": "お互いに"
+            }
+          ],
+          "grammar": "「我觉得」で意見を、「因为」で理由を述べます。",
+          "reason": "選択と理由を両方述べた一例です。家庭によって事情は異なります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "谈谈你的家庭情况。",
+            "pinyin": "Tántan nǐ de jiātíng qíngkuàng.",
+            "ja": "あなたの家庭について話してください。",
+            "sourceRef": "p.27 練習1 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我和爱人都工作。我们有一个女儿，她今年四岁，上幼儿园。",
+              "pinyin": "Wǒ hé àiren dōu gōngzuò. Wǒmen yǒu yí ge nǚ'ér, tā jīnnián sì suì, shàng yòu'éryuán.",
+              "ja": "私も配偶者も働いています。娘が一人いて、今年4歳で幼稚園に通っています。",
+              "sourceRef": "p.27 練習1 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "女儿",
+              "pinyin": "nǚ’ér",
+              "ja": "娘"
+            },
+            {
+              "zh": "幼儿园",
+              "pinyin": "yòu'éryuán",
+              "ja": "幼稚園"
+            }
+          ],
+          "grammar": "「都」で二人に共通することを述べ、「有」で家族を紹介します。",
+          "reason": "家族構成や仕事を具体的に述べる自由回答の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（还是）",
+            "pinyin": "A: ____? (háishi)",
+            "ja": "A：＿＿＿＿？（それとも）",
+            "sourceRef": "p.28 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：我每天坐班车上班。",
+            "pinyin": "B: Wǒ měitiān zuò bānchē shàngbān.",
+            "ja": "B：私は毎日会社の送迎バスで出勤します。",
+            "sourceRef": "p.28 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你每天坐班车上班，还是骑车上班？",
+              "pinyin": "Nǐ měitiān zuò bānchē shàngbān, háishi qí chē shàngbān?",
+              "ja": "毎日会社の送迎バスで出勤しますか、それとも自転車ですか。",
+              "sourceRef": "p.28 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "还是",
+              "pinyin": "háishi",
+              "ja": "〜それとも〜"
+            },
+            {
+              "zh": "班车",
+              "pinyin": "bānchē",
+              "ja": "送迎バス"
+            },
+            {
+              "zh": "上班",
+              "pinyin": "shàngbān",
+              "ja": "出勤する"
+            }
+          ],
+          "grammar": "「A还是B」で選択疑問を作ります。",
+          "reason": "答えの「坐班车上班」を選べるようにします。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（还是）",
+            "pinyin": "A: ____? (háishi)",
+            "ja": "A：＿＿＿＿？（それとも）",
+            "sourceRef": "p.28 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：有时候我送孩子，有时候我爱人送。",
+            "pinyin": "B: Yǒu shíhou wǒ sòng háizi, yǒu shíhou wǒ àiren sòng.",
+            "ja": "B：私が子どもを送ることもあれば、配偶者が送ることもあります。",
+            "sourceRef": "p.28 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你送孩子，还是你爱人送？",
+              "pinyin": "Nǐ sòng háizi, háishi nǐ àiren sòng?",
+              "ja": "あなたが子どもを送りますか、それとも配偶者が送りますか。",
+              "sourceRef": "p.28 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "还是",
+              "pinyin": "háishi",
+              "ja": "〜それとも〜"
+            },
+            {
+              "zh": "送",
+              "pinyin": "sòng",
+              "ja": "送る"
+            },
+            {
+              "zh": "孩子",
+              "pinyin": "háizi",
+              "ja": "子供"
+            }
+          ],
+          "grammar": "「还是」で動作をする二人を対比します。",
+          "reason": "返答はどちらも送ることがあると示しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-3",
+        "title": "2（3）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（是不是）",
+            "pinyin": "A: ____? (shì bu shì)",
+            "ja": "A：＿＿＿＿？（〜ですよね）",
+            "sourceRef": "p.28 練習2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：是的，医生们工作是很辛苦。",
+            "pinyin": "B: Shì de, yīshēngmen gōngzuò shì hěn xīnkǔ.",
+            "ja": "B：ええ、医師の仕事は確かに大変です。",
+            "sourceRef": "p.28 練習2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "医生们工作很辛苦，是不是？",
+              "pinyin": "Yīshēngmen gōngzuò hěn xīnkǔ, shì bu shì?",
+              "ja": "医師の仕事は大変ですよね。",
+              "sourceRef": "p.28 練習2 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "是不是",
+              "pinyin": "shì bu shì",
+              "ja": "〜ですよね"
+            },
+            {
+              "zh": "辛苦",
+              "pinyin": "xīnkǔ",
+              "ja": "苦労（する）"
+            }
+          ],
+          "grammar": "文末の「是不是」で相手に確認します。",
+          "reason": "答えが「是的」で始まり、仕事の大変さを認めています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-4",
+        "title": "2（4）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（是不是）",
+            "pinyin": "A: ____? (shì bu shì)",
+            "ja": "A：＿＿＿＿？（〜ですよね）",
+            "sourceRef": "p.28 練習2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：对，很多妇女婚后继续工作。",
+            "pinyin": "B: Duì, hěn duō fùnǚ hūnhòu jìxù gōngzuò.",
+            "ja": "B：そうです。多くの女性が結婚後も働き続けます。",
+            "sourceRef": "p.28 練習2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "很多妇女婚后继续工作，是不是？",
+              "pinyin": "Hěn duō fùnǚ hūnhòu jìxù gōngzuò, shì bu shì?",
+              "ja": "多くの女性が結婚後も働き続けますよね。",
+              "sourceRef": "p.28 練習2 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "是不是",
+              "pinyin": "shì bu shì",
+              "ja": "〜ですよね"
+            },
+            {
+              "zh": "妇女",
+              "pinyin": "fùnǚ",
+              "ja": "婦人"
+            },
+            {
+              "zh": "继续",
+              "pinyin": "jìxù",
+              "ja": "継続する、続く、続ける"
+            }
+          ],
+          "grammar": "事実を述べてから「是不是」で確認します。",
+          "reason": "「对」に続く内容を確認する質問です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-5",
+        "title": "2（5）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（正反疑问句）",
+            "pinyin": "A: ____? (zhèngfǎn yíwènjù)",
+            "ja": "A：＿＿＿＿？（反復疑問文）",
+            "sourceRef": "p.28 練習2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：我的孩子还没上学，还在上幼儿园。",
+            "pinyin": "B: Wǒ de háizi hái méi shàngxué, hái zài shàng yòu'éryuán.",
+            "ja": "B：うちの子はまだ学校に上がっておらず、幼稚園に通っています。",
+            "sourceRef": "p.28 練習2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你的孩子上没上学？",
+              "pinyin": "Nǐ de háizi shàng méi shàngxué?",
+              "ja": "お子さんはもう学校に上がりましたか。",
+              "sourceRef": "p.28 練習2 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "孩子",
+              "pinyin": "háizi",
+              "ja": "子供"
+            },
+            {
+              "zh": "上学",
+              "pinyin": "shàngxué",
+              "ja": "学校へ行く"
+            }
+          ],
+          "grammar": "「上没上学」は「上学したか、していないか」を聞く反復疑問文です。",
+          "reason": "返答の「还没上学」に対応します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-6",
+        "title": "2（6）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿？（正反疑问句）",
+            "pinyin": "A: ____? (zhèngfǎn yíwènjù)",
+            "ja": "A：＿＿＿＿？（反復疑問文）",
+            "sourceRef": "p.28 練習2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：不太远，从家到医院骑车骑五分钟。",
+            "pinyin": "B: Bú tài yuǎn, cóng jiā dào yīyuàn qí chē qí wǔ fēnzhōng.",
+            "ja": "B：あまり遠くありません。家から病院まで自転車で5分です。",
+            "sourceRef": "p.28 練習2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你家离医院远不远？",
+              "pinyin": "Nǐ jiā lí yīyuàn yuǎn bu yuǎn?",
+              "ja": "自宅は病院から遠いですか。",
+              "sourceRef": "p.28 練習2 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "医院",
+              "pinyin": "yīyuàn",
+              "ja": "病院"
+            },
+            {
+              "zh": "远不远",
+              "pinyin": "yuǎn bu yuǎn",
+              "ja": "遠いかどうか"
+            },
+            {
+              "zh": "骑车",
+              "pinyin": "qí chē",
+              "ja": "自転車に乗る"
+            }
+          ],
+          "grammar": "形容詞を「遠い＋不＋遠い」の形にします。",
+          "reason": "返答「不太远」と自転車での所要時間が距離の質問に合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "A：你在哪儿工作？",
+            "pinyin": "Nǐ zài nǎr gōngzuò?",
+            "ja": "どこで働いていますか。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。＿＿＿＿？",
+            "pinyin": "____ . ____?",
+            "ja": "＿＿＿＿。＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：我在医院工作。",
+            "pinyin": "Wǒ zài yīyuàn gōngzuò.",
+            "ja": "私は病院で働いています。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？",
+            "pinyin": "____?",
+            "ja": "＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：够辛苦的，病人多的时候经常要工作到很晚。",
+            "pinyin": "Gòu xīnkǔ de, bìngrén duō de shíhou jīngcháng yào gōngzuò dào hěn wǎn.",
+            "ja": "かなり大変です。患者が多いときはよく遅くまで働かなければなりません。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？",
+            "pinyin": "____?",
+            "ja": "＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：是的，我爱人和我在一个医院里工作。",
+            "pinyin": "Shì de, wǒ àiren hé wǒ zài yí ge yīyuàn li gōngzuò.",
+            "ja": "はい、配偶者と私は同じ病院で働いています。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？＿＿＿＿？",
+            "pinyin": "____? ____?",
+            "ja": "＿＿＿＿？＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：有，我们有一个女儿，今年四岁了。",
+            "pinyin": "Yǒu, wǒmen yǒu yí ge nǚ'ér, jīnnián sì suì le.",
+            "ja": "ええ、娘が一人いて、今年4歳です。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？",
+            "pinyin": "____?",
+            "ja": "＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：白天孩子上幼儿园，晚上和我们在一起。",
+            "pinyin": "Báitiān háizi shàng yòu'éryuán, wǎnshang hé wǒmen zài yìqǐ.",
+            "ja": "昼間は子どもは幼稚園に行き、夜は私たちと一緒にいます。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？",
+            "pinyin": "____?",
+            "ja": "＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：星期天，有时候我们和她去公园玩儿。",
+            "pinyin": "Xīngqītiān, yǒu shíhou wǒmen hé tā qù gōngyuán wánr.",
+            "ja": "日曜日は、ときどき娘と公園に遊びに行きます。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？",
+            "pinyin": "____?",
+            "ja": "＿＿＿＿？",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：对，她高兴极了。这时候她常常说：“妈妈，明天我们还到公园来玩儿，是不是？”",
+            "pinyin": "Duì, tā gāoxìng jí le. Zhè shíhou tā chángcháng shuō: “Māma, míngtiān wǒmen hái dào gōngyuán lái wánr, shì bu shì?”",
+            "ja": "ええ、とても喜びます。そういうとき、よく「ママ、明日も公園に遊びに来るよね？」と言います。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：小家伙真够有意思的。",
+            "pinyin": "Xiǎojiāhuo zhēn gòu yǒuyìsi de.",
+            "ja": "面白いお子さんですね。",
+            "sourceRef": "p.28–29 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：我在学校工作。你呢？",
+              "pinyin": "B: Wǒ zài xuéxiào gōngzuò. Nǐ ne?",
+              "ja": "B：学校で働いています。あなたは？",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：你工作辛苦吗？",
+              "pinyin": "B: Nǐ gōngzuò xīnkǔ ma?",
+              "ja": "B：お仕事は大変ですか。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：你爱人也在医院工作吗？",
+              "pinyin": "B: Nǐ àiren yě zài yīyuàn gōngzuò ma?",
+              "ja": "B：配偶者も病院で働いていますか。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：你们有孩子吗？几岁了？",
+              "pinyin": "B: Nǐmen yǒu háizi ma? Jǐ suì le?",
+              "ja": "B：お子さんはいますか。何歳ですか。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：你们都工作，孩子怎么办？",
+              "pinyin": "B: Nǐmen dōu gōngzuò, háizi zěnme bàn?",
+              "ja": "B：二人とも働いている間、お子さんはどうしていますか。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：星期天你们和她去哪儿玩儿？",
+              "pinyin": "B: Xīngqītiān nǐmen hé tā qù nǎr wánr?",
+              "ja": "B：日曜日はお子さんとどこへ遊びに行きますか。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：她很高兴吧？",
+              "pinyin": "B: Tā hěn gāoxìng ba?",
+              "ja": "B：お子さんは喜ぶでしょう？",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "短文：这位医生和爱人在同一个医院工作。病人多的时候，她经常工作到很晚。他们有一个四岁的女儿。孩子白天上幼儿园，晚上和父母在一起。星期天，他们有时候带女儿去公园玩儿。女儿很高兴，还想第二天再来玩儿。",
+              "pinyin": "Zhè wèi yīshēng hé àiren zài tóng yí ge yīyuàn gōngzuò. Bìngrén duō de shíhou, tā jīngcháng gōngzuò dào hěn wǎn. Tāmen yǒu yí ge sì suì de nǚ'ér. Háizi báitiān shàng yòu'éryuán, wǎnshang hé fùmǔ zài yìqǐ. Xīngqītiān, tāmen yǒu shíhou dài nǚ'ér qù gōngyuán wánr. Nǚ'ér hěn gāoxìng, hái xiǎng dì èr tiān zài lái wánr.",
+              "ja": "短文：この医師は配偶者と同じ病院で働いています。患者が多いときはよく遅くまで働きます。二人には4歳の娘がいます。娘は昼間は幼稚園に通い、夜は両親と一緒にいます。日曜日はときどき娘を公園に連れて行きます。娘はとても喜び、翌日もまた遊びに来たがります。",
+              "sourceRef": "p.28–29 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "医院",
+              "pinyin": "yīyuàn",
+              "ja": "病院"
+            },
+            {
+              "zh": "女儿",
+              "pinyin": "nǚ’ér",
+              "ja": "娘"
+            },
+            {
+              "zh": "白天",
+              "pinyin": "báitiān",
+              "ja": "昼間"
+            },
+            {
+              "zh": "幼儿园",
+              "pinyin": "yòu'éryuán",
+              "ja": "幼稚園"
+            },
+            {
+              "zh": "父母",
+              "pinyin": "fùmǔ",
+              "ja": "両親"
+            },
+            {
+              "zh": "公园",
+              "pinyin": "gōngyuán",
+              "ja": "公園"
+            }
+          ],
+          "grammar": "会話の質問は「吗」「几」「怎么办」などを使い、次の返事に合わせます。短文では人称を三人称にそろえ、勤務先・子ども・休日の順で紹介します。",
+          "reason": "上から順にBの空欄7発話（9箇所）の解答を示し、最後に会話をもとにした短文を載せています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "介绍你们国家一个教师的家庭。",
+            "pinyin": "Jièshào nǐmen guójiā yí ge jiàoshī de jiātíng.",
+            "ja": "あなたの国のある教師の家庭を紹介してください。",
+            "sourceRef": "p.29 練習4 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：这位教师家有几个人？他爱人也工作，是不是？",
+              "pinyin": "A: Zhè wèi jiàoshī jiā yǒu jǐ ge rén? Tā àiren yě gōngzuò, shì bu shì?",
+              "ja": "A：この先生の家族は何人ですか。配偶者も働いていますよね。",
+              "sourceRef": "p.29 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：是的，他们家有三个人，孩子四岁了。",
+              "pinyin": "B: Shì de, tāmen jiā yǒu sān ge rén, háizi sì suì le.",
+              "ja": "B：はい、3人家族で、子どもは4歳です。",
+              "sourceRef": "p.29 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "教师",
+              "pinyin": "jiàoshī",
+              "ja": "教師"
+            },
+            {
+              "zh": "几",
+              "pinyin": "jǐ",
+              "ja": "いくつ"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            },
+            {
+              "zh": "是不是",
+              "pinyin": "shì bu shì",
+              "ja": "〜ですよね"
+            }
+          ],
+          "grammar": "「几个人」で人数を、「是不是」で事実を確認します。",
+          "reason": "教師の家族について二つ質問してから、人数と子どもの年齢を紹介する一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "介绍你父母的工作。",
+            "pinyin": "Jièshào nǐ fùmǔ de gōngzuò.",
+            "ja": "あなたの両親の仕事を紹介してください。",
+            "sourceRef": "p.29 練習4 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你父母在哪儿工作？他们每天工作多长时间？",
+              "pinyin": "A: Nǐ fùmǔ zài nǎr gōngzuò? Tāmen měitiān gōngzuò duō cháng shíjiān?",
+              "ja": "A：両親はどこで働いていますか。毎日どのくらい働きますか。",
+              "sourceRef": "p.29 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：他们每天工作八个小时。",
+              "pinyin": "B: Tāmen měitiān gōngzuò bā ge xiǎoshí.",
+              "ja": "B：毎日8時間働きます。",
+              "sourceRef": "p.29 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：他们是在学校工作，还是在医院工作？",
+              "pinyin": "A: Tāmen shì zài xuéxiào gōngzuò, háishi zài yīyuàn gōngzuò?",
+              "ja": "A：学校で働いていますか、それとも病院ですか。",
+              "sourceRef": "p.29 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：我妈妈在医院工作，我爸爸在学校工作。",
+              "pinyin": "B: Wǒ māma zài yīyuàn gōngzuò, wǒ bàba zài xuéxiào gōngzuò.",
+              "ja": "B：母は病院で、父は学校で働いています。",
+              "sourceRef": "p.29 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "父母",
+              "pinyin": "fùmǔ",
+              "ja": "両親"
+            },
+            {
+              "zh": "多",
+              "pinyin": "duō",
+              "ja": "どのくらい"
+            },
+            {
+              "zh": "还是",
+              "pinyin": "háishi",
+              "ja": "〜それとも〜"
+            },
+            {
+              "zh": "医院",
+              "pinyin": "yīyuàn",
+              "ja": "病院"
+            }
+          ],
+          "grammar": "「多长时间」は時間の長さ、「还是」は選択を聞きます。",
+          "reason": "勤務時間と勤務先を入れた一例です。実際の家族に合わせて内容を変えられます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "他够高的，他弟弟更高。",
+            "pinyin": "Tā gòu gāo de, tā dìdi gèng gāo.",
+            "ja": "彼はかなり背が高く、弟はさらに背が高いです。",
+            "sourceRef": "p.29–30 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他弟弟比他更高。",
+              "pinyin": "Tā dìdi bǐ tā gèng gāo.",
+              "ja": "彼の弟は彼より背が高いです。",
+              "sourceRef": "p.29–30 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            },
+            {
+              "zh": "更",
+              "pinyin": "gèng",
+              "ja": "さらに"
+            }
+          ],
+          "grammar": "「A比B更高」で身長を比較します。",
+          "reason": "より背が高い弟を「比」の前に置きます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "这本书有意思，那本书差一些。",
+            "pinyin": "Zhè běn shū yǒuyìsi, nà běn shū chà yìxiē.",
+            "ja": "この本は面白く、あの本は少し劣ります。",
+            "sourceRef": "p.29–30 練習5 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这本书比那本书更有意思。",
+              "pinyin": "Zhè běn shū bǐ nà běn shū gèng yǒuyìsi.",
+              "ja": "この本はあの本より面白いです。",
+              "sourceRef": "p.29–30 練習5 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            },
+            {
+              "zh": "有意思",
+              "pinyin": "yǒuyìsi",
+              "ja": "面白い"
+            }
+          ],
+          "grammar": "「比」の前に評価が上の本を、後に比較対象を置きます。",
+          "reason": "「那本书差一些」から、より面白いのはこちらの本です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "骑车方便，坐车不太方便。",
+            "pinyin": "Qí chē fāngbiàn, zuò chē bú tài fāngbiàn.",
+            "ja": "自転車は便利ですが、車に乗るのはあまり便利ではありません。",
+            "sourceRef": "p.29–30 練習5 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "骑车比坐车方便。",
+              "pinyin": "Qí chē bǐ zuò chē fāngbiàn.",
+              "ja": "自転車で行くほうが車に乗るより便利です。",
+              "sourceRef": "p.29–30 練習5 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "骑车",
+              "pinyin": "qí chē",
+              "ja": "自転車に乗る"
+            },
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            },
+            {
+              "zh": "方便",
+              "pinyin": "fāngbiàn",
+              "ja": "便利だ"
+            }
+          ],
+          "grammar": "「比」は動作を比較する場合にも使えます。",
+          "reason": "便利なほうの「骑车」を主語にし、便利さで比較しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "他认识的汉字多，我认识的汉字不太多。",
+            "pinyin": "Tā rènshi de Hànzì duō, wǒ rènshi de Hànzì bú tài duō.",
+            "ja": "彼は漢字をたくさん知っていますが、私はあまり知りません。",
+            "sourceRef": "p.29–30 練習5 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他认识的汉字比我认识的汉字多。",
+              "pinyin": "Tā rènshi de Hànzì bǐ wǒ rènshi de Hànzì duō.",
+              "ja": "彼が知っている漢字は、私が知っている漢字より多いです。",
+              "sourceRef": "p.29–30 練習5 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "认识",
+              "pinyin": "rènshi",
+              "ja": "知っている"
+            },
+            {
+              "zh": "汉字",
+              "pinyin": "Hànzì",
+              "ja": "漢字"
+            },
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            },
+            {
+              "zh": "多",
+              "pinyin": "duō",
+              "ja": "どのくらい"
+            }
+          ],
+          "grammar": "二つの「動詞＋的＋名詞」のまとまりを「比」で結びます。",
+          "reason": "比べているのは知っている漢字の数です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "他学习很努力，汉语说得比以前好多了。",
+            "pinyin": "Tā xuéxí hěn nǔlì, Hànyǔ shuō de bǐ yǐqián hǎo duō le.",
+            "ja": "彼は熱心に勉強していて、中国語を以前よりずっと上手に話せるようになりました。",
+            "sourceRef": "p.29–30 練習5 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他学习很努力，汉语说得越来越好了。",
+              "pinyin": "Tā xuéxí hěn nǔlì, Hànyǔ shuō de yuèláiyuè hǎo le.",
+              "ja": "彼は熱心に勉強していて、中国語をだんだん上手に話せるようになっています。",
+              "sourceRef": "p.29–30 練習5 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "努力",
+              "pinyin": "nǔlì",
+              "ja": "努力する"
+            },
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            }
+          ],
+          "grammar": "「说得＋越来越好」で話し方の改善を表します。",
+          "reason": "以前より上達したという原文を、進行する変化として表した例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "这几年他天天跑步，身体更好了。",
+            "pinyin": "Zhè jǐ nián tā tiāntiān pǎobù, shēntǐ gèng hǎo le.",
+            "ja": "ここ数年、彼は毎日走って、以前より健康になりました。",
+            "sourceRef": "p.29–30 練習5 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这几年他天天跑步，身体越来越好了。",
+              "pinyin": "Zhè jǐ nián tā tiāntiān pǎobù, shēntǐ yuèláiyuè hǎo le.",
+              "ja": "ここ数年、彼は毎日走って、だんだん健康になっています。",
+              "sourceRef": "p.29–30 練習5 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "身体",
+              "pinyin": "shēntǐ",
+              "ja": "体"
+            },
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            }
+          ],
+          "grammar": "「身体＋越来越好」で健康状態の改善を述べます。",
+          "reason": "毎日の運動に伴って状態が良くなるという書き換えです。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-7",
+        "title": "5（7）",
+        "sentences": [
+          {
+            "zh": "快到年底了，我回国的时间一天比一天近了。",
+            "pinyin": "Kuài dào niándǐ le, wǒ huíguó de shíjiān yì tiān bǐ yì tiān jìn le.",
+            "ja": "もうすぐ年末で、帰国する日が一日一日と近づいてきました。",
+            "sourceRef": "p.29–30 練習5 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "快到年底了，我回国的时间越来越近了。",
+              "pinyin": "Kuài dào niándǐ le, wǒ huíguó de shíjiān yuèláiyuè jìn le.",
+              "ja": "もうすぐ年末で、帰国する日がますます近づいてきました。",
+              "sourceRef": "p.29–30 練習5 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "回国",
+              "pinyin": "huíguó",
+              "ja": "帰国する"
+            },
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            }
+          ],
+          "grammar": "「一天比一天近」を「越来越近」に置き換えます。",
+          "reason": "時間の経過につれて近づく意味を保てます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-8",
+        "title": "5（8）",
+        "sentences": [
+          {
+            "zh": "他当了医生以后，更喜欢这个工作了。",
+            "pinyin": "Tā dāngle yīshēng yǐhòu, gèng xǐhuan zhè ge gōngzuò le.",
+            "ja": "医師になってから、彼はこの仕事がもっと好きになりました。",
+            "sourceRef": "p.29–30 練習5 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他当了医生以后，越来越喜欢这个工作了。",
+              "pinyin": "Tā dāngle yīshēng yǐhòu, yuèláiyuè xǐhuan zhè ge gōngzuò le.",
+              "ja": "医師になってから、彼はこの仕事がますます好きになっています。",
+              "sourceRef": "p.29–30 練習5 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            },
+            {
+              "zh": "喜欢",
+              "pinyin": "xǐhuan",
+              "ja": "好きだ"
+            },
+            {
+              "zh": "工作",
+              "pinyin": "gōngzuò",
+              "ja": "仕事、働く"
+            }
+          ],
+          "grammar": "「越来越」は程度が変わる心理動詞の前にも置けます。",
+          "reason": "「更喜欢」を、時間とともに好きになる変化として表しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-1",
+        "title": "6（1）",
+        "sentences": [
+          {
+            "zh": "商店已经关门了，＿＿＿＿？（买　怎么办）",
+            "pinyin": "Shāngdiàn yǐjīng guānmén le, ____? (mǎi, zěnme bàn)",
+            "ja": "店はもう閉まりました。＿＿＿＿？（買う、どうする）",
+            "sourceRef": "p.30 練習6 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "商店已经关门了，买不到东西怎么办？",
+              "pinyin": "Shāngdiàn yǐjīng guānmén le, mǎi bu dào dōngxi zěnme bàn?",
+              "ja": "店がもう閉まっています。買い物ができないならどうしましょう。",
+              "sourceRef": "p.30 練習6 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "怎么办",
+              "pinyin": "zěnme bàn",
+              "ja": "どうする"
+            }
+          ],
+          "grammar": "「买不到」で購入できない状況、「怎么办」で対処を尋ねます。",
+          "reason": "閉店と「买」を結びつけた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-2",
+        "title": "6（2）",
+        "sentences": [
+          {
+            "zh": "下雨了，＿＿＿＿？（伞　怎么办）",
+            "pinyin": "Xià yǔ le, ____? (sǎn, zěnme bàn)",
+            "ja": "雨が降ってきました。＿＿＿＿？（傘、どうする）",
+            "sourceRef": "p.30 練習6 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "下雨了，没带伞怎么办？",
+              "pinyin": "Xià yǔ le, méi dài sǎn zěnme bàn?",
+              "ja": "雨が降ってきました。傘を持っていないのにどうしましょう。",
+              "sourceRef": "p.30 練習6 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "怎么办",
+              "pinyin": "zěnme bàn",
+              "ja": "どうする"
+            }
+          ],
+          "grammar": "「没带伞」で困った状況を先に示します。",
+          "reason": "指定された「伞」と「怎么办」を両方使っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-3",
+        "title": "6（3）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿呀！（公共汽车　人　多）\nB：可不。",
+            "pinyin": "A: ____ ya! (gōnggòng qìchē, rén, duō) / B: Kě bù.",
+            "ja": "A：＿＿＿＿ですね！（バス、人、多い）／B：本当に。",
+            "sourceRef": "p.30 練習6 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：公共汽车上人真多呀！ B：可不。",
+              "pinyin": "A: Gōnggòng qìchē shang rén zhēn duō ya! B: Kě bù.",
+              "ja": "A：バスには本当に人が多いですね！ B：まったくです。",
+              "sourceRef": "p.30 練習6 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "真",
+              "pinyin": "zhēn",
+              "ja": "まことに、本当に"
+            },
+            {
+              "zh": "多",
+              "pinyin": "duō",
+              "ja": "どのくらい"
+            }
+          ],
+          "grammar": "「場所＋人＋多」で混雑を述べ、「呀」を添えて感想を伝えます。",
+          "reason": "「可不」で同意できる感想になっています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-4",
+        "title": "6（4）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿吗？（每天　练　发音）\nB：可不。",
+            "pinyin": "A: ____ ma? (měitiān, liàn, fāyīn) / B: Kě bù.",
+            "ja": "A：＿＿＿＿ですか。（毎日、練習する、発音）／B：そうですとも。",
+            "sourceRef": "p.30 練習6 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你每天都练发音吗？ B：可不。",
+              "pinyin": "A: Nǐ měitiān dōu liàn fāyīn ma? B: Kě bù.",
+              "ja": "A：毎日発音を練習していますか。 B：そうですとも。",
+              "sourceRef": "p.30 練習6 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "发音",
+              "pinyin": "fāyīn",
+              "ja": "発音"
+            }
+          ],
+          "grammar": "「每天都」で毎回行う習慣を示し、「吗」で確認します。",
+          "reason": "発音を練習する頻度を尋ねるので、指定語が自然につながります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-5",
+        "title": "6（5）",
+        "sentences": [
+          {
+            "zh": "昨天你忙了一天，＿＿＿＿！（够……的）",
+            "pinyin": "Zuótiān nǐ mángle yì tiān, ____! (gòu…de)",
+            "ja": "昨日は一日中忙しかったですね。＿＿＿＿！（够……的）",
+            "sourceRef": "p.30 練習6 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "昨天你忙了一天，够辛苦的！",
+              "pinyin": "Zuótiān nǐ mángle yì tiān, gòu xīnkǔ de!",
+              "ja": "昨日は一日中忙しかったですね。ずいぶん大変でしたね！",
+              "sourceRef": "p.30 練習6 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "够",
+              "pinyin": "gòu",
+              "ja": "非常に"
+            },
+            {
+              "zh": "辛苦",
+              "pinyin": "xīnkǔ",
+              "ja": "苦労（する）"
+            }
+          ],
+          "grammar": "「够＋形容詞＋的」で程度が高いという感想を述べます。",
+          "reason": "一日中忙しかったことに対し「辛苦」が自然です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-6",
+        "title": "6（6）",
+        "sentences": [
+          {
+            "zh": "百货大楼的商品真＿＿＿＿！（够……的）",
+            "pinyin": "Bǎihuò dàlóu de shāngpǐn zhēn ____! (gòu…de)",
+            "ja": "デパートの商品は本当に＿＿＿＿！（够……的）",
+            "sourceRef": "p.30 練習6 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "百货大楼的商品真够多的！",
+              "pinyin": "Bǎihuò dàlóu de shāngpǐn zhēn gòu duō de!",
+              "ja": "デパートは品ぞろえが本当に豊富ですね！",
+              "sourceRef": "p.30 練習6 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "商品",
+              "pinyin": "shāngpǐn",
+              "ja": "商品"
+            },
+            {
+              "zh": "真",
+              "pinyin": "zhēn",
+              "ja": "まことに、本当に"
+            },
+            {
+              "zh": "够",
+              "pinyin": "gòu",
+              "ja": "非常に"
+            },
+            {
+              "zh": "多",
+              "pinyin": "duō",
+              "ja": "どのくらい"
+            }
+          ],
+          "grammar": "「真够＋形容詞＋的」で感想を強めます。",
+          "reason": "商品数の多さを述べる一例です。「真够贵的」など文脈に応じた別解もあります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-7",
+        "title": "6（7）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿，我就不去机场接他了。（如果）",
+            "pinyin": "____, wǒ jiù bú qù jīchǎng jiē tā le. (rúguǒ)",
+            "ja": "＿＿＿＿、私は空港へ彼を迎えに行きません。（もし）",
+            "sourceRef": "p.30 練習6 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "如果他自己坐车来，我就不去机场接他了。",
+              "pinyin": "Rúguǒ tā zìjǐ zuò chē lái, wǒ jiù bú qù jīchǎng jiē tā le.",
+              "ja": "彼が自分で車に乗って来るなら、私は空港へ迎えに行きません。",
+              "sourceRef": "p.30 練習6 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "如果",
+              "pinyin": "rúguǒ",
+              "ja": "もし"
+            },
+            {
+              "zh": "就",
+              "pinyin": "jiù",
+              "ja": "そうすれば"
+            },
+            {
+              "zh": "机场",
+              "pinyin": "jīchǎng",
+              "ja": "空港"
+            }
+          ],
+          "grammar": "「如果A，就B」で条件と帰結を示します。",
+          "reason": "本人が来られるという条件が、迎えに行かない結果につながります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-8",
+        "title": "6（8）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿，你就得多听多说。（如果）",
+            "pinyin": "____, nǐ jiù děi duō tīng duō shuō. (rúguǒ)",
+            "ja": "＿＿＿＿、あなたはたくさん聞いて話さなければなりません。（もし）",
+            "sourceRef": "p.30 練習6 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "如果你想说好汉语，你就得多听多说。",
+              "pinyin": "Rúguǒ nǐ xiǎng shuōhǎo Hànyǔ, nǐ jiù děi duō tīng duō shuō.",
+              "ja": "中国語を上手に話したいなら、たくさん聞いて話さなければなりません。",
+              "sourceRef": "p.30 練習6 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "如果",
+              "pinyin": "rúguǒ",
+              "ja": "もし"
+            },
+            {
+              "zh": "就",
+              "pinyin": "jiù",
+              "ja": "そうすれば"
+            },
+            {
+              "zh": "得",
+              "pinyin": "děi",
+              "ja": "…しなければならない"
+            }
+          ],
+          "grammar": "「就得」で条件が満たされたときに必要なことを示します。",
+          "reason": "多く聞き話す必要がある理由として、会話の上達を目標にしています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-9",
+        "title": "6（9）",
+        "sentences": [
+          {
+            "zh": "听说＿＿＿＿。（婚后　工作　妇女　越来越）",
+            "pinyin": "Tīngshuō ____. (hūnhòu, gōngzuò, fùnǚ, yuèláiyuè)",
+            "ja": "聞くところでは＿＿＿＿だそうです。（結婚後、働く、女性、ますます）",
+            "sourceRef": "p.30 練習6 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "听说婚后继续工作的妇女越来越多了。",
+              "pinyin": "Tīngshuō hūnhòu jìxù gōngzuò de fùnǚ yuèláiyuè duō le.",
+              "ja": "結婚後も仕事を続ける女性がますます増えているそうです。",
+              "sourceRef": "p.30 練習6 (9) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "听说",
+              "pinyin": "tīngshuō",
+              "ja": "聞くところでは…だそうだ"
+            },
+            {
+              "zh": "婚后",
+              "pinyin": "hūnhòu",
+              "ja": "結婚後"
+            },
+            {
+              "zh": "妇女",
+              "pinyin": "fùnǚ",
+              "ja": "婦人"
+            },
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            }
+          ],
+          "grammar": "「婚后继续工作的」で「妇女」を修飾し、「越来越多」で数の増加を表します。",
+          "reason": "指定語をすべて使い、聞いた内容を「听说」の後に置きます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-10",
+        "title": "6（10）",
+        "sentences": [
+          {
+            "zh": "听说＿＿＿＿。（北京　秋天　比　春天　好）",
+            "pinyin": "Tīngshuō ____. (Běijīng, qiūtiān, bǐ, chūntiān, hǎo)",
+            "ja": "聞くところでは＿＿＿＿だそうです。（北京、秋、〜より、よい）",
+            "sourceRef": "p.30 練習6 (10)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "听说北京的秋天比春天好。",
+              "pinyin": "Tīngshuō Běijīng de qiūtiān bǐ chūntiān hǎo.",
+              "ja": "北京では春より秋のほうがよいそうです。",
+              "sourceRef": "p.30 練習6 (10) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "听说",
+              "pinyin": "tīngshuō",
+              "ja": "聞くところでは…だそうだ"
+            },
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            }
+          ],
+          "grammar": "「A比B好」でAのほうがよいと比較します。",
+          "reason": "比較される「春天」を「比」の後に置きます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-1",
+        "title": "7（1）",
+        "sentences": [
+          {
+            "zh": "他最喜欢晚上写信，＿＿＿＿写到＿＿＿＿。",
+            "pinyin": "Tā zuì xǐhuan wǎnshang xiě xìn, ____ xiě dào ____.",
+            "ja": "彼は夜に手紙を書くのが一番好きで、＿＿＿＿、＿＿＿＿まで書きます。",
+            "sourceRef": "p.31 練習7 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他最喜欢晚上写信，有时候写到半夜。",
+              "pinyin": "Tā zuì xǐhuan wǎnshang xiě xìn, yǒu shíhou xiě dào bànyè.",
+              "ja": "彼は夜に手紙を書くのが一番好きで、ときには夜中まで書きます。",
+              "sourceRef": "p.31 練習7 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "有时候",
+              "pinyin": "yǒu shíhou",
+              "ja": "ときどき"
+            },
+            {
+              "zh": "半夜",
+              "pinyin": "bànyè",
+              "ja": "夜中"
+            }
+          ],
+          "grammar": "「有时候」は頻度、「到半夜」は動作が続く時刻を示します。",
+          "reason": "夜に手紙を書く習慣と、書き続ける時刻がつながります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-2",
+        "title": "7（2）",
+        "sentences": [
+          {
+            "zh": "问问他吧，＿＿＿＿他会知道。",
+            "pinyin": "Wènwen tā ba, ____ tā huì zhīdào.",
+            "ja": "彼に聞いてみましょう。＿＿＿＿知っているでしょう。",
+            "sourceRef": "p.31 練習7 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "问问他吧，大概他会知道。",
+              "pinyin": "Wènwen tā ba, dàgài tā huì zhīdào.",
+              "ja": "彼に聞いてみましょう。たぶん知っているでしょう。",
+              "sourceRef": "p.31 練習7 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "大概",
+              "pinyin": "dàgài",
+              "ja": "多分、大抵"
+            }
+          ],
+          "grammar": "「大概」で推測を表します。",
+          "reason": "知っていると断言できない文脈に合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-3",
+        "title": "7（3）",
+        "sentences": [
+          {
+            "zh": "希望你回国以后＿＿＿＿学汉语。",
+            "pinyin": "Xīwàng nǐ huíguó yǐhòu ____ xué Hànyǔ.",
+            "ja": "帰国したあとも中国語を＿＿＿＿勉強してほしいです。",
+            "sourceRef": "p.31 練習7 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "希望你回国以后继续学汉语。",
+              "pinyin": "Xīwàng nǐ huíguó yǐhòu jìxù xué Hànyǔ.",
+              "ja": "帰国した後も中国語の勉強を続けてほしいです。",
+              "sourceRef": "p.31 練習7 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "回国",
+              "pinyin": "huíguó",
+              "ja": "帰国する"
+            },
+            {
+              "zh": "继续",
+              "pinyin": "jìxù",
+              "ja": "継続する、続く、続ける"
+            }
+          ],
+          "grammar": "「继续＋動詞」で行動を継続します。",
+          "reason": "帰国の前後で学習を続ける意味に合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-4",
+        "title": "7（4）",
+        "sentences": [
+          {
+            "zh": "这＿＿＿＿年龄不大，倒真聪明。",
+            "pinyin": "Zhè ____ niánlíng bú dà, dào zhēn cōngming.",
+            "ja": "この＿＿＿＿はまだ幼いのに、本当に賢いです。",
+            "sourceRef": "p.31 練習7 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这小家伙年龄不大，倒真聪明。",
+              "pinyin": "Zhè xiǎojiāhuo niánlíng bú dà, dào zhēn cōngming.",
+              "ja": "この子はまだ幼いのに、本当に賢いです。",
+              "sourceRef": "p.31 練習7 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "小家伙",
+              "pinyin": "xiǎojiāhuo",
+              "ja": "俗語：子供"
+            },
+            {
+              "zh": "真",
+              "pinyin": "zhēn",
+              "ja": "まことに、本当に"
+            },
+            {
+              "zh": "聪明",
+              "pinyin": "cōngming",
+              "ja": "頭がよい、賢い、利口だ"
+            }
+          ],
+          "grammar": "「这」の後に人物を指す語を置き、「倒」で意外さを示します。",
+          "reason": "年齢や賢さを述べている相手なので「小家伙」が合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-5",
+        "title": "7（5）",
+        "sentences": [
+          {
+            "zh": "同学们＿＿＿＿习惯这里的生活了。",
+            "pinyin": "Tóngxuémen ____ xíguàn zhèlǐ de shēnghuó le.",
+            "ja": "学生たちはここの暮らしに＿＿＿＿慣れてきました。",
+            "sourceRef": "p.31 練習7 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "同学们越来越习惯这里的生活了。",
+              "pinyin": "Tóngxuémen yuèláiyuè xíguàn zhèlǐ de shēnghuó le.",
+              "ja": "学生たちはここの暮らしにだんだん慣れてきました。",
+              "sourceRef": "p.31 練習7 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "越来越",
+              "pinyin": "yuèláiyuè",
+              "ja": "ますます"
+            },
+            {
+              "zh": "习惯",
+              "pinyin": "xíguàn",
+              "ja": "慣れる"
+            }
+          ],
+          "grammar": "「越来越＋习惯」で慣れの程度が高まることを表します。",
+          "reason": "時間とともに生活になじむ文脈に合います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-6",
+        "title": "7（6）",
+        "sentences": [
+          {
+            "zh": "他去的地方＿＿＿＿我去的地方＿＿＿＿多。",
+            "pinyin": "Tā qù de dìfang ____ wǒ qù de dìfang ____ duō.",
+            "ja": "彼が行った場所は、私が行った場所＿＿＿＿、＿＿＿＿多いです。",
+            "sourceRef": "p.31 練習7 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他去的地方比我去的地方还多。",
+              "pinyin": "Tā qù de dìfang bǐ wǒ qù de dìfang hái duō.",
+              "ja": "彼が行った場所は、私が行った場所よりさらに多いです。",
+              "sourceRef": "p.31 練習7 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "比",
+              "pinyin": "bǐ",
+              "ja": "〜より"
+            },
+            {
+              "zh": "还",
+              "pinyin": "hái",
+              "ja": "さらに、まだ"
+            },
+            {
+              "zh": "多",
+              "pinyin": "duō",
+              "ja": "どのくらい"
+            }
+          ],
+          "grammar": "「比＋比較対象＋还多」で数の差を強調します。",
+          "reason": "一つ目の空欄で比較を始め、二つ目で差を強めます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-7",
+        "title": "7（7）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿旅游的人很多，车票不好买。\nB：可不。",
+            "pinyin": "A: ____ lǚyóu de rén hěn duō, chēpiào bù hǎo mǎi. / B: Kě bù.",
+            "ja": "A：＿＿＿＿旅行する人が多くて、乗車券が買いにくいそうです。／B：本当に。",
+            "sourceRef": "p.31 練習7 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：听说旅游的人很多，车票不好买。 B：可不。",
+              "pinyin": "A: Tīngshuō lǚyóu de rén hěn duō, chēpiào bù hǎo mǎi. B: Kě bù.",
+              "ja": "A：旅行客が多くて、乗車券が買いにくいそうです。 B：まったくです。",
+              "sourceRef": "p.31 練習7 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "听说",
+              "pinyin": "tīngshuō",
+              "ja": "聞くところでは…だそうだ"
+            },
+            {
+              "zh": "车票",
+              "pinyin": "chēpiào",
+              "ja": "乗車券"
+            }
+          ],
+          "grammar": "「听说」は人から聞いた情報を導きます。",
+          "reason": "旅行客と乗車券について聞いた内容を述べる語が入ります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-8",
+        "title": "7（8）",
+        "sentences": [
+          {
+            "zh": "A：对不起，让你久等了。\nB：＿＿＿＿。",
+            "pinyin": "A: Duìbuqǐ, ràng nǐ jiǔ děng le. / B: ____.",
+            "ja": "A：すみません、お待たせしました。／B：＿＿＿＿。",
+            "sourceRef": "p.31 練習7 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：对不起，让你久等了。 B：没什么。",
+              "pinyin": "A: Duìbuqǐ, ràng nǐ jiǔ děng le. B: Méi shénme.",
+              "ja": "A：すみません、お待たせしました。 B：大丈夫です。",
+              "sourceRef": "p.31 練習7 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "对不起",
+              "pinyin": "duìbuqǐ",
+              "ja": "申しわけない、済まない"
+            },
+            {
+              "zh": "没什么",
+              "pinyin": "méi shénme",
+              "ja": "何でもない、大丈夫"
+            }
+          ],
+          "grammar": "謝罪に「没什么」と返すと、気にしなくてよいと伝えられます。",
+          "reason": "「久等了」という謝罪への自然な返答です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7-9",
+        "title": "7（9）",
+        "sentences": [
+          {
+            "zh": "安娜＿＿＿＿？她的朋友来看她了。",
+            "pinyin": "Ānnà ____? Tā de péngyou lái kàn tā le.",
+            "ja": "アンナは＿＿＿＿？ 友達が会いに来ました。",
+            "sourceRef": "p.31 練習7 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "安娜呢？她的朋友来看她了。",
+              "pinyin": "Ānnà ne? Tā de péngyou lái kàn tā le.",
+              "ja": "アンナはどこですか。友達が会いに来ました。",
+              "sourceRef": "p.31 練習7 (9) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "呢",
+              "pinyin": "ne",
+              "ja": "話題について尋ねる語気助詞"
+            }
+          ],
+          "grammar": "人の名前に「呢」を添えて、その人の所在や状況を尋ねます。",
+          "reason": "友人が会いに来たため、アンナの所在を聞いています。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  },
+  "audio": {
+    "title": "第3課「她比我还忙」公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52114",
+    "sourceUrl": "https://www.blcup.com/File/Res3/53c13bb9-020c-4e32-bcc0-316cafa22235.mp3",
+    "description": "出版社の「说汉语：日文注释本（上） 第三课」の音声です。",
+    "verifiedAt": "2026-12-06"
+  }
+}

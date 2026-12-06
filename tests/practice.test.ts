@@ -27,7 +27,8 @@ for(const {lesson} of catalog){
  });
  it('大問の小問の欠落・重複・順序入れ替えを拒否する',()=>{
   for(const change of ['missing','duplicate','reorder']){
-   const raw=structuredClone(lesson);const ids=raw.practiceGroups[2].itemIds;
+   const raw=structuredClone(lesson);
+   const ids=raw.practiceGroups.find(group=>group.itemIds.length>1)!.itemIds;
    if(change==='missing')ids.pop();else if(change==='duplicate')ids.push(ids[0]);else ids.reverse();
    expect(lessonSchema.safeParse(raw).success).toBe(false);
   }
