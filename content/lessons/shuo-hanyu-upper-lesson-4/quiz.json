@@ -1,0 +1,134 @@
+[
+  {
+    "id": "shuo4-quiz-1",
+    "prompt": "「〜して初めて…」を表す文は？",
+    "options": [
+      "多锻炼，才能身体好。",
+      "多锻炼，身体也好。",
+      "多锻炼，身体更好。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「才」は前に出た条件を満たして初めて結果が成立することを示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "多锻炼，才能身体好。",
+      "pinyin": "Duō duànliàn, cái néng shēntǐ hǎo.",
+      "ja": "よく運動してこそ健康になれます。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo4-quiz-2",
+    "prompt": "「得意というほどではない」はどれ？",
+    "options": [
+      "很拿手。",
+      "谈不上拿手。",
+      "最拿手。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「谈不上」はその評価や程度に達していないことを示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "谈不上拿手。",
+      "pinyin": "Tán bu shàng náshǒu.",
+      "ja": "得意というほどではありません。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo4-quiz-3",
+    "prompt": "「テニスが上手にできる」を程度補語で表すと？",
+    "options": [
+      "我打网球很好得。",
+      "我得打网球。",
+      "我打网球打得很好。"
+    ],
+    "correctIndex": 2,
+    "explanation": "目的語を伴う「打网球」の後で「打」を繰り返し、「得很好」をつなげます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我打网球打得很好。",
+      "pinyin": "Wǒ dǎ wǎngqiú dǎ de hěn hǎo.",
+      "ja": "私はテニスがとても上手です。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo4-quiz-4",
+    "prompt": "自転車に乗る人への強い注意はどれ？",
+    "options": [
+      "骑自行车可要小心啊！",
+      "骑自行车还可以。",
+      "我会骑自行车。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「可要」で忠告を強めます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "骑自行车可要小心啊！",
+      "pinyin": "Qí zìxíngchē kě yào xiǎoxīn a!",
+      "ja": "自転車に乗るときは、くれぐれも気をつけてね。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo4-quiz-5",
+    "prompt": "「どうやら今日は来そうにない」はどれ？",
+    "options": [
+      "他今天不来了吧？",
+      "看起来今天他不会来了。",
+      "他今天一定会来。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「看起来」は、見聞きした状況をもとに推測するときに使えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "看起来今天他不会来了。",
+      "pinyin": "Kàn qǐlai jīntiān tā bú huì lái le.",
+      "ja": "どうやら今日は来そうにありません。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo4-quiz-6",
+    "prompt": "「明日は早く起きなければならない」の「得」の読みは？",
+    "options": [
+      "de",
+      "dé",
+      "děi"
+    ],
+    "correctIndex": 2,
+    "explanation": "動詞の前で必要性を示す「得」は děi と読みます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我明天得早起。",
+      "pinyin": "Wǒ míngtiān děi zǎoqǐ.",
+      "ja": "明日は早起きしなければなりません。",
+      "sourceRef": "第4課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]

@@ -1,0 +1,3489 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-4",
+  "bookId": "shuo-hanyu-upper",
+  "number": 4,
+  "title": "我教你滑冰",
+  "subtitle": "私はスケートを教える",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "能教会你才是好老师啊",
+      "itemIds": [
+        "grammar-1"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「条件＋才＋結果」で「〜して初めて…」です。「才」の手前に、結果が成り立つための条件を置きます。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "谈不上拿手",
+      "itemIds": [
+        "grammar-2"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「谈不上＋評価」は「〜というほどではない」。ほめられたときに、控えめに答えるのにも使えます。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "我游泳游得不错",
+      "itemIds": [
+        "grammar-3",
+        "grammar-3-negative",
+        "grammar-3-object"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「動詞＋得（de）＋程度」で、動作がどのくらい上手か、速いかなどを伝えます。目的語がある「学汉语」なら「学汉语学得很好」のように動詞を繰り返すか、「他汉语学得很好」のように目的語を前に置けます。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "你可要不怕疼啊",
+      "itemIds": [
+        "grammar-4"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「可要」は「くれぐれも〜してね」、「可不能」は「絶対に〜しちゃだめ」。この「可」は忠告を強めます。"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "看来我得努力学习才行",
+      "itemIds": [
+        "grammar-5"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「看来」は「どうやら〜のようだ」。見たり聞いたりしたことを手がかりに、自分の判断を伝えるときに使います。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2",
+        "practice-1-3",
+        "practice-1-4",
+        "practice-1-5"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "用指定词语完成对话。",
+      "instruction": "指定された語句を使って会話を完成させなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-3-1",
+        "practice-3-2",
+        "practice-3-3",
+        "practice-3-4"
+      ],
+      "wordBank": [
+        {
+          "zh": "太……了",
+          "pinyin": "tài … le",
+          "ja": "とても…だ"
+        },
+        {
+          "zh": "可……了",
+          "pinyin": "kě … le",
+          "ja": "すごく…だ"
+        },
+        {
+          "zh": "真",
+          "pinyin": "zhēn",
+          "ja": "本当に"
+        },
+        {
+          "zh": "……极了",
+          "pinyin": "… jí le",
+          "ja": "非常に…だ"
+        },
+        {
+          "zh": "够……的",
+          "pinyin": "gòu … de",
+          "ja": "かなり…だ"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "模仿例句改写句子。",
+      "instruction": "例にならって文を作りかえなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2",
+        "practice-4-3",
+        "practice-4-4",
+        "practice-4-5",
+        "practice-4-6",
+        "practice-4-7",
+        "practice-4-8",
+        "practice-4-9",
+        "practice-4-10",
+        "practice-4-11",
+        "practice-4-12",
+        "practice-4-13",
+        "practice-4-14",
+        "practice-4-15",
+        "practice-4-16"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-4-1",
+          "sentences": [
+            {
+              "zh": "安娜做这个菜做得非常好。",
+              "pinyin": "Ānnà zuò zhège cài zuò de fēicháng hǎo.",
+              "ja": "アンナはこの料理を作るのがとても上手です。",
+              "sourceRef": "p.40 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "安娜做这个菜很拿手。",
+              "pinyin": "Ānnà zuò zhège cài hěn náshǒu.",
+              "ja": "アンナはこの料理を作るのが得意です。",
+              "sourceRef": "p.40 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-4-5",
+          "sentences": [
+            {
+              "zh": "周末我们去颐和园的时候别忘了带照相机。",
+              "pinyin": "Zhōumò wǒmen qù Yíhéyuán de shíhou bié wàng le dài zhàoxiàngjī.",
+              "ja": "週末、頤和園に行くとき、カメラを忘れずに持っていってください。",
+              "sourceRef": "p.40 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "周末我们去颐和园，到时候别忘了带照相机。",
+              "pinyin": "Zhōumò wǒmen qù Yíhéyuán, dào shíhou bié wàng le dài zhàoxiàngjī.",
+              "ja": "週末に頤和園に行きます。そのときはカメラを忘れずに持っていってください。",
+              "sourceRef": "p.40 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-4-9",
+          "sentences": [
+            {
+              "zh": "这双鞋比较合适，可是不够舒服。",
+              "pinyin": "Zhè shuāng xié bǐjiào héshì, kěshì bú gòu shūfu.",
+              "ja": "この靴はわりと合いますが、履き心地は十分ではありません。",
+              "sourceRef": "p.41 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "这双鞋比较合适，可是谈不上舒服。",
+              "pinyin": "Zhè shuāng xié bǐjiào héshì, kěshì tán bu shàng shūfu.",
+              "ja": "この靴はわりと合いますが、履き心地がよいというほどではありません。",
+              "sourceRef": "p.41 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-4-13",
+          "sentences": [
+            {
+              "zh": "今天的天气去颐和园倒挺合适，只是风太大点儿。",
+              "pinyin": "Jīntiān de tiānqì qù Yíhéyuán dào tǐng héshì, zhǐshì fēng tài dà diǎnr.",
+              "ja": "今日は頤和園に行くにはわりといい天気ですが、少し風が強すぎます。",
+              "sourceRef": "p.41 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "今天的天气去颐和园倒挺合适，就是风太大点儿。",
+              "pinyin": "Jīntiān de tiānqì qù Yíhéyuán dào tǐng héshì, jiùshì fēng tài dà diǎnr.",
+              "ja": "今日は頤和園に行くにはわりといい天気です。ただ、少し風が強すぎます。",
+              "sourceRef": "p.41 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "选择“得”“要”“会”“能”或它们的否定式填空。",
+      "instruction": "“得”“要”“会”“能”あるいはその否定形で、空欄を埋めなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "用下列词语组成带程度补语的句子。",
+      "instruction": "以下の語句を用いて、程度補語を伴う文を作りなさい。",
+      "itemIds": [
+        "practice-6-1",
+        "practice-6-2",
+        "practice-6-3",
+        "practice-6-4",
+        "practice-6-5",
+        "practice-6-6"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-6-1",
+          "sentences": [
+            {
+              "zh": "汉语　说　不错",
+              "pinyin": "Hànyǔ, shuō, búcuò",
+              "ja": "中国語、話す、なかなかよい",
+              "sourceRef": "p.42 練習6 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "格林汉语说得不错。",
+              "pinyin": "Gélín Hànyǔ shuō de búcuò.",
+              "ja": "グリーンさんは中国語を話すのが上手です。",
+              "sourceRef": "p.42 練習6 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "谈谈你们国家的人最喜欢什么运动，并说说为什么。",
+      "instruction": "あなたの国で一番人気があるスポーツと、その理由について話しなさい。",
+      "itemIds": [
+        "practice-7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "source/p32-33.jpg",
+      "description": "利用者提供の原本写真 単元扉・p.33"
+    },
+    {
+      "file": "source/p34-35.jpg",
+      "description": "利用者提供の原本写真 p.34–35"
+    },
+    {
+      "file": "source/p36-37.jpg",
+      "description": "利用者提供の原本写真 p.36–37"
+    },
+    {
+      "file": "source/p38-39.jpg",
+      "description": "利用者提供の原本写真 p.38–39"
+    },
+    {
+      "file": "source/p40-41.jpg",
+      "description": "利用者提供の原本写真 p.40–41"
+    },
+    {
+      "file": "source/p42.jpg",
+      "description": "利用者提供の原本写真 p.42"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotation-review",
+      "location": "拼音・日本語訳・AI解答",
+      "message": "原文は提供写真と照合。学習補足の専門家による校閲は未実施です。",
+      "status": "needs-review"
+    }
+  ],
+  "audio": {
+    "title": "第4課「我教你滑冰」公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52115",
+    "sourceUrl": "https://www.blcup.com/File/Res3/dc570fd7-16bd-47c1-b274-679ddc857c57.mp3",
+    "description": "出版社の「说汉语：日文注释本（上） 第四课」の音声です。",
+    "verifiedAt": "2026-12-08"
+  },
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "天气真好，咱们去滑冰好吗？",
+            "pinyin": "Tiānqì zhēn hǎo, zánmen qù huá bīng hǎo ma?",
+            "ja": "いい天気ですね。スケートに行きませんか。",
+            "sourceRef": "p.33 本文 発話1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我从来没滑过冰。",
+            "pinyin": "Wǒ cónglái méi huá guo bīng.",
+            "ja": "スケートをしたことが一度もありません。",
+            "sourceRef": "p.33 本文 発話2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "没关系，我教你。",
+            "pinyin": "Méi guānxi, wǒ jiāo nǐ.",
+            "ja": "大丈夫、私が教えます。",
+            "sourceRef": "p.33 本文 発話3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我想，我是最笨的学生。",
+            "pinyin": "Wǒ xiǎng, wǒ shì zuì bèn de xuésheng.",
+            "ja": "私はいちばん不器用な生徒だと思います。",
+            "sourceRef": "p.33 本文 発話4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "能教会你才是好老师啊！",
+            "pinyin": "Néng jiāohuì nǐ cái shì hǎo lǎoshī a!",
+            "ja": "あなたに滑れるように教えてこそ、いい先生ですよ。",
+            "sourceRef": "p.33 本文 発話5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "那么说，滑冰你很拿手了？",
+            "pinyin": "Nàme shuō, huá bīng nǐ hěn náshǒu le?",
+            "ja": "ということは、スケートが得意なんですね。",
+            "sourceRef": "p.33 本文 発話6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "谈不上拿手，不过，当你的老师还可以。你喜欢什么运动？",
+            "pinyin": "Tán bu shàng náshǒu, búguò, dāng nǐ de lǎoshī hái kěyǐ. Nǐ xǐhuan shénme yùndòng?",
+            "ja": "得意というほどではないけど、あなたの先生なら務まりますよ。どんなスポーツが好きですか。",
+            "sourceRef": "p.33 本文 発話7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "打乒乓球和踢足球。",
+            "pinyin": "Dǎ pīngpāngqiú hé tī zúqiú.",
+            "ja": "卓球とサッカーです。",
+            "sourceRef": "p.33 本文 発話8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我不会踢足球，可是喜欢看足球比赛。",
+            "pinyin": "Wǒ bú huì tī zúqiú, kěshì xǐhuan kàn zúqiú bǐsài.",
+            "ja": "サッカーはできませんが、試合を見るのは好きです。",
+            "sourceRef": "p.33 本文 発話9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "你喜欢打网球和游泳吗？",
+            "pinyin": "Nǐ xǐhuan dǎ wǎngqiú hé yóu yǒng ma?",
+            "ja": "テニスと水泳は好きですか。",
+            "sourceRef": "p.33 本文 発話10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我游泳游得不错，可是不会打网球，真遗憾！",
+            "pinyin": "Wǒ yóu yǒng yóu de búcuò, kěshì bú huì dǎ wǎngqiú, zhēn yíhàn!",
+            "ja": "泳ぐのは得意ですが、テニスはできません。残念です。",
+            "sourceRef": "p.33 本文 発話11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我打网球打得可棒了，到时候我也当你的老师吧。",
+            "pinyin": "Wǒ dǎ wǎngqiú dǎ de kě bàng le, dào shíhou wǒ yě dāng nǐ de lǎoshī ba.",
+            "ja": "テニスはすごく得意ですよ。そのときは私もあなたの先生になりましょう。",
+            "sourceRef": "p.34 本文 発話12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "有你当我的老师，那太好了。不过，今天你得当我的学生，你可要不怕疼啊！",
+            "pinyin": "Yǒu nǐ dāng wǒ de lǎoshī, nà tài hǎo le. Búguò, jīntiān nǐ děi dāng wǒ de xuésheng, nǐ kě yào bú pà téng a!",
+            "ja": "あなたが先生になってくれるなら、うれしいです。でも今日はあなたが私の生徒です。痛がっちゃだめですよ。",
+            "sourceRef": "p.34 本文 発話13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "怎么？滑冰还要挨打吗？",
+            "pinyin": "Zěnme? Huá bīng hái yào ái dǎ ma?",
+            "ja": "えっ？ スケートって、たたかれたりもするんですか。",
+            "sourceRef": "p.34 本文 発話14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "哪能呢？可是滑冰能不摔跟头吗？",
+            "pinyin": "Nǎ néng ne? Kěshì huá bīng néng bù shuāi gēntou ma?",
+            "ja": "そんなわけないでしょう。でもスケートで転ばずにいられますか。",
+            "sourceRef": "p.34 本文 発話15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "是啊，看来我得努力学习才行。",
+            "pinyin": "Shì a, kànlái wǒ děi nǔlì xuéxí cái xíng.",
+            "ja": "そうですね。どうやら頑張って練習しないといけませんね。",
+            "sourceRef": "p.34 本文 発話16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1",
+        "title": "能教会你才是好老师啊",
+        "sentences": [
+          {
+            "zh": "多锻炼，才能身体好。",
+            "pinyin": "Duō duànliàn, cái néng shēntǐ hǎo.",
+            "ja": "よく運動してこそ健康になれます。",
+            "sourceRef": "p.36 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "你们常来，我才高兴。",
+            "pinyin": "Nǐmen cháng lái, wǒ cái gāoxìng.",
+            "ja": "あなたたちがよく来てくれてこそ、私はうれしいです。",
+            "sourceRef": "p.36 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "水到0℃才结冰。",
+            "pinyin": "Shuǐ dào líng shèshìdù cái jié bīng.",
+            "ja": "水は0℃になって初めて凍ります。",
+            "sourceRef": "p.36 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「水到0℃才结冰」では、0℃になることが凍る条件です。",
+        "sourceRef": "p.36 注釈1",
+        "textbookExplanation": "句中的“才”表示只有在某种条件下，或由于某种原因、目的，然后有某种结果、情况。课文中“能教会你”是评价好老师的条件。“才”的这种用法常常用在复句中。",
+        "textbookJapanese": "“才”はある条件下において、或いはある原因・目的によって、はじめてある結果・情況になることを表す。本文の中の“能教会你”は、よい先生であるということを評価する条件である。“才”のこの使い方はよく複文の中に用いられる。"
+      },
+      {
+        "id": "grammar-2",
+        "title": "谈不上拿手",
+        "sentences": [
+          {
+            "zh": "A：你的字写得真好。",
+            "pinyin": "Nǐ de zì xiě de zhēn hǎo.",
+            "ja": "字が本当にお上手ですね。",
+            "sourceRef": "p.36 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：谈不上好，只是比较整齐。",
+            "pinyin": "Tán bu shàng hǎo, zhǐshì bǐjiào zhěngqí.",
+            "ja": "上手というほどではありません。わりと整っているだけです。",
+            "sourceRef": "p.36 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：你很喜欢喝酒吧？",
+            "pinyin": "Nǐ hěn xǐhuan hē jiǔ ba?",
+            "ja": "お酒を飲むのが好きでしょう。",
+            "sourceRef": "p.36 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：谈不上喜欢，不过可以喝一点儿。",
+            "pinyin": "Tán bu shàng xǐhuan, búguò kěyǐ hē yìdiǎnr.",
+            "ja": "好きというほどではないですが、少しなら飲めます。",
+            "sourceRef": "p.36 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「只是」で「整っているだけです」と補うと、ほめ言葉を控えめに受けられます。",
+        "sourceRef": "p.36 注釈2",
+        "textbookExplanation": "在对话中，当对方称赞你时，为了表示自己还没有达到那个水平，或为了说明事情没有达到某种程度，可以说“谈不上”“说不上”。“上”有达到的意思。",
+        "textbookJapanese": "会話の中で、相手にほめられた時、自分がまだそのようなレベルに達していない、或いは事柄がまだある程度に達していないということを説明する場合、“谈不上”“说不上”が使われる。“上”は「達している」という意味を持っている。"
+      },
+      {
+        "id": "grammar-3",
+        "title": "程度補語",
+        "sentences": [
+          {
+            "zh": "他跑得很快。",
+            "pinyin": "Tā pǎo de hěn kuài.",
+            "ja": "彼は走るのがとても速いです。",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他说得好极了。",
+            "pinyin": "Tā shuō de hǎo jí le.",
+            "ja": "彼は話すのが抜群に上手です。",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我高兴得跳了起来。",
+            "pinyin": "Wǒ gāoxìng de tiào le qǐlai.",
+            "ja": "私はうれしくて飛び上がりました。",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「得」の後に速さ・上手さや、その状態から起きたことが続きます。",
+        "sourceRef": "p.37 注釈3",
+        "textbookExplanation": "动词或形容词后用“得”连接的说明动作或事物性质所达到程度的补语，是程度补语。",
+        "textbookJapanese": "動詞或いは形容詞の後に“得”を用いて、動作或いは物事の性質がある程度に達していることを説明する補語を程度補語と言う。"
+      },
+      {
+        "id": "grammar-3-negative",
+        "title": "否定形",
+        "sentences": [
+          {
+            "zh": "……得不快",
+            "pinyin": "… de bú kuài",
+            "ja": "…するのが速くない",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "……得不好",
+            "pinyin": "… de bù hǎo",
+            "ja": "…するのが上手ではない",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "補語を否定するときは「得」のすぐ後に「不」を置きます。",
+        "sourceRef": "p.37 注釈3",
+        "textbookExplanation": "例（1）、例（2）“……得很快”“……得好极了”的否定式分别是“……得不快”“……得不好”。",
+        "textbookJapanese": "例文（1）、例文（2）の“……得很快”“……得好极了”の否定形は“……得不快”“……得不好”である。"
+      },
+      {
+        "id": "grammar-3-object",
+        "title": "目的語がある文型",
+        "sentences": [
+          {
+            "zh": "A. 他学汉语学得很好。（重复动词）",
+            "pinyin": "Tā xué Hànyǔ xué de hěn hǎo. (chóngfù dòngcí)",
+            "ja": "彼は中国語がよくできています。（動詞を繰り返す）",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B. 汉语他学得很好。",
+            "pinyin": "Hànyǔ tā xué de hěn hǎo.",
+            "ja": "中国語については、彼はよくできています。",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他汉语学得很好。（把宾语提前）",
+            "pinyin": "Tā Hànyǔ xué de hěn hǎo. (bǎ bīnyǔ tíqián)",
+            "ja": "彼は中国語がよくできています。（目的語を動詞の前に持っていく）",
+            "sourceRef": "p.37 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "Aは動詞を二度使い、Bは目的語を文頭または主語の直後に置きます。",
+        "sourceRef": "p.37 注釈3",
+        "textbookExplanation": "如果动词带宾语，有以下两种句式：",
+        "textbookJapanese": "目的語がある場合、次の二種類の文型がある。"
+      },
+      {
+        "id": "grammar-4",
+        "title": "你可要不怕疼啊",
+        "sentences": [
+          {
+            "zh": "下次再来，可要早一点儿啊！",
+            "pinyin": "Xià cì zài lái, kě yào zǎo yìdiǎnr a!",
+            "ja": "今度来るときは、もう少し早く来てくださいね。",
+            "sourceRef": "p.37–38 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "骑自行车可要小心啊！",
+            "pinyin": "Qí zìxíngchē kě yào xiǎoxīn a!",
+            "ja": "自転車に乗るときは、くれぐれも気をつけてね。",
+            "sourceRef": "p.37–38 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "冬天睡觉的时候可不能开窗户。",
+            "pinyin": "Dōngtiān shuìjiào de shíhou kě bù néng kāi chuānghu.",
+            "ja": "冬に寝るときは、窓を開けてはいけませんよ。",
+            "sourceRef": "p.37–38 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「可要」は注意、「可不能」は禁止を強めています。",
+        "sourceRef": "p.37–38 注釈4",
+        "textbookExplanation": "“可”在祈使句里有“必须这样”的意思，有时有劝导的意思。“可”后一般有“要”“能”“应该”等能愿动词，句末常有语气助词。",
+        "textbookJapanese": "“可”は命令文の中で“必须这样”（必ずこうしなければならない）という意味を持つ。ときには忠告の意味も持つ。“可”の後にはふつう“要”“能”“应该”などの能願動詞があり、文末にはよく語気助詞を伴う。"
+      },
+      {
+        "id": "grammar-5",
+        "title": "看来我得努力学习才行",
+        "sentences": [
+          {
+            "zh": "A：我买的这双布鞋又便宜又好。",
+            "pinyin": "Wǒ mǎi de zhè shuāng bùxié yòu piányi yòu hǎo.",
+            "ja": "私が買ったこの布靴は、安くて品質もいいです。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：看来你很会买东西。",
+            "pinyin": "Kànlái nǐ hěn huì mǎi dōngxi.",
+            "ja": "どうやら買い物上手ですね。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：他已经六十多岁了，可是走得还很快。",
+            "pinyin": "Tā yǐjīng liùshí duō suì le, kěshì zǒu de hái hěn kuài.",
+            "ja": "あの人はもう60歳を過ぎていますが、今でも歩くのが速いです。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：看样子他身体不错。",
+            "pinyin": "Kàn yàngzi tā shēntǐ búcuò.",
+            "ja": "どうやら元気そうですね。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：已经九点了，他怎么还不来呢？",
+            "pinyin": "Yǐjīng jiǔ diǎn le, tā zěnme hái bù lái ne?",
+            "ja": "もう9時なのに、彼はどうしてまだ来ないのでしょう。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：看起来今天他不会来了。",
+            "pinyin": "Kàn qǐlai jīntiān tā bú huì lái le.",
+            "ja": "どうやら今日は来そうにありません。",
+            "sourceRef": "p.38 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「看来」「看样子」「看起来」の後の部分が、手がかりから導いた判断です。",
+        "sourceRef": "p.38 注釈5",
+        "textbookExplanation": "“看来”在句子中做插入语，是根据客观情况推断的意思。用法相同的还有“看样子”“看起来”等。",
+        "textbookJapanese": "“看来”は文の中で挿入句として用いられていて、客観的な状況に基づいて推測・断定するという意味である。同じように使われるものに“看样子”“看起来”などがある。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "运动",
+            "pinyin": "yùndòng",
+            "ja": "運動（をする）",
+            "sourceRef": "p.35 生词1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名、動"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "滑冰",
+            "pinyin": "huá bīng",
+            "ja": "スケート（をする）",
+            "sourceRef": "p.35 生词2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "教",
+            "pinyin": "jiāo",
+            "ja": "教える",
+            "sourceRef": "p.35 生词3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "最",
+            "pinyin": "zuì",
+            "ja": "いちばん、最も",
+            "sourceRef": "p.35 生词4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "笨",
+            "pinyin": "bèn",
+            "ja": "不器用である、愚かである",
+            "sourceRef": "p.35 生词5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "拿手",
+            "pinyin": "náshǒu",
+            "ja": "得意だ、優れた",
+            "sourceRef": "p.35 生词6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "谈",
+            "pinyin": "tán",
+            "ja": "話す",
+            "sourceRef": "p.35 生词7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "乒乓球",
+            "pinyin": "pīngpāngqiú",
+            "ja": "卓球",
+            "sourceRef": "p.35 生词8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "踢",
+            "pinyin": "tī",
+            "ja": "蹴る、（サッカーなどを）する",
+            "sourceRef": "p.35 生词9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "足球",
+            "pinyin": "zúqiú",
+            "ja": "サッカー、フットボール",
+            "sourceRef": "p.35 生词10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "比赛",
+            "pinyin": "bǐsài",
+            "ja": "試合（をする）",
+            "sourceRef": "p.35 生词11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名、動"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "打",
+            "pinyin": "dǎ",
+            "ja": "（テニスなどを）する",
+            "sourceRef": "p.35 生词12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "网球",
+            "pinyin": "wǎngqiú",
+            "ja": "テニス",
+            "sourceRef": "p.35 生词13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "游泳",
+            "pinyin": "yóu yǒng",
+            "ja": "水泳（をする）",
+            "sourceRef": "p.35 生词14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "遗憾",
+            "pinyin": "yíhàn",
+            "ja": "残念だ",
+            "sourceRef": "p.35 生词15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "棒",
+            "pinyin": "bàng",
+            "ja": "たいしたものである、優れている、すばらしい",
+            "sourceRef": "p.35 生词16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "怕",
+            "pinyin": "pà",
+            "ja": "恐れる、恐がる",
+            "sourceRef": "p.35 生词17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "疼",
+            "pinyin": "téng",
+            "ja": "痛い",
+            "sourceRef": "p.35 生词18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "挨",
+            "pinyin": "ái",
+            "ja": "…の目に遭う、…を受ける",
+            "sourceRef": "p.35 生词19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "摔",
+            "pinyin": "shuāi",
+            "ja": "つまずいて転ぶ",
+            "sourceRef": "p.35 生词20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "跟头",
+            "pinyin": "gēntou",
+            "ja": "転ぶこと、ひっくり返ること",
+            "sourceRef": "p.35 生词21",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "看来",
+            "pinyin": "kànlái",
+            "ja": "見たところ（では）",
+            "sourceRef": "p.35 生词22",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你喜欢什么运动？",
+            "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+            "ja": "どんなスポーツが好きですか。",
+            "sourceRef": "p.38 練習1 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我喜欢打网球和游泳。",
+              "pinyin": "Wǒ xǐhuan dǎ wǎngqiú hé yóu yǒng.",
+              "ja": "テニスと水泳が好きです。",
+              "sourceRef": "p.38 練習1 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "打网球",
+              "pinyin": "dǎ wǎngqiú",
+              "ja": "テニスをする"
+            },
+            {
+              "zh": "游泳",
+              "pinyin": "yóu yǒng",
+              "ja": "泳ぐ"
+            }
+          ],
+          "grammar": "「喜欢」の後に好きな活動を置きます。",
+          "reason": "好きな種目を答えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "什么运动你比较拿手？",
+            "pinyin": "Shénme yùndòng nǐ bǐjiào náshǒu?",
+            "ja": "どんなスポーツがわりと得意ですか。",
+            "sourceRef": "p.39 練習1 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我比较拿手的是乒乓球。",
+              "pinyin": "Wǒ bǐjiào náshǒu de shì pīngpāngqiú.",
+              "ja": "わりと得意なのは卓球です。",
+              "sourceRef": "p.39 練習1 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "比较拿手",
+              "pinyin": "bǐjiào náshǒu",
+              "ja": "比較的得意だ"
+            },
+            {
+              "zh": "乒乓球",
+              "pinyin": "pīngpāngqiú",
+              "ja": "卓球"
+            }
+          ],
+          "grammar": "「〜的是…」で「〜なのは…」と種目を挙げます。",
+          "reason": "得意なスポーツを答えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-3",
+        "title": "1（3）",
+        "sentences": [
+          {
+            "zh": "你会滑冰吗？在你的家乡可以滑冰吗？滑冰的时候你摔过跟头吗？你现在滑得怎么样？",
+            "pinyin": "Nǐ huì huá bīng ma? Zài nǐ de jiāxiāng kěyǐ huá bīng ma? Huá bīng de shíhou nǐ shuāi guo gēntou ma? Nǐ xiànzài huá de zěnmeyàng?",
+            "ja": "スケートができますか。故郷でスケートができますか。滑っていて転んだことはありますか。今はどのくらい滑れますか。",
+            "sourceRef": "p.39 練習1 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我会滑冰，在我的家乡也可以滑冰。",
+              "pinyin": "Wǒ huì huá bīng, zài wǒ de jiāxiāng yě kěyǐ huá bīng.",
+              "ja": "スケートができます。故郷でも滑れます。",
+              "sourceRef": "p.39 練習1 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "我摔过跟头，不过现在滑得还可以。",
+              "pinyin": "Wǒ shuāi guo gēntou, búguò xiànzài huá de hái kěyǐ.",
+              "ja": "転んだことはありますが、今はまあまあ滑れます。",
+              "sourceRef": "p.39 練習1 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "家乡",
+              "pinyin": "jiāxiāng",
+              "ja": "故郷"
+            },
+            {
+              "zh": "摔过跟头",
+              "pinyin": "shuāi guo gēntou",
+              "ja": "転んだことがある"
+            },
+            {
+              "zh": "滑得还可以",
+              "pinyin": "huá de hái kěyǐ",
+              "ja": "まあまあ滑れる"
+            }
+          ],
+          "grammar": "「会」は技能、「可以」はその場所で可能かを表します。「过」は経験、「得」は程度を示します。",
+          "reason": "技能・場所・経験・現在の腕前の四つに答えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-4",
+        "title": "1（4）",
+        "sentences": [
+          {
+            "zh": "春、夏、秋、冬你都参加什么运动？",
+            "pinyin": "Chūn, xià, qiū, dōng nǐ dōu cānjiā shénme yùndòng?",
+            "ja": "春・夏・秋・冬にそれぞれどんなスポーツをしますか。",
+            "sourceRef": "p.39 練習1 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我春天打网球，夏天游泳，秋天踢足球，冬天滑冰。",
+              "pinyin": "Wǒ chūntiān dǎ wǎngqiú, xiàtiān yóu yǒng, qiūtiān tī zúqiú, dōngtiān huá bīng.",
+              "ja": "春はテニス、夏は水泳、秋はサッカー、冬はスケートをします。",
+              "sourceRef": "p.39 練習1 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "春天",
+              "pinyin": "chūntiān",
+              "ja": "春"
+            },
+            {
+              "zh": "踢足球",
+              "pinyin": "tī zúqiú",
+              "ja": "サッカーをする"
+            },
+            {
+              "zh": "滑冰",
+              "pinyin": "huá bīng",
+              "ja": "スケートをする"
+            }
+          ],
+          "grammar": "時を表す「春天」などを動作の前に置きます。",
+          "reason": "四季それぞれの活動を挙げた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-5",
+        "title": "1（5）",
+        "sentences": [
+          {
+            "zh": "在你们国家，妇女喜欢什么运动？",
+            "pinyin": "Zài nǐmen guójiā, fùnǚ xǐhuan shénme yùndòng?",
+            "ja": "あなたの国では、女性はどんなスポーツが好きですか。",
+            "sourceRef": "p.39 練習1 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "在我们国家，不少女性喜欢游泳和打网球。",
+              "pinyin": "Zài wǒmen guójiā, bù shǎo nǚxìng xǐhuan yóu yǒng hé dǎ wǎngqiú.",
+              "ja": "私の国では、水泳やテニスが好きな女性が少なくありません。",
+              "sourceRef": "p.39 練習1 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "不少",
+              "pinyin": "bù shǎo",
+              "ja": "少なくない"
+            },
+            {
+              "zh": "女性",
+              "pinyin": "nǚxìng",
+              "ja": "女性"
+            }
+          ],
+          "grammar": "「在＋場所」で、どこでの話かを先に示します。",
+          "reason": "身近な例を挙げる自由回答です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "A：你看我买的这张画儿怎么样？",
+            "pinyin": "Nǐ kàn wǒ mǎi de zhè zhāng huàr zěnmeyàng?",
+            "ja": "私が買ったこの絵、どう思いますか。",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿？（太）",
+            "pinyin": "＿＿＿＿? (tài)",
+            "ja": "＿＿＿＿？（「太」を使う）",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：我打算把这张画儿挂在我的房间里。",
+            "pinyin": "Wǒ dǎsuàn bǎ zhè zhāng huàr guà zài wǒ de fángjiān li.",
+            "ja": "この絵を自分の部屋に掛けるつもりです。",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿！（真　主意）",
+            "pinyin": "＿＿＿＿! (zhēn, zhǔyi)",
+            "ja": "＿＿＿＿！（「真」「主意」を使う）",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：昨天张老师也看了这张画儿。",
+            "pinyin": "Zuótiān Zhāng lǎoshī yě kàn le zhè zhāng huàr.",
+            "ja": "昨日、張先生もこの絵を見ました。",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：他一定也喜欢吧？",
+            "pinyin": "Tā yídìng yě xǐhuan ba?",
+            "ja": "先生もきっと気に入ったでしょう？",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿。他说很少看到这么好的画儿。（可　喜欢）",
+            "pinyin": "＿＿＿＿. Tā shuō hěn shǎo kàndào zhème hǎo de huàr. (kě, xǐhuan)",
+            "ja": "＿＿＿＿。こんなにいい絵はめったに見ないと言っていました。（「可」「喜欢」を使う）",
+            "sourceRef": "p.39 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：太漂亮了，你在哪儿买的？",
+              "pinyin": "Tài piàoliang le, nǐ zài nǎr mǎi de?",
+              "ja": "すごくきれい。どこで買ったんですか。",
+              "sourceRef": "p.39 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：真是个好主意！",
+              "pinyin": "Zhēn shì ge hǎo zhǔyi!",
+              "ja": "本当にいい考えですね。",
+              "sourceRef": "p.39 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：他可喜欢了。",
+              "pinyin": "Tā kě xǐhuan le.",
+              "ja": "すごく気に入っていました。",
+              "sourceRef": "p.39 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "太漂亮了",
+              "pinyin": "tài piàoliang le",
+              "ja": "とてもきれいだ"
+            },
+            {
+              "zh": "好主意",
+              "pinyin": "hǎo zhǔyi",
+              "ja": "いい考え"
+            },
+            {
+              "zh": "可喜欢了",
+              "pinyin": "kě xǐhuan le",
+              "ja": "すごく気に入った"
+            }
+          ],
+          "grammar": "「太……了」「可……了」で程度を強め、「真」で感想を強調します。",
+          "reason": "指定語を使い、絵の感想・提案への反応・張先生の反応を補った一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "A：＿＿＿＿！（真）",
+            "pinyin": "＿＿＿＿! (zhēn)",
+            "ja": "＿＿＿＿！（「真」を使う）",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：是啊，这么好的天气真应该去外面玩儿玩儿。",
+            "pinyin": "Shì a, zhème hǎo de tiānqì zhēn yīnggāi qù wàimian wánr wanr.",
+            "ja": "そうですね。こんなにいい天気なら外に遊びに行くべきですね。",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿！（主意　太）",
+            "pinyin": "＿＿＿＿! (zhǔyi, tài)",
+            "ja": "＿＿＿＿！（「主意」「太」を使う）",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：你说咱们去哪儿？",
+            "pinyin": "Nǐ shuō zánmen qù nǎr?",
+            "ja": "どこに行きましょうか。",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：香山怎么样？＿＿＿＿！（风景……极了）",
+            "pinyin": "Xiāngshān zěnmeyàng? ＿＿＿＿! (fēngjǐng … jí le)",
+            "ja": "香山はどうですか。＿＿＿＿！（「风景」「……极了」を使う）",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：行，别忘了带照相机。",
+            "pinyin": "Xíng, bié wàng le dài zhàoxiàngjī.",
+            "ja": "いいですね。カメラを忘れずに持っていきましょう。",
+            "sourceRef": "p.39 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：今天天气真好！",
+              "pinyin": "Jīntiān tiānqì zhēn hǎo!",
+              "ja": "今日は本当にいい天気ですね。",
+              "sourceRef": "p.39 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：这个主意太好了！",
+              "pinyin": "Zhège zhǔyi tài hǎo le!",
+              "ja": "それはすごくいい考えですね。",
+              "sourceRef": "p.39 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：香山怎么样？那儿的风景美极了！",
+              "pinyin": "Xiāngshān zěnmeyàng? Nàr de fēngjǐng měi jí le!",
+              "ja": "香山はどうですか。あそこの景色はとてもきれいですよ。",
+              "sourceRef": "p.39 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "真好",
+              "pinyin": "zhēn hǎo",
+              "ja": "本当にいい"
+            },
+            {
+              "zh": "风景",
+              "pinyin": "fēngjǐng",
+              "ja": "景色"
+            },
+            {
+              "zh": "美极了",
+              "pinyin": "měi jí le",
+              "ja": "とても美しい"
+            }
+          ],
+          "grammar": "「极了」は形容詞の後に置くと、程度の高さを強調できます。",
+          "reason": "天気、提案への賛成、行き先の魅力の順に指定語を使った一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "看足球比赛。",
+            "pinyin": "Kàn zúqiú bǐsài.",
+            "ja": "サッカーの試合を見る。",
+            "sourceRef": "p.40 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：昨天的足球比赛怎么样？",
+              "pinyin": "Zuótiān de zúqiú bǐsài zěnmeyàng?",
+              "ja": "昨日のサッカーの試合はどうでしたか。",
+              "sourceRef": "p.40 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：太精彩了！",
+              "pinyin": "Tài jīngcǎi le!",
+              "ja": "とても見応えがありました！",
+              "sourceRef": "p.40 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "足球比赛",
+              "pinyin": "zúqiú bǐsài",
+              "ja": "サッカーの試合"
+            },
+            {
+              "zh": "精彩",
+              "pinyin": "jīngcǎi",
+              "ja": "見事だ"
+            }
+          ],
+          "grammar": "「太＋形容詞＋了」で感想を強調します。",
+          "reason": "試合について質問し、枠内の型で答える一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-2",
+        "title": "3（2）",
+        "sentences": [
+          {
+            "zh": "看工艺美术品展览。",
+            "pinyin": "Kàn gōngyì měishùpǐn zhǎnlǎn.",
+            "ja": "工芸美術品の展覧会を見る。",
+            "sourceRef": "p.40 練習3 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：工艺美术品展览怎么样？",
+              "pinyin": "Gōngyì měishùpǐn zhǎnlǎn zěnmeyàng?",
+              "ja": "工芸美術品の展覧会はどうでしたか。",
+              "sourceRef": "p.40 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：真有意思，展品漂亮极了！",
+              "pinyin": "Zhēn yǒu yìsi, zhǎnpǐn piàoliang jí le!",
+              "ja": "本当に面白くて、展示品はとてもきれいでした！",
+              "sourceRef": "p.40 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "工艺美术品",
+              "pinyin": "gōngyì měishùpǐn",
+              "ja": "工芸美術品"
+            },
+            {
+              "zh": "展品",
+              "pinyin": "zhǎnpǐn",
+              "ja": "展示品"
+            }
+          ],
+          "grammar": "「真」を評価の前に、「极了」を形容詞の後に置きます。",
+          "reason": "展覧会について枠内の二つの表現を使った会話例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-3",
+        "title": "3（3）",
+        "sentences": [
+          {
+            "zh": "你什么运动最拿手？",
+            "pinyin": "Nǐ shénme yùndòng zuì náshǒu?",
+            "ja": "どんなスポーツがいちばん得意ですか。",
+            "sourceRef": "p.40 練習3 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你什么运动最拿手？",
+              "pinyin": "Nǐ shénme yùndòng zuì náshǒu?",
+              "ja": "どんなスポーツがいちばん得意ですか。",
+              "sourceRef": "p.40 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：网球。我打网球打得可好了！",
+              "pinyin": "Wǎngqiú. Wǒ dǎ wǎngqiú dǎ de kě hǎo le!",
+              "ja": "テニスです。かなり上手なんですよ！",
+              "sourceRef": "p.40 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "最拿手",
+              "pinyin": "zuì náshǒu",
+              "ja": "いちばん得意だ"
+            },
+            {
+              "zh": "打网球",
+              "pinyin": "dǎ wǎngqiú",
+              "ja": "テニスをする"
+            }
+          ],
+          "grammar": "「打网球」の後に「打」を繰り返し、「得可好了」で腕前を述べます。",
+          "reason": "得意な種目とその程度を答えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-4",
+        "title": "3（4）",
+        "sentences": [
+          {
+            "zh": "你汉语怎么说得这么好？",
+            "pinyin": "Nǐ Hànyǔ zěnme shuō de zhème hǎo?",
+            "ja": "どうしてそんなに中国語が上手なんですか。",
+            "sourceRef": "p.40 練習3 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你汉语怎么说得这么好？",
+              "pinyin": "Nǐ Hànyǔ zěnme shuō de zhème hǎo?",
+              "ja": "どうしてそんなに中国語が上手なんですか。",
+              "sourceRef": "p.40 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：谢谢！我天天练习，可刚开始的时候也够辛苦的。",
+              "pinyin": "Xièxie! Wǒ tiāntiān liànxí, kě gāng kāishǐ de shíhou yě gòu xīnkǔ de.",
+              "ja": "ありがとう！ 毎日練習していますが、始めたころはかなり大変でした。",
+              "sourceRef": "p.40 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "天天练习",
+              "pinyin": "tiāntiān liànxí",
+              "ja": "毎日練習する"
+            },
+            {
+              "zh": "够辛苦的",
+              "pinyin": "gòu xīnkǔ de",
+              "ja": "かなり大変だ"
+            }
+          ],
+          "grammar": "「够＋形容詞＋的」で程度の高い感想を表せます。",
+          "reason": "上達の理由を答え、枠内の表現で始めたころの感想を添える一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "我的老师写毛笔字写得非常好。",
+            "pinyin": "Wǒ de lǎoshī xiě máobǐzì xiě de fēicháng hǎo.",
+            "ja": "先生は毛筆で字を書くのがとても上手です。",
+            "sourceRef": "p.40 練習4 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我的老师写毛笔字很拿手。",
+              "pinyin": "Wǒ de lǎoshī xiě máobǐzì hěn náshǒu.",
+              "ja": "先生は毛筆で字を書くのが得意です。",
+              "sourceRef": "p.40 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "写毛笔字",
+              "pinyin": "xiě máobǐzì",
+              "ja": "毛筆で字を書く"
+            },
+            {
+              "zh": "拿手",
+              "pinyin": "náshǒu",
+              "ja": "得意だ"
+            }
+          ],
+          "grammar": "「動作＋很／最拿手」で、その動作が得意だと表します。",
+          "reason": "毛筆で書くのが上手という評価を、得意だという形にします。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "格林包饺子包得又快又好。",
+            "pinyin": "Gélín bāo jiǎozi bāo de yòu kuài yòu hǎo.",
+            "ja": "グリーンさんは餃子を包むのが速くて上手です。",
+            "sourceRef": "p.40 練習4 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "格林包饺子很拿手。",
+              "pinyin": "Gélín bāo jiǎozi hěn náshǒu.",
+              "ja": "グリーンさんは餃子を包むのが得意です。",
+              "sourceRef": "p.40 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "包饺子",
+              "pinyin": "bāo jiǎozi",
+              "ja": "餃子を包む"
+            },
+            {
+              "zh": "拿手",
+              "pinyin": "náshǒu",
+              "ja": "得意だ"
+            }
+          ],
+          "grammar": "「動作＋很／最拿手」で、その動作が得意だと表します。",
+          "reason": "餃子作りの速さと上手さを「拿手」で表します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-3",
+        "title": "4（3）",
+        "sentences": [
+          {
+            "zh": "他打篮球打得很好。",
+            "pinyin": "Tā dǎ lánqiú dǎ de hěn hǎo.",
+            "ja": "彼はバスケットボールがとても上手です。",
+            "sourceRef": "p.40 練習4 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他打篮球很拿手。",
+              "pinyin": "Tā dǎ lánqiú hěn náshǒu.",
+              "ja": "彼はバスケットボールが得意です。",
+              "sourceRef": "p.40 練習4 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "打篮球",
+              "pinyin": "dǎ lánqiú",
+              "ja": "バスケットボールをする"
+            },
+            {
+              "zh": "拿手",
+              "pinyin": "náshǒu",
+              "ja": "得意だ"
+            }
+          ],
+          "grammar": "「動作＋很／最拿手」で、その動作が得意だと表します。",
+          "reason": "バスケットボールという動作を残して書き換えます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-4",
+        "title": "4（4）",
+        "sentences": [
+          {
+            "zh": "游泳、滑冰、打网球这三项运动，我游泳最好。",
+            "pinyin": "Yóu yǒng, huá bīng, dǎ wǎngqiú zhè sān xiàng yùndòng, wǒ yóu yǒng zuì hǎo.",
+            "ja": "水泳、スケート、テニスの三種目の中では、水泳がいちばん上手です。",
+            "sourceRef": "p.40 練習4 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "游泳、滑冰、打网球这三项运动，我游泳最拿手。",
+              "pinyin": "Yóu yǒng, huá bīng, dǎ wǎngqiú zhè sān xiàng yùndòng, wǒ yóu yǒng zuì náshǒu.",
+              "ja": "水泳、スケート、テニスの三種目の中では、水泳がいちばん得意です。",
+              "sourceRef": "p.40 練習4 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "三项运动",
+              "pinyin": "sān xiàng yùndòng",
+              "ja": "三つの種目"
+            },
+            {
+              "zh": "拿手",
+              "pinyin": "náshǒu",
+              "ja": "得意だ"
+            }
+          ],
+          "grammar": "「動作＋很／最拿手」で、その動作が得意だと表します。",
+          "reason": "三種目の比較なので「最」を残します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-5",
+        "title": "4（5）",
+        "sentences": [
+          {
+            "zh": "明天八点出发去参观，出发的时候叫一下儿小王。",
+            "pinyin": "Míngtiān bā diǎn chūfā qù cānguān, chūfā de shíhou jiào yíxiàr Xiǎo Wáng.",
+            "ja": "明日は8時に見学に出発します。出発するときに王さんに声をかけてください。",
+            "sourceRef": "p.40 練習4 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "明天八点出发去参观，到时候叫一下儿小王。",
+              "pinyin": "Míngtiān bā diǎn chūfā qù cānguān, dào shíhou jiào yíxiàr Xiǎo Wáng.",
+              "ja": "明日は8時に見学に出発します。そのとき王さんに声をかけてください。",
+              "sourceRef": "p.40 練習4 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "出发",
+              "pinyin": "chūfā",
+              "ja": "出発する"
+            },
+            {
+              "zh": "到时候",
+              "pinyin": "dào shíhou",
+              "ja": "そのときになったら"
+            }
+          ],
+          "grammar": "前に出た未来の時点を「到时候」で受けます。",
+          "reason": "出発時刻が前半にあるので、後半は「到时候」で指せます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-6",
+        "title": "4（6）",
+        "sentences": [
+          {
+            "zh": "周末是格林的生日，到那天咱们送他一件生日礼物。",
+            "pinyin": "Zhōumò shì Gélín de shēngrì, dào nà tiān zánmen sòng tā yí jiàn shēngrì lǐwù.",
+            "ja": "週末はグリーンさんの誕生日です。その日になったら誕生日プレゼントを贈りましょう。",
+            "sourceRef": "p.40 練習4 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "周末是格林的生日，到时候咱们送他一件生日礼物。",
+              "pinyin": "Zhōumò shì Gélín de shēngrì, dào shíhou zánmen sòng tā yí jiàn shēngrì lǐwù.",
+              "ja": "週末はグリーンさんの誕生日です。そのときプレゼントを贈りましょう。",
+              "sourceRef": "p.40 練習4 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "生日礼物",
+              "pinyin": "shēngrì lǐwù",
+              "ja": "誕生日プレゼント"
+            },
+            {
+              "zh": "到时候",
+              "pinyin": "dào shíhou",
+              "ja": "そのときになったら"
+            }
+          ],
+          "grammar": "前に出た未来の時点を「到时候」で受けます。",
+          "reason": "「到时候」は前半に出た誕生日を指します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-7",
+        "title": "4（7）",
+        "sentences": [
+          {
+            "zh": "星期日下午有足球比赛，到那时我们一起去看吧。",
+            "pinyin": "Xīngqīrì xiàwǔ yǒu zúqiú bǐsài, dào nà shí wǒmen yìqǐ qù kàn ba.",
+            "ja": "日曜の午後にサッカーの試合があります。そのとき一緒に見に行きましょう。",
+            "sourceRef": "p.40 練習4 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "星期日下午有足球比赛，到时候我们一起去看吧。",
+              "pinyin": "Xīngqīrì xiàwǔ yǒu zúqiú bǐsài, dào shíhou wǒmen yìqǐ qù kàn ba.",
+              "ja": "日曜の午後にサッカーの試合があります。そのとき一緒に見に行きましょう。",
+              "sourceRef": "p.40 練習4 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "星期日下午",
+              "pinyin": "xīngqīrì xiàwǔ",
+              "ja": "日曜の午後"
+            },
+            {
+              "zh": "到时候",
+              "pinyin": "dào shíhou",
+              "ja": "そのときになったら"
+            }
+          ],
+          "grammar": "前に出た未来の時点を「到时候」で受けます。",
+          "reason": "試合の日時を受ける「到那时」を言い換えます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-8",
+        "title": "4（8）",
+        "sentences": [
+          {
+            "zh": "我想下个月回国，回去的时候再给你写信。",
+            "pinyin": "Wǒ xiǎng xià ge yuè huí guó, huíqù de shíhou zài gěi nǐ xiě xìn.",
+            "ja": "来月帰国するつもりです。帰るときにまた手紙を書きます。",
+            "sourceRef": "p.40 練習4 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我想下个月回国，到时候再给你写信。",
+              "pinyin": "Wǒ xiǎng xià ge yuè huí guó, dào shíhou zài gěi nǐ xiě xìn.",
+              "ja": "来月帰国するつもりです。そのときまた手紙を書きます。",
+              "sourceRef": "p.40 練習4 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "回国",
+              "pinyin": "huí guó",
+              "ja": "帰国する"
+            },
+            {
+              "zh": "到时候",
+              "pinyin": "dào shíhou",
+              "ja": "そのときになったら"
+            }
+          ],
+          "grammar": "前に出た未来の時点を「到时候」で受けます。",
+          "reason": "帰国の時を「到时候」で受けます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-9",
+        "title": "4（9）",
+        "sentences": [
+          {
+            "zh": "这个职业还不错，不过不能说理想。",
+            "pinyin": "Zhège zhíyè hái búcuò, búguò bù néng shuō lǐxiǎng.",
+            "ja": "この職業は悪くありませんが、理想的とまでは言えません。",
+            "sourceRef": "p.41 練習4 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这个职业还不错，不过谈不上理想。",
+              "pinyin": "Zhège zhíyè hái búcuò, búguò tán bu shàng lǐxiǎng.",
+              "ja": "この職業は悪くありませんが、理想的というほどではありません。",
+              "sourceRef": "p.41 練習4 (9) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "理想",
+              "pinyin": "lǐxiǎng",
+              "ja": "理想的だ"
+            },
+            {
+              "zh": "谈不上",
+              "pinyin": "tán bu shàng",
+              "ja": "〜というほどではない"
+            }
+          ],
+          "grammar": "「谈不上」の後ろに、達していない評価を置きます。",
+          "reason": "「理想」という評価には達していないという意味を保ちます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-10",
+        "title": "4（10）",
+        "sentences": [
+          {
+            "zh": "你穿这件衣服只是合适，可不算漂亮。",
+            "pinyin": "Nǐ chuān zhè jiàn yīfu zhǐshì héshì, kě bú suàn piàoliang.",
+            "ja": "その服はあなたに合っていますが、きれいというほどではありません。",
+            "sourceRef": "p.41 練習4 (10)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你穿这件衣服只是合适，可谈不上漂亮。",
+              "pinyin": "Nǐ chuān zhè jiàn yīfu zhǐshì héshì, kě tán bu shàng piàoliang.",
+              "ja": "その服はあなたに合っていますが、きれいとまでは言えません。",
+              "sourceRef": "p.41 練習4 (10) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "合适",
+              "pinyin": "héshì",
+              "ja": "合っている"
+            },
+            {
+              "zh": "谈不上",
+              "pinyin": "tán bu shàng",
+              "ja": "〜というほどではない"
+            }
+          ],
+          "grammar": "「谈不上」の後ろに、達していない評価を置きます。",
+          "reason": "服が合うという事実を残し、見栄えの評価を書き換えます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-11",
+        "title": "4（11）",
+        "sentences": [
+          {
+            "zh": "他汉语说得还清楚，但是不够好。",
+            "pinyin": "Tā Hànyǔ shuō de hái qīngchu, dànshì bú gòu hǎo.",
+            "ja": "彼の中国語はわりとはっきりしていますが、十分上手ではありません。",
+            "sourceRef": "p.41 練習4 (11)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他汉语说得还清楚，但是谈不上好。",
+              "pinyin": "Tā Hànyǔ shuō de hái qīngchu, dànshì tán bu shàng hǎo.",
+              "ja": "彼の中国語はわりとはっきりしていますが、上手とまでは言えません。",
+              "sourceRef": "p.41 練習4 (11) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "说得还清楚",
+              "pinyin": "shuō de hái qīngchu",
+              "ja": "わりとはっきり話す"
+            },
+            {
+              "zh": "谈不上",
+              "pinyin": "tán bu shàng",
+              "ja": "〜というほどではない"
+            }
+          ],
+          "grammar": "「谈不上」の後ろに、達していない評価を置きます。",
+          "reason": "話は通じるという点を残し、「好」の評価を控えめに否定します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-12",
+        "title": "4（12）",
+        "sentences": [
+          {
+            "zh": "我认为这本书可以看，但不是很有意思。",
+            "pinyin": "Wǒ rènwéi zhè běn shū kěyǐ kàn, dàn bú shì hěn yǒu yìsi.",
+            "ja": "この本は読めますが、それほど面白くないと思います。",
+            "sourceRef": "p.41 練習4 (12)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我认为这本书可以看，但谈不上很有意思。",
+              "pinyin": "Wǒ rènwéi zhè běn shū kěyǐ kàn, dàn tán bu shàng hěn yǒu yìsi.",
+              "ja": "この本は読めますが、とても面白いというほどではないと思います。",
+              "sourceRef": "p.41 練習4 (12) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "很有意思",
+              "pinyin": "hěn yǒu yìsi",
+              "ja": "とても面白い"
+            },
+            {
+              "zh": "谈不上",
+              "pinyin": "tán bu shàng",
+              "ja": "〜というほどではない"
+            }
+          ],
+          "grammar": "「谈不上」の後ろに、達していない評価を置きます。",
+          "reason": "「很有意思」という程度に至らないという評価を表します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-13",
+        "title": "4（13）",
+        "sentences": [
+          {
+            "zh": "昨天玩儿得挺高兴，不过有点儿累。",
+            "pinyin": "Zuótiān wánr de tǐng gāoxìng, búguò yǒudiǎnr lèi.",
+            "ja": "昨日は楽しく遊びましたが、少し疲れました。",
+            "sourceRef": "p.41 練習4 (13)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "昨天玩儿得挺高兴，就是有点儿累。",
+              "pinyin": "Zuótiān wánr de tǐng gāoxìng, jiùshì yǒudiǎnr lèi.",
+              "ja": "昨日は楽しく遊びました。ただ、少し疲れました。",
+              "sourceRef": "p.41 練習4 (13) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "有点儿累",
+              "pinyin": "yǒudiǎnr lèi",
+              "ja": "少し疲れている"
+            },
+            {
+              "zh": "就是",
+              "pinyin": "jiùshì",
+              "ja": "ただ…だ"
+            }
+          ],
+          "grammar": "「就是」で、前半を認めたうえで一つの留保を添えます。",
+          "reason": "楽しかった点を残し、疲れた点を付け足します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-14",
+        "title": "4（14）",
+        "sentences": [
+          {
+            "zh": "这件衣服真漂亮，只是太贵了。",
+            "pinyin": "Zhè jiàn yīfu zhēn piàoliang, zhǐshì tài guì le.",
+            "ja": "この服は本当にきれいですが、高すぎます。",
+            "sourceRef": "p.41 練習4 (14)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这件衣服真漂亮，就是太贵了。",
+              "pinyin": "Zhè jiàn yīfu zhēn piàoliang, jiùshì tài guì le.",
+              "ja": "この服は本当にきれいです。ただ、高すぎます。",
+              "sourceRef": "p.41 練習4 (14) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "太贵了",
+              "pinyin": "tài guì le",
+              "ja": "高すぎる"
+            },
+            {
+              "zh": "就是",
+              "pinyin": "jiùshì",
+              "ja": "ただ…だ"
+            }
+          ],
+          "grammar": "「就是」で、前半を認めたうえで一つの留保を添えます。",
+          "reason": "服の良さを認めて、値段だけを留保します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-15",
+        "title": "4（15）",
+        "sentences": [
+          {
+            "zh": "他倒没别的病，只是常感冒。",
+            "pinyin": "Tā dào méi bié de bìng, zhǐshì cháng gǎnmào.",
+            "ja": "彼はほかに病気はありませんが、よく風邪をひきます。",
+            "sourceRef": "p.41 練習4 (15)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他倒没别的病，就是常感冒。",
+              "pinyin": "Tā dào méi bié de bìng, jiùshì cháng gǎnmào.",
+              "ja": "彼はほかに病気はありません。ただ、よく風邪をひきます。",
+              "sourceRef": "p.41 練習4 (15) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "常感冒",
+              "pinyin": "cháng gǎnmào",
+              "ja": "よく風邪をひく"
+            },
+            {
+              "zh": "就是",
+              "pinyin": "jiùshì",
+              "ja": "ただ…だ"
+            }
+          ],
+          "grammar": "「就是」で、前半を認めたうえで一つの留保を添えます。",
+          "reason": "ほかに病気がないという点を残し、風邪のことを補います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-16",
+        "title": "4（16）",
+        "sentences": [
+          {
+            "zh": "我喜欢滑冰，不过怕摔跟头。",
+            "pinyin": "Wǒ xǐhuan huá bīng, búguò pà shuāi gēntou.",
+            "ja": "スケートは好きですが、転ぶのが怖いです。",
+            "sourceRef": "p.41 練習4 (16)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我喜欢滑冰，就是怕摔跟头。",
+              "pinyin": "Wǒ xǐhuan huá bīng, jiùshì pà shuāi gēntou.",
+              "ja": "スケートは好きです。ただ、転ぶのが怖いです。",
+              "sourceRef": "p.41 練習4 (16) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "怕摔跟头",
+              "pinyin": "pà shuāi gēntou",
+              "ja": "転ぶのが怖い"
+            },
+            {
+              "zh": "就是",
+              "pinyin": "jiùshì",
+              "ja": "ただ…だ"
+            }
+          ],
+          "grammar": "「就是」で、前半を認めたうえで一つの留保を添えます。",
+          "reason": "スケートが好きだと述べたうえで、気がかりを一つ挙げます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "A：你＿＿＿＿打字吗？",
+            "pinyin": "Nǐ ＿＿＿＿ dǎzì ma?",
+            "ja": "タイピングができますか。",
+            "sourceRef": "p.41 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿打。",
+            "pinyin": "＿＿＿＿ dǎ.",
+            "ja": "＿＿＿＿打てます。",
+            "sourceRef": "p.41 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：今天下午＿＿＿＿打吗？",
+            "pinyin": "Jīntiān xiàwǔ ＿＿＿＿ dǎ ma?",
+            "ja": "今日の午後は打てますか。",
+            "sourceRef": "p.41 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：不行，安娜下午＿＿＿＿来宿舍找我，我＿＿＿＿在房间等她。",
+            "pinyin": "Bù xíng, Ānnà xiàwǔ ＿＿＿＿ lái sùshè zhǎo wǒ, wǒ ＿＿＿＿ zài fángjiān děng tā.",
+            "ja": "無理です。午後アンナが寮に私を訪ねて＿＿＿＿ので、部屋で待って＿＿＿＿。",
+            "sourceRef": "p.41 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你会打字吗？",
+              "pinyin": "Nǐ huì dǎzì ma?",
+              "ja": "タイピングができますか。",
+              "sourceRef": "p.41 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：会打。",
+              "pinyin": "Huì dǎ.",
+              "ja": "できます。",
+              "sourceRef": "p.41 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：今天下午能打吗？",
+              "pinyin": "Jīntiān xiàwǔ néng dǎ ma?",
+              "ja": "今日の午後は打てますか。",
+              "sourceRef": "p.41 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：不行，安娜下午要来宿舍找我，我得在房间等她。",
+              "pinyin": "Bù xíng, Ānnà xiàwǔ yào lái sùshè zhǎo wǒ, wǒ děi zài fángjiān děng tā.",
+              "ja": "無理です。午後アンナが寮に来る予定なので、部屋で待たなければなりません。",
+              "sourceRef": "p.41 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "会打字",
+              "pinyin": "huì dǎzì",
+              "ja": "タイピングができる"
+            },
+            {
+              "zh": "能打",
+              "pinyin": "néng dǎ",
+              "ja": "（都合がついて）打てる"
+            },
+            {
+              "zh": "要来",
+              "pinyin": "yào lái",
+              "ja": "来る予定だ"
+            },
+            {
+              "zh": "得等",
+              "pinyin": "děi děng",
+              "ja": "待たなければならない"
+            }
+          ],
+          "grammar": "技能は「会」、時間の都合は「能」、予定は「要」、必要は「得」です。",
+          "reason": "前半は技能を確認し、後半は午後の都合を聞く流れです。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "他说好了＿＿＿＿和我去看展览，怎么又＿＿＿＿去了？",
+            "pinyin": "Tā shuō hǎo le ＿＿＿＿ hé wǒ qù kàn zhǎnlǎn, zěnme yòu ＿＿＿＿ qù le?",
+            "ja": "一緒に展覧会に行くと約束したのに、どうしてまた＿＿＿＿のですか。",
+            "sourceRef": "p.41 練習5 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他说好了要和我去看展览，怎么又不能去了？",
+              "pinyin": "Tā shuō hǎo le yào hé wǒ qù kàn zhǎnlǎn, zěnme yòu bù néng qù le?",
+              "ja": "一緒に展覧会に行くと約束したのに、どうしてまた行けなくなったのですか。",
+              "sourceRef": "p.41 練習5 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "说好了",
+              "pinyin": "shuō hǎo le",
+              "ja": "約束した"
+            },
+            {
+              "zh": "不能去",
+              "pinyin": "bù néng qù",
+              "ja": "行けない"
+            }
+          ],
+          "grammar": "「要」で予定を述べ、「不能」で事情によりできないことを表せます。",
+          "reason": "前半の約束に対し、後半で行けなくなった理由を尋ねます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "你放心，明天早上六点出发，我＿＿＿＿迟到。",
+            "pinyin": "Nǐ fàngxīn, míngtiān zǎoshang liù diǎn chūfā, wǒ ＿＿＿＿ chídào.",
+            "ja": "安心してください。明日は朝6時に出発です。私は＿＿＿＿遅刻する。",
+            "sourceRef": "p.41 練習5 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你放心，明天早上六点出发，我不会迟到。",
+              "pinyin": "Nǐ fàngxīn, míngtiān zǎoshang liù diǎn chūfā, wǒ bú huì chídào.",
+              "ja": "安心してください。明日は朝6時に出発です。私は遅刻しません。",
+              "sourceRef": "p.41 練習5 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "放心",
+              "pinyin": "fàngxīn",
+              "ja": "安心する"
+            },
+            {
+              "zh": "不会迟到",
+              "pinyin": "bú huì chídào",
+              "ja": "遅刻することはない"
+            }
+          ],
+          "grammar": "「不会」はこの文では未来の見通しを表します。",
+          "reason": "相手を安心させるため、遅刻しないと言っています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "明天老王＿＿＿＿坐早班车走，所以今晚＿＿＿＿早点儿睡。",
+            "pinyin": "Míngtiān Lǎo Wáng ＿＿＿＿ zuò zǎobānchē zǒu, suǒyǐ jīnwǎn ＿＿＿＿ zǎo diǎnr shuì.",
+            "ja": "明日、王さんは早い便で出発＿＿＿＿ので、今夜は早めに寝＿＿＿＿。",
+            "sourceRef": "p.41 練習5 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "明天老王要坐早班车走，所以今晚得早点儿睡。",
+              "pinyin": "Míngtiān Lǎo Wáng yào zuò zǎobānchē zǒu, suǒyǐ jīnwǎn děi zǎo diǎnr shuì.",
+              "ja": "明日、王さんは早い便で出発するので、今夜は早めに寝ないといけません。",
+              "sourceRef": "p.41 練習5 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "早班车",
+              "pinyin": "zǎobānchē",
+              "ja": "朝早い便"
+            },
+            {
+              "zh": "得早点儿睡",
+              "pinyin": "děi zǎo diǎnr shuì",
+              "ja": "早めに寝なければならない"
+            }
+          ],
+          "grammar": "「要」で明日の予定、「得」で今夜必要な行動を表します。",
+          "reason": "朝の予定があることを「所以」で早寝の必要につなげます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "他刚＿＿＿＿滑冰，所以还＿＿＿＿滑得很快。",
+            "pinyin": "Tā gāng ＿＿＿＿ huá bīng, suǒyǐ hái ＿＿＿＿ huá de hěn kuài.",
+            "ja": "彼はスケートが＿＿＿＿ばかりなので、まだ速く滑ることが＿＿＿＿。",
+            "sourceRef": "p.42 練習5 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他刚会滑冰，所以还不能滑得很快。",
+              "pinyin": "Tā gāng huì huá bīng, suǒyǐ hái bù néng huá de hěn kuài.",
+              "ja": "彼はスケートを覚えたばかりなので、まだ速くは滑れません。",
+              "sourceRef": "p.42 練習5 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "刚会滑冰",
+              "pinyin": "gāng huì huá bīng",
+              "ja": "スケートができるようになったばかり"
+            },
+            {
+              "zh": "还不能",
+              "pinyin": "hái bù néng",
+              "ja": "まだできない"
+            }
+          ],
+          "grammar": "「会」で習得した技能、「还不能」で現時点でできないことを示します。",
+          "reason": "滑ること自体はできても、速く滑る段階には達していません。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "医生说木村还＿＿＿＿再多休息几天，现在＿＿＿＿上课。",
+            "pinyin": "Yīshēng shuō Mùcūn hái ＿＿＿＿ zài duō xiūxi jǐ tiān, xiànzài ＿＿＿＿ shàngkè.",
+            "ja": "医師は木村さんがあと数日休む＿＿＿＿、今は授業に＿＿＿＿と言いました。",
+            "sourceRef": "p.42 練習5 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "医生说木村还得再多休息几天，现在不能上课。",
+              "pinyin": "Yīshēng shuō Mùcūn hái děi zài duō xiūxi jǐ tiān, xiànzài bù néng shàngkè.",
+              "ja": "医師は木村さんがあと数日休む必要があり、今は授業に出られないと言いました。",
+              "sourceRef": "p.42 練習5 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "还得",
+              "pinyin": "hái děi",
+              "ja": "まだ〜する必要がある"
+            },
+            {
+              "zh": "不能上课",
+              "pinyin": "bù néng shàngkè",
+              "ja": "授業に出られない"
+            }
+          ],
+          "grammar": "「还得」で続く必要性、「不能」で今はできないことを表します。",
+          "reason": "医師の判断として、休養と現在の出席可否を述べています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-1",
+        "title": "6（1）",
+        "sentences": [
+          {
+            "zh": "滑冰　漂亮",
+            "pinyin": "huá bīng, piàoliang",
+            "ja": "スケートをする、きれいだ",
+            "sourceRef": "p.42 練習6 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "她滑冰滑得很漂亮。",
+              "pinyin": "Tā huá bīng huá de hěn piàoliang.",
+              "ja": "彼女はスケートの滑り方がとてもきれいです。",
+              "sourceRef": "p.42 練習6 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "滑得很漂亮",
+              "pinyin": "huá de hěn piàoliang",
+              "ja": "きれいに滑る"
+            }
+          ],
+          "grammar": "「滑冰」の後で動詞「滑」を繰り返します。",
+          "reason": "「漂亮」が滑り方を描写します。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-2",
+        "title": "6（2）",
+        "sentences": [
+          {
+            "zh": "房间　打扫　干净",
+            "pinyin": "fángjiān, dǎsǎo, gānjìng",
+            "ja": "部屋、掃除する、きれいだ",
+            "sourceRef": "p.42 練習6 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他房间打扫得很干净。",
+              "pinyin": "Tā fángjiān dǎsǎo de hěn gānjìng.",
+              "ja": "彼は部屋をとてもきれいに掃除しました。",
+              "sourceRef": "p.42 練習6 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "打扫得很干净",
+              "pinyin": "dǎsǎo de hěn gānjìng",
+              "ja": "きれいに掃除する"
+            }
+          ],
+          "grammar": "目的語「房间」を動詞の前に置けます。",
+          "reason": "「干净」は掃除の仕上がりを表します。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-3",
+        "title": "6（3）",
+        "sentences": [
+          {
+            "zh": "病　很重",
+            "pinyin": "bìng, hěn zhòng",
+            "ja": "病気になる、重い",
+            "sourceRef": "p.42 練習6 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他病得很重。",
+              "pinyin": "Tā bìng de hěn zhòng.",
+              "ja": "彼は重い病気です。",
+              "sourceRef": "p.42 練習6 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "病得很重",
+              "pinyin": "bìng de hěn zhòng",
+              "ja": "重い病気にかかっている"
+            }
+          ],
+          "grammar": "ここでは「病」を動詞として使い、「得」で程度を続けます。",
+          "reason": "「很重」が病気の程度を示します。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-4",
+        "title": "6（4）",
+        "sentences": [
+          {
+            "zh": "汉字　写　很快",
+            "pinyin": "Hànzì, xiě, hěn kuài",
+            "ja": "漢字、書く、速い",
+            "sourceRef": "p.42 練習6 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "她汉字写得很快。",
+              "pinyin": "Tā Hànzì xiě de hěn kuài.",
+              "ja": "彼女は漢字を書くのがとても速いです。",
+              "sourceRef": "p.42 練習6 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "写得很快",
+              "pinyin": "xiě de hěn kuài",
+              "ja": "速く書く"
+            }
+          ],
+          "grammar": "目的語「汉字」を「写」の前に置いています。",
+          "reason": "速さを「写得很快」で示します。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-5",
+        "title": "6（5）",
+        "sentences": [
+          {
+            "zh": "足球　踢　棒极了",
+            "pinyin": "zúqiú, tī, bàng jí le",
+            "ja": "サッカー、蹴る、抜群だ",
+            "sourceRef": "p.42 練習6 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他足球踢得棒极了。",
+              "pinyin": "Tā zúqiú tī de bàng jí le.",
+              "ja": "彼はサッカーが抜群に上手です。",
+              "sourceRef": "p.42 練習6 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "踢得棒极了",
+              "pinyin": "tī de bàng jí le",
+              "ja": "サッカーが抜群に上手だ"
+            }
+          ],
+          "grammar": "「棒极了」を「得」の後ろに置きます。",
+          "reason": "「极了」を含む評価で腕前を強くほめています。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6-6",
+        "title": "6（6）",
+        "sentences": [
+          {
+            "zh": "明天　得　起　很早",
+            "pinyin": "míngtiān, děi, qǐ, hěn zǎo",
+            "ja": "明日、〜しなければならない、起きる、とても早い",
+            "sourceRef": "p.42 練習6 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我明天得起得很早。",
+              "pinyin": "Wǒ míngtiān děi qǐ de hěn zǎo.",
+              "ja": "明日はとても早く起きなければなりません。",
+              "sourceRef": "p.42 練習6 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "得起",
+              "pinyin": "děi qǐ",
+              "ja": "起きなければならない"
+            },
+            {
+              "zh": "起得很早",
+              "pinyin": "qǐ de hěn zǎo",
+              "ja": "とても早く起きる"
+            }
+          ],
+          "grammar": "前の「得」は děi で必要を示し、後ろの「得」は de で程度をつなぎます。",
+          "reason": "指定語の「得」と、程度補語をつなぐ「得」の両方を使います。 組み立て方の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "谈谈你们国家的人最喜欢什么运动，并说说为什么。",
+            "pinyin": "Tántan nǐmen guójiā de rén zuì xǐhuan shénme yùndòng, bìng shuōshuo wèishénme.",
+            "ja": "あなたの国で一番人気があるスポーツと、その理由について話しなさい。",
+            "sourceRef": "p.42 練習7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "在日本，很多人喜欢棒球。",
+              "pinyin": "Zài Rìběn, hěn duō rén xǐhuan bàngqiú.",
+              "ja": "日本では野球が好きな人が大勢います。",
+              "sourceRef": "p.42 練習7 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "我觉得棒球最受欢迎，因为很多人从小就看棒球比赛。",
+              "pinyin": "Wǒ juéde bàngqiú zuì shòu huānyíng, yīnwèi hěn duō rén cóng xiǎo jiù kàn bàngqiú bǐsài.",
+              "ja": "野球がいちばん人気だと思います。小さいころから野球の試合を見る人が多いからです。",
+              "sourceRef": "p.42 練習7 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "棒球",
+              "pinyin": "bàngqiú",
+              "ja": "野球"
+            },
+            {
+              "zh": "最受欢迎",
+              "pinyin": "zuì shòu huānyíng",
+              "ja": "いちばん人気がある"
+            },
+            {
+              "zh": "从小就",
+              "pinyin": "cóng xiǎo jiù",
+              "ja": "小さいころから"
+            }
+          ],
+          "grammar": "「因为」で人気の理由を述べます。「从小就」で幼いころからの習慣を示します。",
+          "reason": "種目と理由を述べた自由回答の一例です。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  }
+}
