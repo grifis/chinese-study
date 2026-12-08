@@ -2,6 +2,20 @@
 
 『漢語会話301句』『説漢語 上巻』の予習・復習を、教材JSONとCodexで継続管理するローカル開発とGitHub Pagesの静的公開に対応するWebアプリです。iPhone縦画面を優先し、本文・会話・文法・単語・置き換え・広げる・練習・復習クイズを課ごとに閲覧できます。
 
+公開先は [学習アプリのトップ](https://grifis.github.io/chinese-study/) です。iPhoneではSafariで開き、共有メニューから「ホーム画面に追加」できます。
+
+## 公開済みの教材
+
+| 教材 | 学習ページ | 原本照合表 |
+| --- | --- | --- |
+| 説漢語 上巻 第1課 | [我喜欢这个职业](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-1/) | [p.2–10](content/lessons/shuo-hanyu-upper-lesson-1/source/inventory.md) |
+| 説漢語 上巻 第2課 | [我工作很忙](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-2/) | [p.11–21](content/lessons/shuo-hanyu-upper-lesson-2/source/inventory.md) |
+| 説漢語 上巻 第3課 | [她比我还忙](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-3/) | [p.22–31](content/lessons/shuo-hanyu-upper-lesson-3/source/inventory.md) |
+| 説漢語 上巻 第4課 | [我教你滑冰](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-4/) | [p.33–42](content/lessons/shuo-hanyu-upper-lesson-4/source/inventory.md) |
+| 漢語会話301句 第26課 | [第26課](https://grifis.github.io/chinese-study/lessons/lesson-26/) | [p.52–60](content/lessons/lesson-26/source/inventory.md) |
+
+『説漢語 上巻』第1〜4課は出版社の公式音声付きです。第3・4課とも原本写真の照合と公開確認が完了しています。公開時の確認結果は [検証記録](docs/validation.md) にあります。
+
 ## 起動
 
 Node.js 22.12以降（24推奨）、pnpm 11系を利用してください。
@@ -41,11 +55,11 @@ SSRを利用しており、JavaScriptを無効にしても基本教材・解答�
 
 ## 新しい課を追加する
 
-1. AGENTS.md と docs/ 配下の3文書を読みます。
-2. `content/lessons/lesson-N/source/` に原資料を保存し、`source/inventory.md` で原本の全項目・候補・小問を独立して数えます。
-3. 第26課の構造と `src/lib/schemas/lesson.ts` を参考に `lesson.json`、`review.json`、`quiz.json` を作ります。id/number、原文、期待件数、各項目の原文・例文数（expectedSentenceCounts）と解答数（expectedAnswerCounts）を新しい課に合わせます。クイズを作らない場合は `quiz.json` を `[]` にします。
+1. [AGENTS.md](AGENTS.md) と下記3文書を読みます。
+2. 会話と作業環境の両方で添付を確認し、ページ番号で重複と欠落を照合します。原資料を課の `source/` にローカル保存し、`source/inventory.md` で原本の全項目・候補・小問を独立して数えます。
+3. 『説漢語 上巻』なら [第4課](content/lessons/shuo-hanyu-upper-lesson-4/lesson.json)、『漢語会話301句』なら [第26課](content/lessons/lesson-26/lesson.json) を実例に、`lesson.json`、`review.json`、`quiz.json` を作ります。課ディレクトリはそれぞれ `content/lessons/shuo-hanyu-upper-lesson-N/`、`content/lessons/lesson-N/` です。クイズを作らない場合は `quiz.json` を `[]` にします。
 4. 原文・全例文・全候補・全設問を保持し、拼音・訳・解説・解答例を追加します。AIの例文・解答は補足として区別します。不明な原文はnullのneeds-reviewとして記録します。
-5. 上記4コマンドを実行し、画面と原資料を照合します。JSONは自動検出されるためルートや一覧の手動更新は不要です。
+5. 型・データ・テスト・Pages用の静的出力を検証し、iPhone相当の縦幅で画面と原資料を照合します。JSONは自動検出されるためルートや一覧の手動更新は不要です。公開する場合は、Actionsの成功後にトップと新しい課の公開URLを確認します。
 
 具体的な作業順序は [lesson-workflow.md](docs/lesson-workflow.md)、データ規則は [content-rules.md](docs/content-rules.md)、完了確認は [quality-checklist.md](docs/quality-checklist.md) を参照してください。期待件数だけを変更して欠落検査を回避しないでください。
 
@@ -72,12 +86,14 @@ SvelteKitがビルドごとに生成する `_app/version.json` と読み込み�
 
 この機能の導入前から開いているアプリは、初回だけ再読み込みが必要です。「更新を確認」が表示されれば導入済みで、以後の更新は通知から読み込めます。
 
-この環境ではブラウザの実機操作は未実施です。SSR出力・型検査・ビルドを確認し、iPhone Safariの実機確認はquality-checklistに残しています。
+iPhone相当の画面幅で行ごとの開閉と更新通知をブラウザ検証しています。iPhone Safari実機での確認は未実施です。
 
 
 ## GitHub PagesでiPhoneから確認する
 
 アプリの全ページをビルド時に静的HTMLへ出力します。GitHub Pages上にサーバーやDBは不要です。教材の追加・更新後にmainへpushすると、検証とビルドが通った版をGitHub Actionsが公開します。
+
+既存の公開先は `grifis/chinese-study` の `main` です。教材を更新する際はこの公開先を使います。以下のPages設定手順は別のリポジトリで初めて公開する場合のものです。
 
 1. GitHubで公開先のリポジトリを作成します。無料プランのPagesでは公開リポジトリを利用します。PagesのURLから教材は誰でも閲覧できます。
 2. **Settings → Pages → Build and deployment → Source** を **GitHub Actions** にします。
