@@ -12,9 +12,10 @@
 | 説漢語 上巻 第2課 | [我工作很忙](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-2/) | [p.11–21](content/lessons/shuo-hanyu-upper-lesson-2/source/inventory.md) |
 | 説漢語 上巻 第3課 | [她比我还忙](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-3/) | [p.22–31](content/lessons/shuo-hanyu-upper-lesson-3/source/inventory.md) |
 | 説漢語 上巻 第4課 | [我教你滑冰](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-4/) | [p.33–42](content/lessons/shuo-hanyu-upper-lesson-4/source/inventory.md) |
+| 説漢語 上巻 第5課 | [我跟你一起锻炼](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-5/) | [p.43–51](content/lessons/shuo-hanyu-upper-lesson-5/source/inventory.md) |
 | 漢語会話301句 第26課 | [第26課](https://grifis.github.io/chinese-study/lessons/lesson-26/) | [p.52–60](content/lessons/lesson-26/source/inventory.md) |
 
-『説漢語 上巻』第1〜4課は出版社の公式音声付きです。第3・4課とも原本写真の照合と公開確認が完了しています。公開時の確認結果は [検証記録](docs/validation.md) にあります。
+『説漢語 上巻』第1〜5課は出版社の公式音声付きです。公開時の確認結果は [検証記録](docs/validation.md) にあります。
 
 ## 起動
 

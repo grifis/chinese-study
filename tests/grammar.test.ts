@@ -19,12 +19,20 @@ for(const {lesson} of catalog){
    expect(html).toContain('AIによる学習補足');
    for(const id of group.itemIds){
     const entry=lesson.sections.grammar.find(i=>i.id===id)!;
-    expect(html.indexOf(escape(entry.textbookExplanation!))).toBeLessThan(helpStart);
-    expect(html).toContain(escape(entry.textbookJapanese!));
+    const entryStart=html.indexOf(`data-item-id="${id}"`);
+    expect(entryStart).toBeGreaterThan(-1);
+    expect(entryStart).toBeLessThan(helpStart);
+    const entryEnd=html.indexOf('</article>',entryStart);
+    expect(entryEnd).toBeGreaterThan(entryStart);
+    expect(entryEnd).toBeLessThan(helpStart);
+    const entryHtml=html.slice(entryStart,entryEnd);
+    const explanation=entryHtml.indexOf(escape(entry.textbookExplanation!));
+    expect(explanation).toBeGreaterThan(-1);
+    expect(entryHtml).toContain(escape(entry.textbookJapanese!));
     for(const sentence of entry.sentences)if(sentence.status!=='needs-review'){
-     expect(html.indexOf(escape(entry.textbookExplanation!))).toBeLessThan(html.indexOf(escape(sentence.zh)));
-     expect(html.indexOf(escape(sentence.zh))).toBeLessThan(helpStart);
-     expect(html).toContain(escape(sentence.pinyin));expect(html).toContain(escape(sentence.ja));
+     const example=entryHtml.indexOf(`<p class="zh" lang="zh-Hans">${escape(sentence.zh)}</p>`);
+     expect(example).toBeGreaterThan(explanation);
+     expect(entryHtml).toContain(escape(sentence.pinyin));expect(entryHtml).toContain(escape(sentence.ja));
     }
    }
    for(const paragraph of group.explanation)expect(html.indexOf(escape(paragraph))).toBeGreaterThan(helpStart);

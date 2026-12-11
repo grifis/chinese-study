@@ -1,0 +1,112 @@
+[
+  {
+    "id": "shuo5-quiz-1",
+    "prompt": "「少し休む」を動詞の重ね型で言うと？",
+    "options": [
+      "休息休息",
+      "休一休息",
+      "休息一休息"
+    ],
+    "correctIndex": 0,
+    "explanation": "2音節の動詞は語全体を重ねます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我们休息休息吧。",
+      "pinyin": "Wǒmen xiūxi xiūxi ba.",
+      "ja": "少し休みましょう。",
+      "sourceRef": "第5課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo5-quiz-2",
+    "prompt": "「哪有时间啊！」と答えた人が強調していることは？",
+    "options": [
+      "いつなら時間があるか",
+      "時間がない",
+      "いつでも時間がある"
+    ],
+    "correctIndex": 1,
+    "explanation": "疑問の形を使って、時間がないことを強調しています。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我这么忙，哪有时间啊！",
+      "pinyin": "Wǒ zhème máng, nǎ yǒu shíjiān a!",
+      "ja": "こんなに忙しくて、時間なんてありませんよ！",
+      "sourceRef": "第5課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo5-quiz-3",
+    "prompt": "「読めば読むほど好きになる」に合う文は？",
+    "options": [
+      "这本书我每天都看。",
+      "这本书我还没看完。",
+      "这本书我越看越爱看。"
+    ],
+    "correctIndex": 2,
+    "explanation": "「越A越B」で、Aの程度が増すとBの程度も増すことを表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "这本书我越看越爱看。",
+      "pinyin": "Zhè běn shū wǒ yuè kàn yuè ài kàn.",
+      "ja": "この本は読めば読むほど好きになります。",
+      "sourceRef": "第5課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo5-quiz-4",
+    "prompt": "「どうしても自分で行かなければならない」はどれ？",
+    "options": [
+      "我非自己去不可。",
+      "我可以自己去。",
+      "我不想自己去。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「非……不可」で必要性を強調します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我非自己去不可。",
+      "pinyin": "Wǒ fēi zìjǐ qù bùkě.",
+      "ja": "私はどうしても自分で行かなければなりません。",
+      "sourceRef": "第5課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo5-quiz-5",
+    "prompt": "「家に着くとすぐ電話する」に合う文は？",
+    "options": [
+      "我一直在家打电话。",
+      "我一到家就给你打电话。",
+      "我刚从你家回来。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「一」で先の動作を、「就」で直後の動作を示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我一到家就给你打电话。",
+      "pinyin": "Wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà.",
+      "ja": "家に着いたらすぐあなたに電話します。",
+      "sourceRef": "第5課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]
