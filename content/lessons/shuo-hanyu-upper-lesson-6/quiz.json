@@ -1,0 +1,134 @@
+[
+  {
+    "id": "shuo6-quiz-1",
+    "prompt": "水泳もスケートもできるのはどの文？",
+    "options": [
+      "除了游泳以外，我还会滑冰。",
+      "除了游泳以外，我什么都不会。",
+      "我会游泳，不会滑冰。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「除了……以外，还……」は最初の内容に別の内容を加えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "除了游泳以外，我还会滑冰。",
+      "pinyin": "Chúle yóu yǒng yǐwài, wǒ hái huì huá bīng.",
+      "ja": "私は水泳のほかにスケートもできます。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo6-quiz-2",
+    "prompt": "「以前どこかで会ったような気がする」に合う文は？",
+    "options": [
+      "我正在找他。",
+      "我好像在哪儿见过他。",
+      "我每天都见他。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「好像」は記憶に基づく推量にも使えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我好像在哪儿见过他。",
+      "pinyin": "Wǒ hǎoxiàng zài nǎr jiàn guo tā.",
+      "ja": "どこかで彼に会ったような気がします。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo6-quiz-3",
+    "prompt": "部屋の中を「行ったり来たりしている」に合う語句は？",
+    "options": [
+      "走出去了",
+      "走到门口了",
+      "走来走去"
+    ],
+    "correctIndex": 2,
+    "explanation": "「動詞＋来＋動詞＋去」は動作の反復を表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "他在屋子里走来走去。",
+      "pinyin": "Tā zài wūzi li zǒu lái zǒu qù.",
+      "ja": "彼は部屋の中を行ったり来たりしています。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo6-quiz-4",
+    "prompt": "「30分たってようやく来た」に合う文は？",
+    "options": [
+      "过了半个小时，他才来。",
+      "他很快就来了。",
+      "他只待了半个小时。"
+    ],
+    "correctIndex": 0,
+    "explanation": "ここでの「才」は、実現が遅かったことを表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "过了半个小时，他才来。",
+      "pinyin": "Guò le bàn ge xiǎoshí, tā cái lái.",
+      "ja": "30分たって、彼はようやく来ました。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo6-quiz-5",
+    "prompt": "「ドアが風で吹き開けられた」という受け身の文は？",
+    "options": [
+      "门关上了。",
+      "门被风刮开了。",
+      "他把门打开了。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「被」の後の「风」が動作の主体で、ドアがその動作を受けています。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "门被风刮开了。",
+      "pinyin": "Mén bèi fēng guā kāi le.",
+      "ja": "ドアが風で吹き開けられました。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo6-quiz-6",
+    "prompt": "「这件事儿真让人头疼。」はどんな意味？",
+    "options": [
+      "このことはもう解決した。",
+      "これはとても分かりやすい。",
+      "これは本当に頭を悩ませる問題だ。"
+    ],
+    "correctIndex": 2,
+    "explanation": "「头疼」は物事が難しくて困るという意味でも使われます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "这件事儿真让人头疼。",
+      "pinyin": "Zhè jiàn shìr zhēn ràng rén tóuténg.",
+      "ja": "これは本当に頭の痛い問題です。",
+      "sourceRef": "第6課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]
