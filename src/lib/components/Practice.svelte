@@ -20,7 +20,13 @@
   {#if group.exampleSets}
    {#each group.itemIds as id,index}
     {#each group.exampleSets.filter(set=>set.beforeItemId===id) as set}
-     <aside class="practice-model"><h3>教科書の見本</h3>{#each set.sentences as sentence,i}{#if i%2===1}<p class="rewrite-arrow" aria-label="書き換え後">↓</p>{/if}<Sentence {sentence}/>{/each}</aside>
+     <aside class="practice-model">
+      <h3>教科書の見本</h3>
+      {#each set.sentences as sentence,i}
+       {#if set.kind !== 'dialogue' && i%2===1}<p class="rewrite-arrow" aria-label="書き換え後">↓</p>{/if}
+       <Sentence {sentence}/>
+      {/each}
+     </aside>
     {/each}
     <StudyItems items={[lesson.sections.practice.find(item=>item.id===id)!]} exerciseGroup subquestionNumber={index+1} showExerciseNotes/>
    {/each}

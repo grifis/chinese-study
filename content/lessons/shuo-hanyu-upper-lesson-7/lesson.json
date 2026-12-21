@@ -1,0 +1,3195 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-7",
+  "bookId": "shuo-hanyu-upper",
+  "number": 7,
+  "title": "好漂亮的自行车",
+  "subtitle": "立派な自転車",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "好漂亮的自行车",
+      "itemIds": [
+        "grammar-1"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「好＋形容詞」で「なんて〜なんだ」「とても〜だ」と、話し手の感嘆が伝わります。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "什么时候买的",
+      "itemIds": [
+        "grammar-2-focus",
+        "grammar-2-object",
+        "grammar-2-place"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「是……的」は、すでに起きた出来事の時・場所・方法などに焦点を当てます。「几点来的？」なら、来たことを前提に時刻を尋ねています。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "昨天刚买来",
+      "itemIds": [
+        "grammar-3-direction",
+        "grammar-3-object",
+        "grammar-3-place"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「来」は話し手の方への動き、「去」は話し手から離れる動きです。「买来」は買った物が話し手側へ来るので「買ってくる」と訳せます。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "我父亲挺喜欢骑车",
+      "itemIds": [
+        "grammar-4"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「喜欢＋動作」で「〜するのが好き」、「开始＋動作」で「〜し始める」と言えます。後ろには「骑车」のように動詞と目的語を組み合わせた句も置けます。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2",
+        "practice-1-3",
+        "practice-1-4"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "用指定词语回答问题。",
+      "instruction": "指定された語句を使って以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2",
+        "practice-2-3",
+        "practice-2-4",
+        "practice-2-5",
+        "practice-2-6",
+        "practice-2-7"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-3-1",
+        "practice-3-2",
+        "practice-3-3",
+        "practice-3-4"
+      ],
+      "wordBank": [
+        {
+          "zh": "猜",
+          "pinyin": "cāi",
+          "ja": "推測して当てる"
+        },
+        {
+          "zh": "是……的",
+          "pinyin": "shì…de",
+          "ja": "…したのは…だ"
+        },
+        {
+          "zh": "一定",
+          "pinyin": "yídìng",
+          "ja": "きっと"
+        },
+        {
+          "zh": "挺",
+          "pinyin": "tǐng",
+          "ja": "とても"
+        },
+        {
+          "zh": "还",
+          "pinyin": "hái",
+          "ja": "さらに、また"
+        }
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-3-1",
+          "sentences": [
+            {
+              "zh": "朋友送我一条裙子。",
+              "pinyin": "Péngyou sòng wǒ yì tiáo qúnzi.",
+              "ja": "友達が私にスカートを1着くれた。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：这条裙子真漂亮！你穿还挺合适。",
+              "pinyin": "Zhè tiáo qúnzi zhēn piàoliang! Nǐ chuān hái tǐng héshì.",
+              "ja": "このスカート、本当にきれい！ あなたにとてもよく似合っていますね。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：是吗？你猜是谁送我的？",
+              "pinyin": "Shì ma? Nǐ cāi shì shéi sòng wǒ de?",
+              "ja": "そうですか。誰がくれたと思いますか。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：你妈妈？",
+              "pinyin": "Nǐ māma?",
+              "ja": "お母さんですか。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：不对，是我的一个朋友送的。她是在我二十岁生日那天送的。是在美国最好的一家商店里买的。",
+              "pinyin": "Bú duì, shì wǒ de yí ge péngyou sòng de. Tā shì zài wǒ èrshí suì shēngrì nà tiān sòng de. Shì zài Měiguó zuì hǎo de yì jiā shāngdiàn li mǎi de.",
+              "ja": "違います。友達の一人がくれたんです。私の20歳の誕生日にくれました。アメリカでいちばんいい店で買ったものです。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：这么说，你朋友一定很喜欢你。",
+              "pinyin": "Zhème shuō, nǐ péngyou yídìng hěn xǐhuan nǐ.",
+              "ja": "ということは、お友達はきっとあなたのことが大好きですね。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：我也喜欢她。",
+              "pinyin": "Wǒ yě xǐhuan tā.",
+              "ja": "私も彼女が好きです。",
+              "sourceRef": "p.69 練習3 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "kind": "dialogue"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "选择恰当的词语填空。",
+      "instruction": "枠内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2",
+        "practice-4-3",
+        "practice-4-4",
+        "practice-4-5",
+        "practice-4-6",
+        "practice-4-7",
+        "practice-4-8",
+        "practice-4-9",
+        "practice-4-10"
+      ],
+      "wordBank": [
+        {
+          "zh": "刚",
+          "pinyin": "gāng",
+          "ja": "…したばかり"
+        },
+        {
+          "zh": "挺",
+          "pinyin": "tǐng",
+          "ja": "とても"
+        },
+        {
+          "zh": "原因",
+          "pinyin": "yuányīn",
+          "ja": "原因"
+        },
+        {
+          "zh": "名牌货",
+          "pinyin": "míngpái huò",
+          "ja": "有名ブランド品"
+        },
+        {
+          "zh": "差不多",
+          "pinyin": "chàbuduō",
+          "ja": "ほとんど"
+        },
+        {
+          "zh": "来",
+          "pinyin": "lái",
+          "ja": "来る"
+        },
+        {
+          "zh": "去",
+          "pinyin": "qù",
+          "ja": "行く"
+        },
+        {
+          "zh": "一定",
+          "pinyin": "yídìng",
+          "ja": "きっと"
+        },
+        {
+          "zh": "有名",
+          "pinyin": "yǒumíng",
+          "ja": "有名だ"
+        },
+        {
+          "zh": "约定",
+          "pinyin": "yuēdìng",
+          "ja": "約束する"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "从括号里选择词语填空。",
+      "instruction": "（　）内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6",
+        "practice-5-7",
+        "practice-5-8"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "谈谈骑车的优点和缺点。",
+      "instruction": "自転車の長所と短所について話しなさい。",
+      "itemIds": [
+        "practice-6"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "source/inventory.md",
+      "description": "利用者提供の原本写真5枚（会話添付 p.62–71）の照合表"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotation-review",
+      "location": "拼音・日本語訳・AI解答",
+      "message": "学習補足の専門家による校閲は未実施です。",
+      "status": "needs-review"
+    }
+  ],
+  "audio": {
+    "title": "第7課「好漂亮的自行车」公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52118",
+    "sourceUrl": "https://www.blcup.com/File/Res3/c51762be-dfa1-4a56-8092-87a2e59135e7.mp3",
+    "description": "出版社の「说汉语：日文注释本（上） 第七课」の音声です。",
+    "verifiedAt": "2026-12-21"
+  },
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "好漂亮的自行车！什么时候买的？",
+            "pinyin": "Hǎo piàoliang de zìxíngchē! Shénme shíhou mǎi de?",
+            "ja": "なんてきれいな自転車！ いつ買ったんですか。",
+            "sourceRef": "p.62 本文 発話1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "昨天刚买来，还是名牌货呢。",
+            "pinyin": "Zuótiān gāng mǎi lái, háishi míngpái huò ne.",
+            "ja": "昨日買ってきたばかりです。有名ブランド品ですよ。",
+            "sourceRef": "p.62 本文 発話2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "住在大城市里，有辆自行车，上街就方便多了。",
+            "pinyin": "Zhù zài dà chéngshì li, yǒu liàng zìxíngchē, shàng jiē jiù fāngbiàn duō le.",
+            "ja": "大都市に住んでいると、自転車が一台あれば街へ出るのがずっと便利になりますね。",
+            "sourceRef": "p.62 本文 発話3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "有时候骑车比坐公共汽车还快呢，堵车的时候也不怕。",
+            "pinyin": "Yǒu shíhou qí chē bǐ zuò gōnggòng qìchē hái kuài ne, dǔ chē de shíhou yě bú pà.",
+            "ja": "バスに乗るより自転車のほうが速いときもあるし、渋滞も怖くありません。",
+            "sourceRef": "p.62 本文 発話4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "有一次我坐车、玛丽骑车，我们约定在百货大楼门口见，你猜结果怎么样？",
+            "pinyin": "Yǒu yí cì wǒ zuò chē, Mǎlì qí chē, wǒmen yuēdìng zài bǎihuò dàlóu ménkǒu jiàn, nǐ cāi jiéguǒ zěnmeyàng?",
+            "ja": "あるとき私はバスで、メアリーは自転車で、デパートの入り口で会う約束をしました。どうなったと思いますか。",
+            "sourceRef": "p.62 本文 発話5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "你换了两次车、满头大汗赶到的时候，她已经吃了好几根冰棍儿了。",
+            "pinyin": "Nǐ huàn le liǎng cì chē, mǎn tóu dà hàn gǎndào de shíhou, tā yǐjīng chī le hǎo jǐ gēn bīnggùnr le.",
+            "ja": "あなたがバスを二度乗り換え、汗だくで駆けつけたときには、彼女はもうアイスキャンディーを何本も食べていたんでしょう。",
+            "sourceRef": "p.62 本文 発話6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "一定是她告诉你的。",
+            "pinyin": "Yídìng shì tā gàosu nǐ de.",
+            "ja": "きっと彼女があなたに話したんですね。",
+            "sourceRef": "p.62 本文 発話7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我想，北京骑自行车的人很多，怕堵车也是一个重要的原因吧？",
+            "pinyin": "Wǒ xiǎng, Běijīng qí zìxíngchē de rén hěn duō, pà dǔ chē yě shì yí ge zhòngyào de yuányīn ba?",
+            "ja": "北京で自転車に乗る人が多いのは、渋滞を避けたいことも大きな理由の一つでしょうね。",
+            "sourceRef": "p.62 本文 発話8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "听说很多家庭，差不多每人都有一辆自行车。",
+            "pinyin": "Tīngshuō hěn duō jiātíng, chàbuduō měi rén dōu yǒu yí liàng zìxíngchē.",
+            "ja": "多くの家庭では、ほぼ一人に一台ずつ自転車があるそうです。",
+            "sourceRef": "p.63 本文 発話9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "中国大概是自行车最多的国家吧？",
+            "pinyin": "Zhōngguó dàgài shì zìxíngchē zuì duō de guójiā ba?",
+            "ja": "中国はおそらく自転車がいちばん多い国でしょうね。",
+            "sourceRef": "p.63 本文 発話10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "是的。刚来的时候，看到街上那么多自行车，我觉得很惊奇。",
+            "pinyin": "Shì de. Gāng lái de shíhou, kàndào jiē shang nàme duō zìxíngchē, wǒ juéde hěn jīngqí.",
+            "ja": "そうです。来たばかりのころ、街にあんなに自転車があるのを見て、とても驚きました。",
+            "sourceRef": "p.63 本文 発話11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我父亲挺喜欢骑车，他还打算明年来“自行车王国”骑车呢。",
+            "pinyin": "Wǒ fùqīn tǐng xǐhuan qí chē, tā hái dǎsuàn míngnián lái “zìxíngchē wángguó” qí chē ne.",
+            "ja": "父は自転車に乗るのが大好きで、来年「自転車王国」に来て自転車に乗るつもりなんです。",
+            "sourceRef": "p.63 本文 発話12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我也打算买一辆。你这个牌子的还有吗？",
+            "pinyin": "Wǒ yě dǎsuàn mǎi yí liàng. Nǐ zhè ge páizi de hái yǒu ma?",
+            "ja": "私も一台買うつもりです。あなたのと同じブランドのものはまだありますか。",
+            "sourceRef": "p.63 本文 発話13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "有啊，多着呢。你赶快去吧。",
+            "pinyin": "Yǒu a, duōzhe ne. Nǐ gǎnkuài qù ba.",
+            "ja": "ありますよ、たくさん。早く行ってみてください。",
+            "sourceRef": "p.63 本文 発話14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "除了这种以外，还有别的名牌车吗？",
+            "pinyin": "Chúle zhè zhǒng yǐwài, hái yǒu bié de míngpái chē ma?",
+            "ja": "この種類のほかに、有名ブランドの自転車はありますか。",
+            "sourceRef": "p.63 本文 発話15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "“捷安特”和“永久”也很有名。",
+            "pinyin": "“Jié’āntè” hé “Yǒngjiǔ” yě hěn yǒumíng.",
+            "ja": "「ジャイアント」と「永久」も有名です。",
+            "sourceRef": "p.63 本文 発話16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-17",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "我马上就去买。要是我买到了车，这个星期天咱们骑车去圆明园吧。",
+            "pinyin": "Wǒ mǎshàng jiù qù mǎi. Yàoshi wǒ mǎidào le chē, zhè ge xīngqītiān zánmen qí chē qù Yuánmíng Yuán ba.",
+            "ja": "すぐ買いに行きます。買えたら、今度の日曜に自転車で円明園へ行きましょう。",
+            "sourceRef": "p.63 本文 発話17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-18",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "行啊。",
+            "pinyin": "Xíng a.",
+            "ja": "いいですね。",
+            "sourceRef": "p.63 本文 発話18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1",
+        "title": "感嘆を表す「好」",
+        "sentences": [
+          {
+            "zh": "好冷的天气啊！",
+            "pinyin": "Hǎo lěng de tiānqì a!",
+            "ja": "なんて寒い天気でしょう！",
+            "sourceRef": "p.65 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "大街上好热闹。",
+            "pinyin": "Dàjiē shang hǎo rènao.",
+            "ja": "大通りはとてもにぎやかです。",
+            "sourceRef": "p.65 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "昨天好晚我才睡。",
+            "pinyin": "Zuótiān hǎo wǎn wǒ cái shuì.",
+            "ja": "昨日はずいぶん遅くなってようやく寝ました。",
+            "sourceRef": "p.65 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「好热闹」の「好」はにぎやかさの程度を強めています。",
+        "sourceRef": "p.65 注釈1",
+        "textbookExplanation": "“好＋形容词”，“好”可以表示程度深，含有感叹的语气。",
+        "textbookJapanese": "“好＋形容詞”の“好”は程度が強いことを表し、感嘆の語気を含む。"
+      },
+      {
+        "id": "grammar-2-focus",
+        "title": "時・方法・場所を示す",
+        "sentences": [
+          {
+            "zh": "我（是）八点来的。（时间）",
+            "pinyin": "Wǒ (shì) bā diǎn lái de. (Shíjiān.)",
+            "ja": "私は8時に来ました。（時間）",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我（是）骑自行车来的。（方式）",
+            "pinyin": "Wǒ (shì) qí zìxíngchē lái de. (Fāngshì.)",
+            "ja": "私は自転車で来ました。（方法）",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我的钱包不是在公园丢的。（地点）",
+            "pinyin": "Wǒ de qiánbāo bú shì zài gōngyuán diū de. (Dìdiǎn.)",
+            "ja": "私が財布をなくしたのは公園ではありません。（場所）",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "否定文では「不是」を使います。",
+        "sourceRef": "p.66 注釈2",
+        "textbookExplanation": "这句话还可以说成“是什么时候买的”。“（是）……的”表示动作已经发生，可以用来说明动作发生的时间、地点、方式等。“是”在肯定句中可以省略，在否定句中不能省略。",
+        "textbookJapanese": "この文は“是什么时候买的”と言うこともできる。“（是）……的”は動作がすでに発生したことを表し、動作が発生した時間・場所・方式などを説明することができる。“是”は肯定文では省略することができ、否定文では省略することができない。"
+      },
+      {
+        "id": "grammar-2-object",
+        "title": "動作の対象となる目的語",
+        "sentences": [
+          {
+            "zh": "我（是）在王老师家吃的饺子。",
+            "pinyin": "Wǒ (shì) zài Wáng lǎoshī jiā chī de jiǎozi.",
+            "ja": "私が餃子を食べたのは王先生のお宅です。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他不是在中国学的汉语。",
+            "pinyin": "Tā bú shì zài Zhōngguó xué de Hànyǔ.",
+            "ja": "彼が中国語を学んだのは中国ではありません。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「饺子」「汉语」はどちらも「的」の後ろにあります。",
+        "sourceRef": "p.66 注釈2",
+        "textbookExplanation": "如果动词有宾语，宾语是受事，则宾语一般在“的”后。",
+        "textbookJapanese": "もし動詞が目的語を伴い、それが動作の客体であれば、目的語はふつう“的”の後に置かれる。"
+      },
+      {
+        "id": "grammar-2-place",
+        "title": "場所を表す目的語",
+        "sentences": [
+          {
+            "zh": "我（是）八点来的教室。",
+            "pinyin": "Wǒ (shì) bā diǎn lái de jiàoshì.",
+            "ja": "私が教室に来たのは8時です。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我（是）八点来教室的。",
+            "pinyin": "Wǒ (shì) bā diǎn lái jiàoshì de.",
+            "ja": "私が教室に来たのは8時です。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我不是坐汽车去的长城。",
+            "pinyin": "Wǒ bú shì zuò qìchē qù de Chángchéng.",
+            "ja": "万里の長城には車で行ったのではありません。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我不是坐汽车去长城的。",
+            "pinyin": "Wǒ bú shì zuò qìchē qù Chángchéng de.",
+            "ja": "万里の長城には車で行ったのではありません。",
+            "sourceRef": "p.66 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "各組の2文は「教室」「长城」の位置だけが変わります。",
+        "sourceRef": "p.66 注釈2",
+        "textbookExplanation": "如果宾语是处所词，在“的”前后均可。",
+        "textbookJapanese": "もし目的語が場所詞であれば、“的”の前でも後でもよい。"
+      },
+      {
+        "id": "grammar-3-direction",
+        "title": "「来・去」の方向",
+        "sentences": [
+          {
+            "zh": "他从楼上下来了。（说话人在楼下）",
+            "pinyin": "Tā cóng lóushàng xiàlai le. (Shuōhuà rén zài lóuxià.)",
+            "ja": "彼は上の階から下りてきました。（話し手は下の階）",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我马上就下去。（说话人在楼上）",
+            "pinyin": "Wǒ mǎshàng jiù xiàqu. (Shuōhuà rén zài lóushàng.)",
+            "ja": "すぐに下ります。（話し手は上の階）",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "上下の動きは「下」で表し、話し手との位置関係を「来・去」で表します。",
+        "sourceRef": "p.67 注釈3",
+        "textbookExplanation": "“来”在动词“买”后，是简单趋向补语，表示动作是向着说话人所在地进行的。反之，表示动作是背离说话人所在地进行的，要用“去”。",
+        "textbookJapanese": "“来”は動詞“买”の後に用いられて単純方向補語となり、動作が話し手の場所に向かって行われていることを表す。反対に“去”は動作が話し手と反対の場所に向かって行われていることを表す。"
+      },
+      {
+        "id": "grammar-3-object",
+        "title": "物を表す目的語",
+        "sentences": [
+          {
+            "zh": "我给他拿来一支铅笔。",
+            "pinyin": "Wǒ gěi tā ná lái yì zhī qiānbǐ.",
+            "ja": "私は彼のために鉛筆を1本持ってきます。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我给他拿一支铅笔来。",
+            "pinyin": "Wǒ gěi tā ná yì zhī qiānbǐ lái.",
+            "ja": "私は彼のために鉛筆を1本持ってきます。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我给他带来一本书。",
+            "pinyin": "Wǒ gěi tā dài lái yì běn shū.",
+            "ja": "私は彼のために本を1冊持ってきます。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我给他带一本书来。",
+            "pinyin": "Wǒ gěi tā dài yì běn shū lái.",
+            "ja": "私は彼のために本を1冊持ってきます。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「一支铅笔」「一本书」は「来」の前後どちらにも置けます。",
+        "sourceRef": "p.67 注釈3",
+        "textbookExplanation": "如果有宾语，宾语是表示物的，位置比较自由，一般放在补语之后，也可放在动词和补语之间。",
+        "textbookJapanese": "目的語がある場合、それが物を表す語句であれば、目的語の位置は比較的自由で、ふつう補語の後に置かれるが、動詞と補語の間に置いてもよい。"
+      },
+      {
+        "id": "grammar-3-place",
+        "title": "場所を表す目的語",
+        "sentences": [
+          {
+            "zh": "我下楼去。",
+            "pinyin": "Wǒ xià lóu qù.",
+            "ja": "私は階下へ行きます。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "你进屋来吧。",
+            "pinyin": "Nǐ jìn wū lái ba.",
+            "ja": "部屋に入ってきてください。",
+            "sourceRef": "p.67 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「楼」「屋」は動詞「下」「进」と「去」「来」の間に置きます。",
+        "sourceRef": "p.67 注釈3",
+        "textbookExplanation": "如果宾语是表示处所的，则只能在动词和补语之间。",
+        "textbookJapanese": "もし目的語が場所を表す語句であれば、目的語は動詞と補語との間にしか置けない。"
+      },
+      {
+        "id": "grammar-4",
+        "title": "動詞句を目的語にする",
+        "sentences": [
+          {
+            "zh": "我希望早点儿接到妈妈的信。",
+            "pinyin": "Wǒ xīwàng zǎo diǎnr jiēdào māma de xìn.",
+            "ja": "母からの手紙が早く届いてほしいです。",
+            "sourceRef": "p.67–68 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "明天我们将对这个问题进行讨论。",
+            "pinyin": "Míngtiān wǒmen jiāng duì zhè ge wèntí jìnxíng tǎolùn.",
+            "ja": "明日、私たちはこの問題について討論します。",
+            "sourceRef": "p.67–68 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "病好了以后，他继续锻炼身体。",
+            "pinyin": "Bìng hǎo le yǐhòu, tā jìxù duànliàn shēntǐ.",
+            "ja": "病気が治ったあと、彼は運動を続けました。",
+            "sourceRef": "p.67–68 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "去年我才开始学汉语。",
+            "pinyin": "Qùnián wǒ cái kāishǐ xué Hànyǔ.",
+            "ja": "私は去年になってようやく中国語を学び始めました。",
+            "sourceRef": "p.67–68 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「开始学汉语」では「学汉语」が始めたことに当たります。",
+        "sourceRef": "p.67–68 注釈4",
+        "textbookExplanation": "动词短语“骑车”在这里做动词“喜欢”的宾语。有些表示心理状态的动词常带动词短语做宾语。另外，“进行”“开始”“继续”等动词也常带动词短语做宾语。",
+        "textbookJapanese": "“骑车”は動詞句節で、ここでは動詞“喜欢”の目的語になっている。心理状態を表す動詞の一部はよく動詞句節の目的語をとる。そのほか“进行”“开始”“继续”などの動詞も動詞句節の目的語をとる。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "刚",
+            "pinyin": "gāng",
+            "ja": "…したばかりである",
+            "sourceRef": "p.64 生词1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "名牌",
+            "pinyin": "míngpái",
+            "ja": "有名ブランド",
+            "sourceRef": "p.64 生词2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "货",
+            "pinyin": "huò",
+            "ja": "品物、商品",
+            "sourceRef": "p.64 生词3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "城市",
+            "pinyin": "chéngshì",
+            "ja": "都市",
+            "sourceRef": "p.64 生词4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "上街",
+            "pinyin": "shàng jiē",
+            "ja": "町に行く",
+            "sourceRef": "p.64 生词5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "方便",
+            "pinyin": "fāngbiàn",
+            "ja": "便利である",
+            "sourceRef": "p.64 生词6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "骑",
+            "pinyin": "qí",
+            "ja": "（自転車などに）乗る",
+            "sourceRef": "p.64 生词7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "约定",
+            "pinyin": "yuēdìng",
+            "ja": "約束する",
+            "sourceRef": "p.64 生词8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "百货大楼",
+            "pinyin": "bǎihuò dàlóu",
+            "ja": "デパート",
+            "sourceRef": "p.64 生词9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "门口",
+            "pinyin": "ménkǒu",
+            "ja": "入口",
+            "sourceRef": "p.64 生词10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "猜",
+            "pinyin": "cāi",
+            "ja": "推測して当てる",
+            "sourceRef": "p.64 生词11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "赶",
+            "pinyin": "gǎn",
+            "ja": "急ぐ",
+            "sourceRef": "p.64 生词12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "根",
+            "pinyin": "gēn",
+            "ja": "量詞。細長い物を数える。本",
+            "sourceRef": "p.64 生词13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "量"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "冰棍儿",
+            "pinyin": "bīnggùnr",
+            "ja": "アイスキャンディー",
+            "sourceRef": "p.64 生词14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "一定",
+            "pinyin": "yídìng",
+            "ja": "絶対に、きっと",
+            "sourceRef": "p.64 生词15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "原因",
+            "pinyin": "yuányīn",
+            "ja": "原因",
+            "sourceRef": "p.64 生词16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "差不多",
+            "pinyin": "chàbuduō",
+            "ja": "ほとんど",
+            "sourceRef": "p.64 生词17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形、副"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "觉得",
+            "pinyin": "juéde",
+            "ja": "…と思う",
+            "sourceRef": "p.64 生词18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "惊奇",
+            "pinyin": "jīngqí",
+            "ja": "不思議に思う",
+            "sourceRef": "p.64 生词19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "挺",
+            "pinyin": "tǐng",
+            "ja": "とても、たいへん",
+            "sourceRef": "p.64 生词20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "打算",
+            "pinyin": "dǎsuàn",
+            "ja": "つもり（である）",
+            "sourceRef": "p.64 生词21",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動、名"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "王国",
+            "pinyin": "wángguó",
+            "ja": "王国",
+            "sourceRef": "p.65 生词22",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-23",
+        "title": "23",
+        "sentences": [
+          {
+            "zh": "牌子",
+            "pinyin": "páizi",
+            "ja": "商標、ブランド",
+            "sourceRef": "p.65 生词23",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-24",
+        "title": "24",
+        "sentences": [
+          {
+            "zh": "赶快",
+            "pinyin": "gǎnkuài",
+            "ja": "早く、早いうちに",
+            "sourceRef": "p.65 生词24",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-25",
+        "title": "25",
+        "sentences": [
+          {
+            "zh": "有名",
+            "pinyin": "yǒumíng",
+            "ja": "有名である",
+            "sourceRef": "p.65 生词25",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-proper-1",
+        "title": "固有名詞 1",
+        "sentences": [
+          {
+            "zh": "玛丽",
+            "pinyin": "Mǎlì",
+            "ja": "メアリー（人名）",
+            "sourceRef": "p.65 专名1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-proper-2",
+        "title": "固有名詞 2",
+        "sentences": [
+          {
+            "zh": "捷安特",
+            "pinyin": "Jié’āntè",
+            "ja": "自転車ブランド",
+            "sourceRef": "p.65 专名2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-proper-3",
+        "title": "固有名詞 3",
+        "sentences": [
+          {
+            "zh": "永久",
+            "pinyin": "Yǒngjiǔ",
+            "ja": "自転車ブランド",
+            "sourceRef": "p.65 专名3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-proper-4",
+        "title": "固有名詞 4",
+        "sentences": [
+          {
+            "zh": "圆明园",
+            "pinyin": "Yuánmíng Yuán",
+            "ja": "円明園",
+            "sourceRef": "p.65 专名4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你会骑自行车吗？是什么时候学会的？",
+            "pinyin": "Nǐ huì qí zìxíngchē ma? Shì shénme shíhou xuéhuì de?",
+            "ja": "自転車に乗れますか。いつ乗れるようになったのですか。",
+            "sourceRef": "p.68 練習1 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我会骑自行车，是上小学的时候学会的。",
+              "pinyin": "Wǒ huì qí zìxíngchē, shì shàng xiǎoxué de shíhou xuéhuì de.",
+              "ja": "自転車に乗れます。小学生のときに乗れるようになりました。",
+              "sourceRef": "p.68 練習1 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "学会",
+              "pinyin": "xuéhuì",
+              "ja": "学んでできるようになる"
+            },
+            {
+              "zh": "上小学",
+              "pinyin": "shàng xiǎoxué",
+              "ja": "小学校に通う"
+            }
+          ],
+          "grammar": "「是……的」で、習得した時期を示します。",
+          "reason": "乗れるかどうかと、いつ習得したかの両方に答えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "来中国以后你骑过自行车吗？",
+            "pinyin": "Lái Zhōngguó yǐhòu nǐ qí guo zìxíngchē ma?",
+            "ja": "中国に来てから自転車に乗ったことがありますか。",
+            "sourceRef": "p.68 練習1 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "骑过。我在北京骑过几次自行车。",
+              "pinyin": "Qí guo. Wǒ zài Běijīng qí guo jǐ cì zìxíngchē.",
+              "ja": "あります。北京で何度か自転車に乗りました。",
+              "sourceRef": "p.68 練習1 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "骑过",
+              "pinyin": "qí guo",
+              "ja": "乗ったことがある"
+            },
+            {
+              "zh": "几次",
+              "pinyin": "jǐ cì",
+              "ja": "何度か"
+            }
+          ],
+          "grammar": "「過去に経験した」は「動詞＋过」で表せます。",
+          "reason": "どこで何回か乗ったかを付け加えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-3",
+        "title": "1（3）",
+        "sentences": [
+          {
+            "zh": "为什么中国的大城市骑车的人特别多？",
+            "pinyin": "Wèishénme Zhōngguó de dà chéngshì qí chē de rén tèbié duō?",
+            "ja": "なぜ中国の大都市では自転車に乗る人がとても多いのですか。",
+            "sourceRef": "p.68 練習1 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "因为上街骑自行车很方便，堵车的时候有时比坐公共汽车还快。",
+              "pinyin": "Yīnwèi shàng jiē qí zìxíngchē hěn fāngbiàn, dǔ chē de shíhou yǒushí bǐ zuò gōnggòng qìchē hái kuài.",
+              "ja": "街に出るのに自転車は便利で、渋滞時にはバスより速いこともあるからです。",
+              "sourceRef": "p.68 練習1 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "上街",
+              "pinyin": "shàng jiē",
+              "ja": "町に行く"
+            },
+            {
+              "zh": "堵车",
+              "pinyin": "dǔ chē",
+              "ja": "渋滞する"
+            }
+          ],
+          "grammar": "「因为」で理由を述べ、「比……还快」で速さを比較します。",
+          "reason": "本文にある利便性と渋滞時の速さを挙げています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-4",
+        "title": "1（4）",
+        "sentences": [
+          {
+            "zh": "为什么说中国是“自行车王国”？",
+            "pinyin": "Wèishénme shuō Zhōngguó shì “zìxíngchē wángguó”?",
+            "ja": "なぜ中国は「自転車王国」と呼ばれるのですか。",
+            "sourceRef": "p.68 練習1 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "因为自行车很多，听说很多家庭差不多每人都有一辆。",
+              "pinyin": "Yīnwèi zìxíngchē hěn duō, tīngshuō hěn duō jiātíng chàbuduō měi rén dōu yǒu yí liàng.",
+              "ja": "自転車が多く、多くの家庭ではほぼ一人に一台ずつあると聞くからです。",
+              "sourceRef": "p.68 練習1 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "差不多",
+              "pinyin": "chàbuduō",
+              "ja": "ほとんど"
+            },
+            {
+              "zh": "每人都有一辆",
+              "pinyin": "měi rén dōu yǒu yí liàng",
+              "ja": "一人一台ずつ持っている"
+            }
+          ],
+          "grammar": "「每人都」で各人に共通することを言います。",
+          "reason": "本文の自転車の多さを根拠にした解答例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "A：快十点了，他怎么还在吃早饭呢？",
+            "pinyin": "Kuài shí diǎn le, tā zěnme hái zài chī zǎofàn ne?",
+            "ja": "もうすぐ10時なのに、なぜ彼はまだ朝ごはんを食べているんですか。",
+            "sourceRef": "p.68 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（刚）",
+            "pinyin": "＿＿＿＿. (gāng)",
+            "ja": "＿＿＿＿。（「刚」を使う）",
+            "sourceRef": "p.68 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：他刚起床。",
+              "pinyin": "Tā gāng qǐ chuáng.",
+              "ja": "起きたばかりです。",
+              "sourceRef": "p.68 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "刚",
+              "pinyin": "gāng",
+              "ja": "…したばかり"
+            }
+          ],
+          "grammar": "「刚＋動詞」は直前に起きたことを表します。",
+          "reason": "起きた時刻が遅く、朝食が遅い理由を答えています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "A：小家伙的病怎么样了？",
+            "pinyin": "Xiǎojiāhuo de bìng zěnmeyàng le?",
+            "ja": "あの子の病気はどうなりましたか。",
+            "sourceRef": "p.68 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（刚）",
+            "pinyin": "＿＿＿＿. (gāng)",
+            "ja": "＿＿＿＿。（「刚」を使う）",
+            "sourceRef": "p.68 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：他刚出院，现在好多了。",
+              "pinyin": "Tā gāng chū yuàn, xiànzài hǎo duō le.",
+              "ja": "退院したばかりで、今はずいぶん良くなりました。",
+              "sourceRef": "p.68 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "刚",
+              "pinyin": "gāng",
+              "ja": "…したばかり"
+            }
+          ],
+          "grammar": "「刚出院」で退院したばかりだと述べます。",
+          "reason": "現在の体調も含めた答えの一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-3",
+        "title": "2（3）",
+        "sentences": [
+          {
+            "zh": "A：这是我昨天刚买的毛衣，你看怎么样？",
+            "pinyin": "Zhè shì wǒ zuótiān gāng mǎi de máoyī, nǐ kàn zěnmeyàng?",
+            "ja": "これは昨日買ったばかりのセーターです。どう思いますか。",
+            "sourceRef": "p.69 練習2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（觉得）",
+            "pinyin": "＿＿＿＿. (juéde)",
+            "ja": "＿＿＿＿。（「觉得」を使う）",
+            "sourceRef": "p.69 練習2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：我觉得挺漂亮的。",
+              "pinyin": "Wǒ juéde tǐng piàoliang de.",
+              "ja": "とてもきれいだと思います。",
+              "sourceRef": "p.69 練習2 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "觉得",
+              "pinyin": "juéde",
+              "ja": "…と思う"
+            }
+          ],
+          "grammar": "「我觉得」に自分の感想を続けられます。",
+          "reason": "セーターについて自分の評価を述べた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-4",
+        "title": "2（4）",
+        "sentences": [
+          {
+            "zh": "A：你为什么经常骑车上班？",
+            "pinyin": "Nǐ wèishénme jīngcháng qí chē shàngbān?",
+            "ja": "なぜよく自転車で通勤するのですか。",
+            "sourceRef": "p.69 練習2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（觉得）",
+            "pinyin": "＿＿＿＿. (juéde)",
+            "ja": "＿＿＿＿。（「觉得」を使う）",
+            "sourceRef": "p.69 練習2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：我觉得骑车上班很方便。",
+              "pinyin": "Wǒ juéde qí chē shàngbān hěn fāngbiàn.",
+              "ja": "自転車通勤は便利だと思うからです。",
+              "sourceRef": "p.69 練習2 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "觉得",
+              "pinyin": "juéde",
+              "ja": "…と思う"
+            }
+          ],
+          "grammar": "「觉得」の後ろに「騎車通勤が便利だ」という判断を置きます。",
+          "reason": "通勤手段を選んだ理由を述べています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-5",
+        "title": "2（5）",
+        "sentences": [
+          {
+            "zh": "A：你什么时候回家乡看看？",
+            "pinyin": "Nǐ shénme shíhou huí jiāxiāng kànkan?",
+            "ja": "いつふるさとに帰って様子を見てきますか。",
+            "sourceRef": "p.69 練習2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（打算）",
+            "pinyin": "＿＿＿＿. (dǎsuàn)",
+            "ja": "＿＿＿＿。（「打算」を使う）",
+            "sourceRef": "p.69 練習2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：我打算下个月回去看看。",
+              "pinyin": "Wǒ dǎsuàn xià ge yuè huíqù kànkan.",
+              "ja": "来月帰ってみるつもりです。",
+              "sourceRef": "p.69 練習2 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "打算",
+              "pinyin": "dǎsuàn",
+              "ja": "…するつもりだ"
+            }
+          ],
+          "grammar": "「打算＋予定」で今後の計画を示します。",
+          "reason": "いつ帰るつもりかを具体的に答えています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-6",
+        "title": "2（6）",
+        "sentences": [
+          {
+            "zh": "A：他为什么迟到了？",
+            "pinyin": "Tā wèishénme chídào le?",
+            "ja": "なぜ彼は遅刻したんですか。",
+            "sourceRef": "p.69 練習2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（一定）",
+            "pinyin": "＿＿＿＿. (yídìng)",
+            "ja": "＿＿＿＿。（「一定」を使う）",
+            "sourceRef": "p.69 練習2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：他一定是路上堵车了。",
+              "pinyin": "Tā yídìng shì lù shang dǔ chē le.",
+              "ja": "きっと途中で渋滞に遭ったんです。",
+              "sourceRef": "p.69 練習2 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "一定",
+              "pinyin": "yídìng",
+              "ja": "きっと"
+            }
+          ],
+          "grammar": "「一定」は自信のある推測を表せます。",
+          "reason": "遅刻の理由として渋滞を推測した一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-7",
+        "title": "2（7）",
+        "sentences": [
+          {
+            "zh": "A：小王，听说今天是你的生日。",
+            "pinyin": "Xiǎo Wáng, tīngshuō jīntiān shì nǐ de shēngrì.",
+            "ja": "王さん、今日が誕生日だそうですね。",
+            "sourceRef": "p.69 練習2 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：你怎么知道的？＿＿＿＿。（一定）",
+            "pinyin": "Nǐ zěnme zhīdào de? ＿＿＿＿. (yídìng)",
+            "ja": "どうして知っているんですか。＿＿＿＿。（「一定」を使う）",
+            "sourceRef": "p.69 練習2 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：一定是玛丽告诉你的。",
+              "pinyin": "Yídìng shì Mǎlì gàosu nǐ de.",
+              "ja": "きっとメアリーがあなたに教えたんですね。",
+              "sourceRef": "p.69 練習2 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "一定",
+              "pinyin": "yídìng",
+              "ja": "きっと"
+            }
+          ],
+          "grammar": "「一定」に「是……的」を続け、誰が教えたかを推測します。",
+          "reason": "前の「你怎么知道的？」に続く言葉として成り立ちます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "我的书包不见了。",
+            "pinyin": "Wǒ de shūbāo bú jiàn le.",
+            "ja": "私のかばんが見当たりません。",
+            "sourceRef": "p.69 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：我的书包不见了。你猜我是在哪儿丢的？",
+              "pinyin": "Wǒ de shūbāo bú jiàn le. Nǐ cāi wǒ shì zài nǎr diū de?",
+              "ja": "かばんが見当たりません。どこでなくしたと思いますか。",
+              "sourceRef": "p.69 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：我猜一定是在教室丢的。",
+              "pinyin": "Wǒ cāi yídìng shì zài jiàoshì diū de.",
+              "ja": "きっと教室でなくしたんじゃないかな。",
+              "sourceRef": "p.69 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：教室还开着，离这儿挺近的。我去看看。",
+              "pinyin": "Jiàoshì hái kāizhe, lí zhèr tǐng jìn de. Wǒ qù kànkan.",
+              "ja": "教室はまだ開いていて、ここからけっこう近いです。見に行ってきます。",
+              "sourceRef": "p.69 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "不见了",
+              "pinyin": "bú jiàn le",
+              "ja": "見当たらない"
+            },
+            {
+              "zh": "还开着",
+              "pinyin": "hái kāizhe",
+              "ja": "まだ開いている"
+            }
+          ],
+          "grammar": "「是在哪儿丢的」でなくした場所を尋ね、「一定是」で確信のある推測を返します。",
+          "reason": "かばんがなくなり、心当たりのある場所を絞る会話例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-2",
+        "title": "3（2）",
+        "sentences": [
+          {
+            "zh": "我去看格林了。",
+            "pinyin": "Wǒ qù kàn Gélín le.",
+            "ja": "グリーンさんに会いに行きました。",
+            "sourceRef": "p.69 練習3 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：我去看格林了。你猜我是跟谁一起去的？",
+              "pinyin": "Wǒ qù kàn Gélín le. Nǐ cāi wǒ shì gēn shéi yìqǐ qù de?",
+              "ja": "グリーンさんに会いに行きました。誰と行ったと思いますか。",
+              "sourceRef": "p.69 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：一定是跟玛丽一起去的。她跟格林挺熟的。",
+              "pinyin": "Yídìng shì gēn Mǎlì yìqǐ qù de. Tā gēn Gélín tǐng shú de.",
+              "ja": "きっとメアリーと行ったんですね。彼女はグリーンさんとかなり親しいですから。",
+              "sourceRef": "p.69 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：对了，我们还给格林带了一本书。",
+              "pinyin": "Duì le, wǒmen hái gěi Gélín dài le yì běn shū.",
+              "ja": "当たりです。グリーンさんに本も1冊持っていきました。",
+              "sourceRef": "p.69 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "跟谁一起",
+              "pinyin": "gēn shéi yìqǐ",
+              "ja": "誰と一緒に"
+            },
+            {
+              "zh": "挺熟的",
+              "pinyin": "tǐng shú de",
+              "ja": "とても親しい"
+            }
+          ],
+          "grammar": "「是跟谁一起去的」は同行者に焦点を当てます。",
+          "reason": "誰と訪ねたかを推測し、そのときの行動も付け加えます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-3",
+        "title": "3（3）",
+        "sentences": [
+          {
+            "zh": "护照不见了。",
+            "pinyin": "Hùzhào bú jiàn le.",
+            "ja": "パスポートが見当たりません。",
+            "sourceRef": "p.70 練習3 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：护照不见了。你猜我是在哪儿用的？",
+              "pinyin": "Hùzhào bú jiàn le. Nǐ cāi wǒ shì zài nǎr yòng de?",
+              "ja": "パスポートが見当たりません。どこで使ったと思いますか。",
+              "sourceRef": "p.70 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：一定是在宾馆用的。你还记得吗？柜台那儿挺忙的。",
+              "pinyin": "Yídìng shì zài bīnguǎn yòng de. Nǐ hái jìde ma? Guìtái nàr tǐng máng de.",
+              "ja": "きっとホテルで使ったんですよ。まだ覚えていますか。フロントはけっこう忙しそうでした。",
+              "sourceRef": "p.70 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：对，我去问问。",
+              "pinyin": "Duì, wǒ qù wènwen.",
+              "ja": "そうですね。聞きに行ってみます。",
+              "sourceRef": "p.70 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "护照",
+              "pinyin": "hùzhào",
+              "ja": "パスポート"
+            },
+            {
+              "zh": "宾馆",
+              "pinyin": "bīnguǎn",
+              "ja": "ホテル"
+            }
+          ],
+          "grammar": "「是……的」を使って、使った場所を確かめます。",
+          "reason": "最後にパスポートを使った場所を思い出す対話例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-4",
+        "title": "3（4）",
+        "sentences": [
+          {
+            "zh": "昨天我们去看京剧了。",
+            "pinyin": "Zuótiān wǒmen qù kàn Jīngjù le.",
+            "ja": "昨日、私たちは京劇を見に行きました。",
+            "sourceRef": "p.70 練習3 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：昨天我们去看京剧了。你猜票是在哪儿买的？",
+              "pinyin": "Zuótiān wǒmen qù kàn Jīngjù le. Nǐ cāi piào shì zài nǎr mǎi de?",
+              "ja": "昨日、京劇を見に行きました。チケットはどこで買ったと思いますか。",
+              "sourceRef": "p.70 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：一定是在剧场买的吧？那儿的京剧挺有名的。",
+              "pinyin": "Yídìng shì zài jùchǎng mǎi de ba? Nàr de Jīngjù tǐng yǒumíng de.",
+              "ja": "きっと劇場で買ったんでしょう。そこの京劇はとても有名ですから。",
+              "sourceRef": "p.70 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：对，我们还在剧场门口照了相。",
+              "pinyin": "Duì, wǒmen hái zài jùchǎng ménkǒu zhào le xiàng.",
+              "ja": "そうです。劇場の入り口で写真も撮りました。",
+              "sourceRef": "p.70 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "剧场",
+              "pinyin": "jùchǎng",
+              "ja": "劇場"
+            },
+            {
+              "zh": "照相",
+              "pinyin": "zhào xiàng",
+              "ja": "写真を撮る"
+            }
+          ],
+          "grammar": "「在哪儿买的」で購入場所を聞き、「还」で別の行動を足します。",
+          "reason": "京劇を見た経験とチケットについて会話する一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "昨天看京剧，同学们＿＿＿＿都去了。",
+            "pinyin": "Zuótiān kàn Jīngjù, tóngxuémen ＿＿＿＿ dōu qù le.",
+            "ja": "昨日の京劇にはクラスメートが＿＿＿＿みんな行きました。",
+            "sourceRef": "p.70 練習4 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "昨天看京剧，同学们差不多都去了。",
+              "pinyin": "Zuótiān kàn Jīngjù, tóngxuémen chàbuduō dōu qù le.",
+              "ja": "昨日の京劇にはクラスメートのほとんどが行きました。",
+              "sourceRef": "p.70 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "差不多都",
+              "pinyin": "chàbuduō dōu",
+              "ja": "ほとんど全員が"
+            }
+          ],
+          "grammar": "「差不多都」は全体に近いことを表します。",
+          "reason": "「都」の前に置いて、ほぼ全員という範囲を示します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "这小家伙＿＿＿＿是他的孩子，长得跟他一样。",
+            "pinyin": "Zhè xiǎojiāhuo ＿＿＿＿ shì tā de háizi, zhǎng de gēn tā yíyàng.",
+            "ja": "この子は＿＿＿＿彼の子どもです。彼にそっくりです。",
+            "sourceRef": "p.70 練習4 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这小家伙一定是他的孩子，长得跟他一样。",
+              "pinyin": "Zhè xiǎojiāhuo yídìng shì tā de háizi, zhǎng de gēn tā yíyàng.",
+              "ja": "この子はきっと彼の子どもです。彼にそっくりです。",
+              "sourceRef": "p.70 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "一定是",
+              "pinyin": "yídìng shì",
+              "ja": "きっと…だ"
+            }
+          ],
+          "grammar": "「一定是」は確信のある推測を表します。",
+          "reason": "顔立ちがそっくりという理由が続いています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-3",
+        "title": "4（3）",
+        "sentences": [
+          {
+            "zh": "坐公共汽车＿＿＿＿快的，就是等车时间太长。",
+            "pinyin": "Zuò gōnggòng qìchē ＿＿＿＿ kuài de, jiù shì děng chē shíjiān tài cháng.",
+            "ja": "バスは＿＿＿＿速いのですが、待ち時間が長すぎます。",
+            "sourceRef": "p.70 練習4 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "坐公共汽车挺快的，就是等车时间太长。",
+              "pinyin": "Zuò gōnggòng qìchē tǐng kuài de, jiù shì děng chē shíjiān tài cháng.",
+              "ja": "バスはけっこう速いのですが、待ち時間が長すぎます。",
+              "sourceRef": "p.70 練習4 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "挺快的",
+              "pinyin": "tǐng kuài de",
+              "ja": "けっこう速い"
+            }
+          ],
+          "grammar": "「挺＋形容詞＋的」で程度を表します。",
+          "reason": "乗ったあとは速いという評価を示します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-4",
+        "title": "4（4）",
+        "sentences": [
+          {
+            "zh": "你＿＿＿＿来，为什么现在就要走？",
+            "pinyin": "Nǐ ＿＿＿＿ lái, wèishénme xiànzài jiù yào zǒu?",
+            "ja": "＿＿＿＿来たところなのに、どうしてもう帰るんですか。",
+            "sourceRef": "p.70 練習4 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你刚来，为什么现在就要走？",
+              "pinyin": "Nǐ gāng lái, wèishénme xiànzài jiù yào zǒu?",
+              "ja": "来たばかりなのに、どうしてもう帰るんですか。",
+              "sourceRef": "p.70 練習4 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "刚来",
+              "pinyin": "gāng lái",
+              "ja": "来たばかり"
+            }
+          ],
+          "grammar": "「刚」は動作の直前性を示します。",
+          "reason": "来て間もないことと、もう帰ることが対比されています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-5",
+        "title": "4（5）",
+        "sentences": [
+          {
+            "zh": "他八点从家里出去的，可能到机场接朋友＿＿＿＿了。",
+            "pinyin": "Tā bā diǎn cóng jiā li chūqù de, kěnéng dào jīchǎng jiē péngyou ＿＿＿＿ le.",
+            "ja": "彼は8時に家を出ました。友達を迎えに空港へ＿＿＿＿のかもしれません。",
+            "sourceRef": "p.70 練習4 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他八点从家里出去的，可能到机场接朋友去了。",
+              "pinyin": "Tā bā diǎn cóng jiā li chūqù de, kěnéng dào jīchǎng jiē péngyou qù le.",
+              "ja": "彼は8時に家を出ました。友達を迎えに空港へ行ったのかもしれません。",
+              "sourceRef": "p.70 練習4 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "接朋友去",
+              "pinyin": "jiē péngyou qù",
+              "ja": "友達を迎えに行く"
+            }
+          ],
+          "grammar": "「動作＋去」はその目的で出かけることを表せます。",
+          "reason": "家を出て空港に向かったので「去」を使います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-6",
+        "title": "4（6）",
+        "sentences": [
+          {
+            "zh": "她好像哭了，你知道是什么＿＿＿＿吗？",
+            "pinyin": "Tā hǎoxiàng kū le, nǐ zhīdào shì shénme ＿＿＿＿ ma?",
+            "ja": "彼女は泣いたようです。何が＿＿＿＿か知っていますか。",
+            "sourceRef": "p.70 練習4 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "她好像哭了，你知道是什么原因吗？",
+              "pinyin": "Tā hǎoxiàng kū le, nǐ zhīdào shì shénme yuányīn ma?",
+              "ja": "彼女は泣いたようです。何が原因か知っていますか。",
+              "sourceRef": "p.70 練習4 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "什么原因",
+              "pinyin": "shénme yuányīn",
+              "ja": "何が原因か"
+            }
+          ],
+          "grammar": "「是什么原因」で事情の理由を尋ねます。",
+          "reason": "泣いた理由について聞いています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-7",
+        "title": "4（7）",
+        "sentences": [
+          {
+            "zh": "你看，小王买＿＿＿＿一个照相机。",
+            "pinyin": "Nǐ kàn, Xiǎo Wáng mǎi ＿＿＿＿ yí ge zhàoxiàngjī.",
+            "ja": "ほら、王さんがカメラを一つ買って＿＿＿＿。",
+            "sourceRef": "p.70 練習4 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你看，小王买来一个照相机。",
+              "pinyin": "Nǐ kàn, Xiǎo Wáng mǎi lái yí ge zhàoxiàngjī.",
+              "ja": "ほら、王さんがカメラを一つ買ってきました。",
+              "sourceRef": "p.70 練習4 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "买来",
+              "pinyin": "mǎi lái",
+              "ja": "買ってくる"
+            }
+          ],
+          "grammar": "方向補語「来」は話し手側への動きを示します。",
+          "reason": "「你看」と見せられるところにカメラが来ています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-8",
+        "title": "4（8）",
+        "sentences": [
+          {
+            "zh": "这个工厂生产的自行车很＿＿＿＿。",
+            "pinyin": "Zhè ge gōngchǎng shēngchǎn de zìxíngchē hěn ＿＿＿＿.",
+            "ja": "この工場が作る自転車はとても＿＿＿＿。",
+            "sourceRef": "p.70 練習4 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这个工厂生产的自行车很有名。",
+              "pinyin": "Zhè ge gōngchǎng shēngchǎn de zìxíngchē hěn yǒumíng.",
+              "ja": "この工場が作る自転車はとても有名です。",
+              "sourceRef": "p.70 練習4 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "很有名",
+              "pinyin": "hěn yǒumíng",
+              "ja": "とても有名だ"
+            }
+          ],
+          "grammar": "「有名」は「很」を伴って述語になります。",
+          "reason": "自転車の知名度を述べる文です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-9",
+        "title": "4（9）",
+        "sentences": [
+          {
+            "zh": "我们＿＿＿＿我生日那天他来我家做客。",
+            "pinyin": "Wǒmen ＿＿＿＿ wǒ shēngrì nà tiān tā lái wǒ jiā zuòkè.",
+            "ja": "私の誕生日に彼がうちに来ると、私たちは＿＿＿＿。",
+            "sourceRef": "p.70 練習4 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我们约定我生日那天他来我家做客。",
+              "pinyin": "Wǒmen yuēdìng wǒ shēngrì nà tiān tā lái wǒ jiā zuòkè.",
+              "ja": "私の誕生日に彼がうちに来ると約束しました。",
+              "sourceRef": "p.70 練習4 (9) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "约定",
+              "pinyin": "yuēdìng",
+              "ja": "約束する"
+            },
+            {
+              "zh": "做客",
+              "pinyin": "zuòkè",
+              "ja": "客として訪ねる"
+            }
+          ],
+          "grammar": "「约定」の後ろに決めた内容を続けます。",
+          "reason": "誕生日に来てもらう取り決めです。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-10",
+        "title": "4（10）",
+        "sentences": [
+          {
+            "zh": "你说这东西是＿＿＿＿，我看不太像。",
+            "pinyin": "Nǐ shuō zhè dōngxi shì ＿＿＿＿, wǒ kàn bú tài xiàng.",
+            "ja": "これは＿＿＿＿だと言いますが、私にはあまりそう見えません。",
+            "sourceRef": "p.70 練習4 (10)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你说这东西是名牌货，我看不太像。",
+              "pinyin": "Nǐ shuō zhè dōngxi shì míngpái huò, wǒ kàn bú tài xiàng.",
+              "ja": "これは有名ブランド品だと言いますが、私にはあまりそう見えません。",
+              "sourceRef": "p.70 練習4 (10) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "名牌货",
+              "pinyin": "míngpái huò",
+              "ja": "有名ブランド品"
+            }
+          ],
+          "grammar": "「是＋名詞」で品物の種類を示し、「不太像」で疑いを表します。",
+          "reason": "有名ブランド品らしく見えない、という意味になります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "昨天我去他房间的时候，你＿＿＿＿他正在干什么呢？",
+            "pinyin": "Zuótiān wǒ qù tā fángjiān de shíhou, nǐ ＿＿＿＿ tā zhèngzài gàn shénme ne?",
+            "ja": "昨日彼の部屋へ行ったとき、彼は何をしていたと＿＿＿＿？",
+            "sourceRef": "p.70 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（认为　觉得　猜　想）",
+            "pinyin": "rènwéi / juéde / cāi / xiǎng",
+            "ja": "…と考える／…と思う／推測して当てる／思う",
+            "sourceRef": "p.70 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "昨天我去他房间的时候，你猜他正在干什么呢？",
+              "pinyin": "Zuótiān wǒ qù tā fángjiān de shíhou, nǐ cāi tā zhèngzài gàn shénme ne?",
+              "ja": "昨日私が彼の部屋に行ったとき、彼は何をしていたと思いますか。",
+              "sourceRef": "p.70 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "你猜",
+              "pinyin": "nǐ cāi",
+              "ja": "当ててみてください"
+            }
+          ],
+          "grammar": "「你猜＋疑問文」で相手に推測を促します。",
+          "reason": "話し手が知っている出来事を当ててもらう場面です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "格林的新车真＿＿＿＿漂亮＿＿＿＿。",
+            "pinyin": "Gélín de xīn chē zhēn ＿＿＿＿ piàoliang ＿＿＿＿.",
+            "ja": "グリーンさんの新しい自転車は本当に＿＿＿＿きれい＿＿＿＿。",
+            "sourceRef": "p.70 練習5 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（非……不可　除了……以外　够……的　越……越……）",
+            "pinyin": "fēi…bùkě / chúle…yǐwài / gòu…de / yuè…yuè…",
+            "ja": "どうしても…する／…を除いて／かなり…だ／…すればするほど…",
+            "sourceRef": "p.70 練習5 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "格林的新车真够漂亮的。",
+              "pinyin": "Gélín de xīn chē zhēn gòu piàoliang de.",
+              "ja": "グリーンさんの新しい自転車は本当にきれいです。",
+              "sourceRef": "p.70 練習5 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "够漂亮的",
+              "pinyin": "gòu piàoliang de",
+              "ja": "かなりきれいだ"
+            }
+          ],
+          "grammar": "「够……的」は形容詞を挟んで程度を強めます。",
+          "reason": "二つの空欄で「漂亮」を挟むと、感想の文になります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "他来电话，告诉我有急事儿，叫我＿＿＿＿去他那儿。",
+            "pinyin": "Tā lái diànhuà, gàosu wǒ yǒu jíshìr, jiào wǒ ＿＿＿＿ qù tā nàr.",
+            "ja": "彼は電話で急用があると言って、＿＿＿＿自分のところへ来るよう私に言いました。",
+            "sourceRef": "p.71 練習5 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（一定　赶快　还是　到时候）",
+            "pinyin": "yídìng / gǎnkuài / háishi / dào shíhou",
+            "ja": "必ず／急いで／やはり／そのときになったら",
+            "sourceRef": "p.71 練習5 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他来电话，告诉我有急事儿，叫我赶快去他那儿。",
+              "pinyin": "Tā lái diànhuà, gàosu wǒ yǒu jíshìr, jiào wǒ gǎnkuài qù tā nàr.",
+              "ja": "彼は急用だと電話してきて、急いで自分のところへ来るよう私に言いました。",
+              "sourceRef": "p.71 練習5 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "有急事儿",
+              "pinyin": "yǒu jíshìr",
+              "ja": "急用がある"
+            },
+            {
+              "zh": "赶快去",
+              "pinyin": "gǎnkuài qù",
+              "ja": "急いで行く"
+            }
+          ],
+          "grammar": "「赶快」は動詞の前に置き、急ぐよう促します。",
+          "reason": "「急事儿」に対応して、行動の速さを求めています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿要好好儿休息。",
+            "pinyin": "＿＿＿＿ yào hǎohāor xiūxi.",
+            "ja": "＿＿＿＿なら、よく休む必要があります。",
+            "sourceRef": "p.71 練習5 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（不好的心脏　心脏不好　心脏）",
+            "pinyin": "bù hǎo de xīnzàng / xīnzàng bù hǎo / xīnzàng",
+            "ja": "調子の悪い心臓／心臓の調子が悪い／心臓",
+            "sourceRef": "p.71 練習5 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "心脏不好要好好儿休息。",
+              "pinyin": "Xīnzàng bù hǎo yào hǎohāor xiūxi.",
+              "ja": "心臓の調子が悪いときは、よく休む必要があります。",
+              "sourceRef": "p.71 練習5 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "心脏不好",
+              "pinyin": "xīnzàng bù hǎo",
+              "ja": "心臓の調子が悪い"
+            }
+          ],
+          "grammar": "「心脏不好」は主語と述語を備えた句で、後半の条件になります。",
+          "reason": "休息が必要になる状況を示せます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿车还是名牌呢。",
+            "pinyin": "＿＿＿＿ chē háishi míngpái ne.",
+            "ja": "＿＿＿＿自転車は有名ブランド品ですよ。",
+            "sourceRef": "p.71 練習5 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（他骑来的　他骑得　他骑的　他骑来得）",
+            "pinyin": "tā qí lái de / tā qí de / tā qí de / tā qí lái de",
+            "ja": "彼が乗ってきた（連体修飾）／彼が乗る（程度補語につなぐ形）／彼が乗る（連体修飾）／彼が乗ってくる（得を続けた形）",
+            "sourceRef": "p.71 練習5 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他骑来的车还是名牌呢。",
+              "pinyin": "Tā qí lái de chē háishi míngpái ne.",
+              "ja": "彼が乗ってきた自転車は有名ブランド品ですよ。",
+              "sourceRef": "p.71 練習5 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "骑来",
+              "pinyin": "qí lái",
+              "ja": "乗ってくる"
+            }
+          ],
+          "grammar": "「骑来」に「的」をつけると、後ろの「车」を修飾できます。",
+          "reason": "その場に乗ってきた自転車を指すなら「他骑来的」が合います。単に彼が乗る自転車を指す場面なら「他骑的」も使えます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿不太容易。",
+            "pinyin": "＿＿＿＿ bú tài róngyì.",
+            "ja": "＿＿＿＿のはあまり簡単ではありません。",
+            "sourceRef": "p.71 練習5 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（唱英文歌好　唱得好英文歌　唱好英文歌　唱英文歌唱得好）",
+            "pinyin": "chàng Yīngwén gē hǎo / chàng de hǎo Yīngwén gē / chàng hǎo Yīngwén gē / chàng Yīngwén gē chàng de hǎo",
+            "ja": "英語の歌を歌うのはよい／英語の歌を上手に歌える／英語の歌を上手に歌いあげる／英語の歌を上手に歌う",
+            "sourceRef": "p.71 練習5 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "唱好英文歌不太容易。",
+              "pinyin": "Chàng hǎo Yīngwén gē bú tài róngyì.",
+              "ja": "英語の歌を上手に歌うのはあまり簡単ではありません。",
+              "sourceRef": "p.71 練習5 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "唱好",
+              "pinyin": "chàng hǎo",
+              "ja": "うまく歌いあげる"
+            }
+          ],
+          "grammar": "「唱好」の「好」は仕上がりを表す結果補語です。",
+          "reason": "「唱好英文歌」という動詞句を、何が難しいのかを示す主語にできます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-7",
+        "title": "5（7）",
+        "sentences": [
+          {
+            "zh": "他们都喜欢＿＿＿＿。",
+            "pinyin": "Tāmen dōu xǐhuan ＿＿＿＿.",
+            "ja": "彼らはみな＿＿＿＿のが好きです。",
+            "sourceRef": "p.71 練習5 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（吃我做的饭　吃我做饭　吃我做得饭　吃饭）",
+            "pinyin": "chī wǒ zuò de fàn / chī wǒ zuò fàn / chī wǒ zuò de fàn / chī fàn",
+            "ja": "私の作るご飯を食べる／「食べる」と「私が食事を作る」を並べた形／得を使った形／食事をする",
+            "sourceRef": "p.71 練習5 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他们都喜欢吃我做的饭。",
+              "pinyin": "Tāmen dōu xǐhuan chī wǒ zuò de fàn.",
+              "ja": "彼らはみな、私の作るご飯を食べるのが好きです。",
+              "sourceRef": "p.71 練習5 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "我做的饭",
+              "pinyin": "wǒ zuò de fàn",
+              "ja": "私の作るご飯"
+            }
+          ],
+          "grammar": "「我做的」が「饭」を修飾し、「吃我做的饭」が「喜欢」の目的語になります。",
+          "reason": "「私の作るご飯」と特定する解答例です。食事一般を指すなら「吃饭」も文として成り立ちます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-8",
+        "title": "5（8）",
+        "sentences": [
+          {
+            "zh": "我去参加＿＿＿＿比赛。",
+            "pinyin": "Wǒ qù cānjiā ＿＿＿＿ bǐsài.",
+            "ja": "私は＿＿＿＿試合に出場します。",
+            "sourceRef": "p.71 練習5 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "（一个很重要的足球　重要的一个足球　一个足球很重要的　重要足球）",
+            "pinyin": "yí ge hěn zhòngyào de zúqiú / zhòngyào de yí ge zúqiú / yí ge zúqiú hěn zhòngyào de / zhòngyào zúqiú",
+            "ja": "とても重要な一つのサッカー／重要な一つのサッカー／一つのサッカーがとても重要だという形／重要・サッカー",
+            "sourceRef": "p.71 練習5 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我去参加一个很重要的足球比赛。",
+              "pinyin": "Wǒ qù cānjiā yí ge hěn zhòngyào de zúqiú bǐsài.",
+              "ja": "私はとても重要なサッカーの試合に出場します。",
+              "sourceRef": "p.71 練習5 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "很重要的足球比赛",
+              "pinyin": "hěn zhòngyào de zúqiú bǐsài",
+              "ja": "とても重要なサッカーの試合"
+            }
+          ],
+          "grammar": "「一个」で「足球比赛」を数え、「很重要的」が試合の性質を表します。",
+          "reason": "数量と修飾語を「足球比赛」の前に自然に置いた形になります。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "谈谈骑车的优点和缺点。",
+            "pinyin": "Tántan qí chē de yōudiǎn hé quēdiǎn.",
+            "ja": "自転車に乗ることの長所と短所について話してください。",
+            "sourceRef": "p.71 練習6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我觉得骑车上街挺方便，还能锻炼身体。",
+              "pinyin": "Wǒ juéde qí chē shàng jiē tǐng fāngbiàn, hái néng duànliàn shēntǐ.",
+              "ja": "自転車で街に出るとけっこう便利ですし、運動もできると思います。",
+              "sourceRef": "p.71 練習6 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "不过，下雨的时候不太方便，路上车多的时候也要小心。",
+              "pinyin": "Búguò, xià yǔ de shíhou bú tài fāngbiàn, lù shang chē duō de shíhou yě yào xiǎoxīn.",
+              "ja": "ただ、雨の日はあまり便利ではなく、道路に車が多いときは気をつける必要があります。",
+              "sourceRef": "p.71 練習6 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "挺方便",
+              "pinyin": "tǐng fāngbiàn",
+              "ja": "けっこう便利だ"
+            },
+            {
+              "zh": "锻炼身体",
+              "pinyin": "duànliàn shēntǐ",
+              "ja": "体を鍛える"
+            },
+            {
+              "zh": "小心",
+              "pinyin": "xiǎoxīn",
+              "ja": "気をつける"
+            }
+          ],
+          "grammar": "「还」で長所を足し、「不过」で短所や注意点に話を移せます。",
+          "reason": "便利さと運動という長所、雨の日と交通量という短所を挙げた一例です。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  }
+}

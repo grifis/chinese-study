@@ -1,0 +1,112 @@
+[
+  {
+    "id": "shuo7-quiz-1",
+    "prompt": "感嘆して「なんてきれいな自転車！」と言う文は？",
+    "options": [
+      "自行车在哪儿？",
+      "好漂亮的自行车！",
+      "我打算买自行车。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「好＋形容詞」で程度の高さと感嘆を表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "好漂亮的自行车！",
+      "pinyin": "Hǎo piàoliang de zìxíngchē!",
+      "ja": "なんてきれいな自転車でしょう！",
+      "sourceRef": "第7課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo7-quiz-2",
+    "prompt": "買った時刻や日にちを尋ねる文は？",
+    "options": [
+      "什么时候买的？",
+      "你在哪儿买的？",
+      "你要买什么？"
+    ],
+    "correctIndex": 0,
+    "explanation": "「什么时候」を使うと、すでに買ったことを前提に時を聞けます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "什么时候买的？",
+      "pinyin": "Shénme shíhou mǎi de?",
+      "ja": "いつ買ったのですか。",
+      "sourceRef": "第7課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo7-quiz-3",
+    "prompt": "話し手が部屋の中にいて、「部屋に入ってきて」と言うなら？",
+    "options": [
+      "你出屋去吧。",
+      "你下楼去吧。",
+      "你进屋来吧。"
+    ],
+    "correctIndex": 2,
+    "explanation": "「来」は話し手の方への方向を表し、「屋」は「进」と「来」の間に置きます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "你进屋来吧。",
+      "pinyin": "Nǐ jìn wū lái ba.",
+      "ja": "部屋に入ってきてください。",
+      "sourceRef": "第7課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo7-quiz-4",
+    "prompt": "「中国語を学び始めた」と言うには？",
+    "options": [
+      "他开始学汉语了。",
+      "他想买汉语书。",
+      "他刚从中国回来。"
+    ],
+    "correctIndex": 0,
+    "explanation": "「开始」の後ろに「学汉语」という動詞句を置きます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "他开始学汉语了。",
+      "pinyin": "Tā kāishǐ xué Hànyǔ le.",
+      "ja": "彼は中国語を学び始めました。",
+      "sourceRef": "第7課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo7-quiz-5",
+    "prompt": "「来たばかり」を表す語句は？",
+    "options": [
+      "赶快来",
+      "刚来",
+      "一定来"
+    ],
+    "correctIndex": 1,
+    "explanation": "「刚」は、動作が直前に起きたことを表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "他刚来。",
+      "pinyin": "Tā gāng lái.",
+      "ja": "彼は来たばかりです。",
+      "sourceRef": "第7課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]

@@ -23,7 +23,7 @@ export const lessonSchema = z.object({
   audio:z.object({title:nonempty,publisher:nonempty,officialPage:z.url().refine(url=>new URL(url).origin==='https://www.blcup.com','公式出版社のHTTPS URLが必要です'),sourceUrl:z.url().refine(url=>new URL(url).origin==='https://www.blcup.com'&&new URL(url).pathname.endsWith('.mp3'),'公式出版社のMP3 URLが必要です'),description:nonempty,verifiedAt:z.iso.date()}).strict().optional(),
   grammarGroups:z.array(z.object({number:z.number().int().positive(),title:nonempty,itemIds:z.array(nonempty).min(1),supplementIds:z.array(nonempty),explanation:z.array(nonempty).min(1)}).strict()),
   grammarSupplementIds:z.array(nonempty),
-  practiceGroups: z.array(z.object({number:z.number().int().positive(),title:nonempty,instruction:nonempty,itemIds:z.array(nonempty).min(1),wordBank:z.array(token).min(1).optional(),exampleSets:z.array(z.object({beforeItemId:nonempty,sentences:z.array(sentenceSchema).min(1)}).strict()).min(1).optional()}).strict()),
+  practiceGroups: z.array(z.object({number:z.number().int().positive(),title:nonempty,instruction:nonempty,itemIds:z.array(nonempty).min(1),wordBank:z.array(token).min(1).optional(),exampleSets:z.array(z.object({beforeItemId:nonempty,kind:z.literal('dialogue').optional(),sentences:z.array(sentenceSchema).min(1)}).strict()).min(1).optional()}).strict()),
   sources: z.array(z.object({file:nonempty,description:nonempty}).strict()).min(1),
   issues: z.array(z.object({id:nonempty,location:nonempty,message:nonempty,status:z.literal('needs-review')}).strict()),
   sections: z.object(Object.fromEntries(sectionKeys.map(k=>[k,z.array(itemSchema)])) as Record<SectionKey,z.ZodArray<typeof itemSchema>>).strict()

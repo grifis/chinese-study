@@ -25,6 +25,14 @@ for(const {lesson} of catalog){
   expect([...html.matchAll(/class="subquestion-number">([^<]+)/g)].map(m=>m[1])).toEqual(['（1）','（2）','（3）']);
   expect([...html.matchAll(/模範解答・解説を開く/g)]).toHaveLength(3);
  });
+ if(lesson.id==='shuo-hanyu-upper-lesson-7')it('会話の見本を題材から最後の発話まで書き換え矢印なしで表示する',()=>{
+  const {body}=render(Practice,{props:{lesson}});
+  const model=body.match(/<aside class="practice-model">([\s\S]*?)<\/aside>/)?.[1];
+  expect(model).toBeDefined();
+  expect(model).not.toContain('class="rewrite-arrow"');
+  expect([...model!.matchAll(/class="annotation"/g)]).toHaveLength(7);
+  expect(model!.indexOf('朋友送我一条裙子。')).toBeLessThan(model!.indexOf('B：我也喜欢她。'));
+ });
  it('大問の小問の欠落・重複・順序入れ替えを拒否する',()=>{
   for(const change of ['missing','duplicate','reorder']){
    const raw=structuredClone(lesson);

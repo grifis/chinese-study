@@ -14,9 +14,10 @@
 | 説漢語 上巻 第4課 | [我教你滑冰](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-4/) | [p.33–42](content/lessons/shuo-hanyu-upper-lesson-4/source/inventory.md) |
 | 説漢語 上巻 第5課 | [我跟你一起锻炼](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-5/) | [p.43–51](content/lessons/shuo-hanyu-upper-lesson-5/source/inventory.md) |
 | 説漢語 上巻 第6課 | [等车](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-6/) | [p.53–61](content/lessons/shuo-hanyu-upper-lesson-6/source/inventory.md) |
+| 説漢語 上巻 第7課 | [好漂亮的自行车](https://grifis.github.io/chinese-study/lessons/shuo-hanyu-upper-lesson-7/) | [p.62–71](content/lessons/shuo-hanyu-upper-lesson-7/source/inventory.md) |
 | 漢語会話301句 第26課 | [第26課](https://grifis.github.io/chinese-study/lessons/lesson-26/) | [p.52–60](content/lessons/lesson-26/source/inventory.md) |
 
-『説漢語 上巻』第1〜6課は出版社の公式音声付きです。公開時の確認結果は [検証記録](docs/validation.md) にあります。
+『説漢語 上巻』第1〜7課は出版社の公式音声付きです。公開時の確認結果は [検証記録](docs/validation.md) にあります。
 
 ## 起動
 
