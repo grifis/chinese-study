@@ -1,0 +1,3494 @@
+{
+  "schemaVersion": 1,
+  "id": "shuo-hanyu-upper-lesson-8",
+  "bookId": "shuo-hanyu-upper",
+  "number": 8,
+  "title": "我想她更喜欢跳舞",
+  "subtitle": "彼女はダンスの方が好きだと思う",
+  "book": "説漢語 上巻",
+  "grammarGroups": [
+    {
+      "number": 1,
+      "title": "听说有不少名演员上场呢",
+      "itemIds": [
+        "grammar-1"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「有不少名演员上场」では「不少名演员」が「有」に続き、同時に「上场」する人を示します。このように二つの動詞に関わる語を兼語といいます。"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "我骗过你吗",
+      "itemIds": [
+        "grammar-2-experience",
+        "grammar-2-completion"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "動詞の後ろの「过」は「〜したことがある」を表します。「没（有）＋動詞＋过」で経験を否定します。文末に「了」が付く用例では、文脈から動作の完了を読み取ります。"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "我既想跳舞，又想看演出",
+      "itemIds": [
+        "grammar-3"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「既A，又B」でAとBの両方が当てはまることを表します。「既A，也B」も使えます。"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "还是看演出吧",
+      "itemIds": [
+        "grammar-4"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「还是〜吧」は、いくつかの選択肢を考えて「やはり〜にしよう」と提案するときに使います。"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "就是那个眼睛大大的姑娘吗",
+      "itemIds": [
+        "grammar-5"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「大大的」のように重ねると、特徴が生き生きと伝わります。「干干净净」のようなAABB型もあり、使える形容詞は語ごとに決まっています。"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "怪不得呢",
+      "itemIds": [
+        "grammar-6"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "理由が分かって納得したら、「怪不得！」で「道理で！」と返せます。続けて、腑に落ちた事柄を言うこともできます。"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "想起来了",
+      "itemIds": [
+        "grammar-7"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「收起来」「包起来」は物をまとめて片づけたり包んだりする動きです。「想起来」は頭の中に記憶が戻ってきて「思い出す」です。"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "跳得是好",
+      "itemIds": [
+        "grammar-8"
+      ],
+      "supplementIds": [],
+      "explanation": [
+        "「是好」「是多」「是好听」の「是」を強く発音すると、「確かに〜だ」「本当に〜だ」と強調できます。"
+      ]
+    }
+  ],
+  "grammarSupplementIds": [],
+  "practiceGroups": [
+    {
+      "number": 1,
+      "title": "回答问题。",
+      "instruction": "以下の問いに答えなさい。",
+      "itemIds": [
+        "practice-1-1",
+        "practice-1-2",
+        "practice-1-3",
+        "practice-1-4"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "模仿例句改写句子。",
+      "instruction": "例にならって文を作りかえなさい。",
+      "itemIds": [
+        "practice-2-1",
+        "practice-2-2",
+        "practice-2-3",
+        "practice-2-4",
+        "practice-2-5",
+        "practice-2-6",
+        "practice-2-7",
+        "practice-2-8",
+        "practice-2-9",
+        "practice-2-10",
+        "practice-2-11",
+        "practice-2-12",
+        "practice-2-13",
+        "practice-2-14",
+        "practice-2-15",
+        "practice-2-16"
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-2-1",
+          "sentences": [
+            {
+              "zh": "今天的舞会你去吗？",
+              "pinyin": "Jīntiān de wǔhuì nǐ qù ma?",
+              "ja": "今日のダンスパーティーに行きますか。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "今天有舞会，你去吗？",
+              "pinyin": "Jīntiān yǒu wǔhuì, nǐ qù ma?",
+              "ja": "今日ダンスパーティーがあります。行きますか。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-2-5",
+          "sentences": [
+            {
+              "zh": "小王会说英语，也会说法语。",
+              "pinyin": "Xiǎo Wáng huì shuō Yīngyǔ, yě huì shuō Fǎyǔ.",
+              "ja": "王さんは英語が話せ、フランス語も話せます。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "小王既会说英语，又会说法语。",
+              "pinyin": "Xiǎo Wáng jì huì shuō Yīngyǔ, yòu huì shuō Fǎyǔ.",
+              "ja": "王さんは英語もフランス語も話せます。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-2-9",
+          "sentences": [
+            {
+              "zh": "房间打扫得很干净。",
+              "pinyin": "Fángjiān dǎsǎo de hěn gānjìng.",
+              "ja": "部屋はとてもきれいに掃除してあります。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "房间打扫得干干净净。",
+              "pinyin": "Fángjiān dǎsǎo de gāngānjìngjìng.",
+              "ja": "部屋はすっかりきれいに掃除してあります。",
+              "sourceRef": "p.80 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        },
+        {
+          "beforeItemId": "practice-2-13",
+          "sentences": [
+            {
+              "zh": "我正要去叫你，你就来了。",
+              "pinyin": "Wǒ zhèng yào qù jiào nǐ, nǐ jiù lái le.",
+              "ja": "ちょうど呼びに行こうとしたら、あなたが来ました。",
+              "sourceRef": "p.81 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "真巧（太巧了），我正要去叫你，你就来了。",
+              "pinyin": "Zhēn qiǎo (tài qiǎo le), wǒ zhèng yào qù jiào nǐ, nǐ jiù lái le.",
+              "ja": "なんて偶然でしょう。ちょうど呼びに行こうとしたら、あなたが来ました。",
+              "sourceRef": "p.81 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "昨天我去你家的时候，你出去了。",
+              "pinyin": "Zuótiān wǒ qù nǐ jiā de shíhou, nǐ chūqù le.",
+              "ja": "昨日あなたの家に行ったとき、あなたは出かけていました。",
+              "sourceRef": "p.81 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "真不巧（太不巧了），昨天我去你家的时候，你出去了。",
+              "pinyin": "Zhēn bù qiǎo (tài bù qiǎo le), zuótiān wǒ qù nǐ jiā de shíhou, nǐ chūqù le.",
+              "ja": "あいにく、昨日あなたの家に行ったとき、あなたは出かけていました。",
+              "sourceRef": "p.81 練習2 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "用指定词语完成对话。",
+      "instruction": "指定された語句を使って会話を完成させなさい。",
+      "itemIds": [
+        "practice-3-1",
+        "practice-3-2",
+        "practice-3-3",
+        "practice-3-4",
+        "practice-3-5",
+        "practice-3-6",
+        "practice-3-7",
+        "practice-3-8"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "根据指定内容，用下面的词语进行对话。",
+      "instruction": "指定された内容について、枠内の語句を使って会話をしなさい。",
+      "itemIds": [
+        "practice-4-1",
+        "practice-4-2",
+        "practice-4-3"
+      ],
+      "wordBank": [
+        {
+          "zh": "怪不得",
+          "pinyin": "guàibude",
+          "ja": "道理で"
+        },
+        {
+          "zh": "听说",
+          "pinyin": "tīngshuō",
+          "ja": "…だそうだ"
+        },
+        {
+          "zh": "又……又……",
+          "pinyin": "yòu…yòu…",
+          "ja": "…でもあり…でもある"
+        },
+        {
+          "zh": "不过",
+          "pinyin": "búguò",
+          "ja": "ただし"
+        },
+        {
+          "zh": "过",
+          "pinyin": "guo",
+          "ja": "…したことがある"
+        }
+      ],
+      "exampleSets": [
+        {
+          "beforeItemId": "practice-4-1",
+          "sentences": [
+            {
+              "zh": "A：她跳舞跳得真好！她一定学过许多年。",
+              "pinyin": "Tā tiào wǔ tiào de zhēn hǎo! Tā yídìng xué guo xǔduō nián.",
+              "ja": "彼女は踊りが本当に上手ですね！ きっと何年も習ったことがあるんでしょう。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：可不，她从八岁开始学习跳舞。听说她是跟一个有名的舞蹈家学的。",
+              "pinyin": "Kě bù, tā cóng bā suì kāishǐ xuéxí tiào wǔ. Tīngshuō tā shì gēn yí ge yǒumíng de wǔdǎojiā xué de.",
+              "ja": "そうですよ。8歳から踊りを習い始めたんです。有名な舞踊家に習ったそうですよ。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：怪不得呢，她跳得这么美。你知道吗？她钢琴弹得也很好。",
+              "pinyin": "Guàibude ne, tā tiào de zhème měi. Nǐ zhīdào ma? Tā gāngqín tán de yě hěn hǎo.",
+              "ja": "道理できれいに踊るわけですね。知っていますか。彼女はピアノもとても上手ですよ。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：知道，她也是那时候开始学的。",
+              "pinyin": "Zhīdào, tā yě shì nà shíhou kāishǐ xué de.",
+              "ja": "知っています。それもそのころに習い始めたんですよ。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：她又学跳舞，又学弹钢琴，还要上课，每天一定够紧张的。",
+              "pinyin": "Tā yòu xué tiào wǔ, yòu xué tán gāngqín, hái yào shàngkè, měitiān yídìng gòu jǐnzhāng de.",
+              "ja": "踊りもピアノも習って、授業にも出るとなると、毎日かなり忙しかったでしょうね。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：是的，不过她很聪明，学得都很好。",
+              "pinyin": "Shì de, búguò tā hěn cōngming, xué de dōu hěn hǎo.",
+              "ja": "ええ。でも彼女は賢いから、どれもよく身につけました。",
+              "sourceRef": "p.82 練習4 見本",
+              "origin": "textbook",
+              "status": "verified",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "kind": "dialogue"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "选择恰当的词语填空。",
+      "instruction": "枠内から適切な語句を選んで空欄を埋めなさい。",
+      "itemIds": [
+        "practice-5-1",
+        "practice-5-2",
+        "practice-5-3",
+        "practice-5-4",
+        "practice-5-5",
+        "practice-5-6"
+      ],
+      "wordBank": [
+        {
+          "zh": "那边",
+          "pinyin": "nàbiān",
+          "ja": "あちら"
+        },
+        {
+          "zh": "过",
+          "pinyin": "guo",
+          "ja": "…したことがある"
+        },
+        {
+          "zh": "意见",
+          "pinyin": "yìjiàn",
+          "ja": "意見"
+        },
+        {
+          "zh": "挨",
+          "pinyin": "ái",
+          "ja": "受ける"
+        },
+        {
+          "zh": "答应",
+          "pinyin": "dāying",
+          "ja": "承諾する"
+        },
+        {
+          "zh": "骗",
+          "pinyin": "piàn",
+          "ja": "だます"
+        },
+        {
+          "zh": "上场",
+          "pinyin": "shàng chǎng",
+          "ja": "登場する"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "根据下面的情景写（或说）一段短文（或对话）。",
+      "instruction": "以下の情景に基づき、短い文章を作りなさい（或いは会話をしなさい）。",
+      "itemIds": [
+        "practice-6"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "谈谈你们国家的老年人、年轻人、孩子们最喜欢的艺术形式。",
+      "instruction": "あなたの国の老人、若者、子供達に最も人気がある芸術形式について話しなさい。",
+      "itemIds": [
+        "practice-7"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "file": "source/inventory.md",
+      "description": "利用者提供の原本写真6枚（会話添付 p.73–83と単元扉）の照合表"
+    }
+  ],
+  "issues": [
+    {
+      "id": "annotation-review",
+      "location": "拼音・日本語訳・AI解答",
+      "message": "学習補足の専門家による校閲は未実施です。",
+      "status": "needs-review"
+    }
+  ],
+  "audio": {
+    "title": "第8課「我想她更喜欢跳舞」公式音声",
+    "publisher": "北京语言大学出版社",
+    "officialPage": "https://www.blcup.com/Res/ResInfo?rid=52119",
+    "sourceUrl": "https://www.blcup.com/File/Res3/15a663c3-f255-4735-897f-c26ee9cfbc7e.mp3",
+    "description": "出版社の「说汉语：日文注释本（上） 第八课」の音声です。",
+    "verifiedAt": "2026-12-24"
+  },
+  "sections": {
+    "text": [],
+    "dialogue": [
+      {
+        "id": "dialogue-1",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "今天晚上有文艺演出，你去不去看？",
+            "pinyin": "Jīntiān wǎnshang yǒu wényì yǎnchū, nǐ qù bu qù kàn?",
+            "ja": "今晩、文芸公演があります。見に行きますか。",
+            "sourceRef": "p.73 本文 発話1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-2",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我已经答应小岛一起去参加舞会了。",
+            "pinyin": "Wǒ yǐjīng dāying Xiǎodǎo yìqǐ qù cānjiā wǔhuì le.",
+            "ja": "もう小島さんと一緒にダンスパーティーに行く約束をしたんです。",
+            "sourceRef": "p.73 本文 発話2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-3",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "真遗憾！听说有不少名演员上场呢。",
+            "pinyin": "Zhēn yíhàn! Tīngshuō yǒu bù shǎo míng yǎnyuán shàng chǎng ne.",
+            "ja": "残念ですね。有名な俳優が大勢出演するそうですよ。",
+            "sourceRef": "p.73 本文 発話3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-4",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "真的吗？",
+            "pinyin": "Zhēn de ma?",
+            "ja": "本当ですか。",
+            "sourceRef": "p.73 本文 発話4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-5",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "当然，我骗过你吗？",
+            "pinyin": "Dāngrán, wǒ piàn guo nǐ ma?",
+            "ja": "もちろん。私があなたをだましたことがありますか。",
+            "sourceRef": "p.73 本文 発話5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-6",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我既想跳舞，又想看演出，怎么办呢？",
+            "pinyin": "Wǒ jì xiǎng tiào wǔ, yòu xiǎng kàn yǎnchū, zěnme bàn ne?",
+            "ja": "踊りたいし、公演も見たいし、どうしましょう。",
+            "sourceRef": "p.73 本文 発話6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-7",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "还是看演出吧。",
+            "pinyin": "Háishi kàn yǎnchū ba.",
+            "ja": "やっぱり公演を見たらどうですか。",
+            "sourceRef": "p.73 本文 発話7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-8",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我得跟小岛商量商量。",
+            "pinyin": "Wǒ děi gēn Xiǎodǎo shāngliang shāngliang.",
+            "ja": "小島さんにちょっと相談しないと。",
+            "sourceRef": "p.73 本文 発話8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-9",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "小岛是你的同屋吗？",
+            "pinyin": "Xiǎodǎo shì nǐ de tóngwū ma?",
+            "ja": "小島さんはあなたのルームメートですか。",
+            "sourceRef": "p.73 本文 発話9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-10",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "不，她住在隔壁。",
+            "pinyin": "Bù, tā zhù zài gébì.",
+            "ja": "いいえ、隣の部屋に住んでいます。",
+            "sourceRef": "p.73 本文 発話10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-11",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "哦，就是那个眼睛大大的姑娘吗？她喜欢跳舞？",
+            "pinyin": "Ò, jiù shì nà ge yǎnjing dàdà de gūniang ma? Tā xǐhuan tiào wǔ?",
+            "ja": "ああ、あの目がぱっちりした女の人ですか。踊るのが好きなんですか。",
+            "sourceRef": "p.73 本文 発話11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-12",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "对，她钢琴也弹得不错。",
+            "pinyin": "Duì, tā gāngqín yě tán de búcuò.",
+            "ja": "ええ、ピアノもなかなか上手です。",
+            "sourceRef": "p.73 本文 発話12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-13",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "她既喜欢跳舞，又会弹钢琴，我想她一定也喜欢看文艺演出。",
+            "pinyin": "Tā jì xǐhuan tiào wǔ, yòu huì tán gāngqín, wǒ xiǎng tā yídìng yě xǐhuan kàn wényì yǎnchū.",
+            "ja": "踊るのが好きでピアノも弾けるなら、きっと文芸公演を見るのも好きだと思います。",
+            "sourceRef": "p.74 本文 発話13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-14",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我想她更喜欢跳舞。",
+            "pinyin": "Wǒ xiǎng tā gèng xǐhuan tiào wǔ.",
+            "ja": "彼女は踊る方が好きだと思います。",
+            "sourceRef": "p.74 本文 発話14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-15",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "为什么？",
+            "pinyin": "Wèi shénme?",
+            "ja": "なぜですか。",
+            "sourceRef": "p.74 本文 発話15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-16",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "她妈妈以前是舞蹈演员，她常常跟妈妈学跳舞。",
+            "pinyin": "Tā māma yǐqián shì wǔdǎo yǎnyuán, tā chángcháng gēn māma xué tiào wǔ.",
+            "ja": "お母さんが以前ダンサーで、彼女はよくお母さんに踊りを習っていました。",
+            "sourceRef": "p.74 本文 発話16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-17",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "怪不得呢。想起来了，我看过她跳舞，跳得是好。",
+            "pinyin": "Guàibude ne. Xiǎng qǐlai le, wǒ kàn guo tā tiào wǔ, tiào de shì hǎo.",
+            "ja": "なるほどね。思い出しました。彼女が踊るのを見たことがあります。本当に上手でした。",
+            "sourceRef": "p.74 本文 発話17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-18",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "我们现在就去问问她，听听她的意见。",
+            "pinyin": "Wǒmen xiànzài jiù qù wènwen tā, tīngting tā de yìjiàn.",
+            "ja": "今すぐ彼女に聞きに行って、意見を聞いてみましょう。",
+            "sourceRef": "p.74 本文 発話18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-19",
+        "title": "A",
+        "sentences": [
+          {
+            "zh": "瞧，那是谁来了？",
+            "pinyin": "Qiáo, nà shì shéi lái le?",
+            "ja": "ほら、あそこに来たのは誰でしょう。",
+            "sourceRef": "p.74 本文 発話19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dialogue-20",
+        "title": "B",
+        "sentences": [
+          {
+            "zh": "太巧了，正是她！",
+            "pinyin": "Tài qiǎo le, zhèng shì tā!",
+            "ja": "すごい偶然、ちょうど彼女です！",
+            "sourceRef": "p.74 本文 発話20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "grammar-1",
+        "title": "兼語文",
+        "sentences": [
+          {
+            "zh": "我有好几个同学都在北京。",
+            "pinyin": "Wǒ yǒu hǎo jǐ ge tóngxué dōu zài Běijīng.",
+            "ja": "私のクラスメートは何人も北京にいます。",
+            "sourceRef": "p.76 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "小岛请我去跳舞。",
+            "pinyin": "Xiǎodǎo qǐng wǒ qù tiào wǔ.",
+            "ja": "小島さんは私を踊りに誘いました。",
+            "sourceRef": "p.76 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我们选她做我们大家的代表。",
+            "pinyin": "Wǒmen xuǎn tā zuò wǒmen dàjiā de dàibiǎo.",
+            "ja": "私たちは彼女を全員の代表に選びました。",
+            "sourceRef": "p.76 注釈1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「请我去跳舞」の「我」は誘われる人であり、踊りに行く人でもあります。",
+        "sourceRef": "p.76 注釈1",
+        "textbookExplanation": "“听说”的宾语是一个带“有”的兼语句，表示存在。另外，兼语句还有表示使令意义的，第一个动词一般用“请”“让”“叫”“使”等；还有表示称谓或认定意义的，第一个动词一般用“叫”“选”“认”等。",
+        "textbookJapanese": "“听说”の目的語は“有”を伴う兼語文で、存在を表す。ほかに使役の意味を持つ兼語文もあり、最初の動詞にはふつう“请”“让”“叫”“使”などを用いる。そのほかに、呼称或いは認定の意味を持つ兼語文もある。その最初の動詞にはふつう“叫”“选”“认”などを用いる。"
+      },
+      {
+        "id": "grammar-2-experience",
+        "title": "過去の経験",
+        "sentences": [
+          {
+            "zh": "以前我没去过长城。",
+            "pinyin": "Yǐqián wǒ méi qù guo Chángchéng.",
+            "ja": "以前は万里の長城に行ったことがありませんでした。",
+            "sourceRef": "p.76 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我小时候学过一点儿汉语。",
+            "pinyin": "Wǒ xiǎoshíhou xué guo yìdiǎnr Hànyǔ.",
+            "ja": "子どものころ中国語を少し習ったことがあります。",
+            "sourceRef": "p.76 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「学过一点儿汉语」では目的語が「过」の後ろに続きます。",
+        "sourceRef": "p.76 注釈2",
+        "textbookExplanation": "“动词＋过”表示曾经有过某种经历，所以只能用于过去，否定式是“没（有）＋动词＋过”。如果有宾语，宾语在“过”后边。句中常有“从前”“以前”“过去”等时间词做状语。",
+        "textbookJapanese": "“動詞＋过”はかつてある種の経験をしたことを表す。そのため過去のことについてしか用いられない。否定形は“没（有）＋動詞＋过”である。目的語がある場合は“过”の後に置く。文中によく“从前”“以前”“过去”などの時間詞があり、連用修飾語の働きをしている。"
+      },
+      {
+        "id": "grammar-2-completion",
+        "title": "動作の完了",
+        "sentences": [
+          {
+            "zh": "你吃过饭了吗？",
+            "pinyin": "Nǐ chī guo fàn le ma?",
+            "ja": "もう食事をしましたか。",
+            "sourceRef": "p.77 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "这个电影我看过了，不想再看了。",
+            "pinyin": "Zhè ge diànyǐng wǒ kàn guo le, bù xiǎng zài kàn le.",
+            "ja": "この映画はもう見たので、もう一度は見たくありません。",
+            "sourceRef": "p.77 注釈2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「吃过饭了吗？」は食事が済んだかを尋ねています。",
+        "sourceRef": "p.77 注釈2",
+        "textbookExplanation": "如果句中用了表示经验的“过”，就不再用语气助词“了”。如果语气助词“了”前有“过”，这个“过”就不是表示经验的，而是表示动作完成的，相当于动态助词“了”。",
+        "textbookJapanese": "経験を表す“过”を用いる時は、さらに語気助詞の“了”を用いることはできない。もし語気助詞の“了”の前に“过”があれば、それは過去の経験を表すものではなくて、動作が完了したことを表す動態助詞の“了”に相当するものである。"
+      },
+      {
+        "id": "grammar-3",
+        "title": "二つのことを並べる",
+        "sentences": [
+          {
+            "zh": "那个演员既漂亮，又演得好。",
+            "pinyin": "Nà ge yǎnyuán jì piàoliang, yòu yǎn de hǎo.",
+            "ja": "あの俳優はきれいで、演技も上手です。",
+            "sourceRef": "p.77 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我既不会抽烟，也不会喝酒。",
+            "pinyin": "Wǒ jì bú huì chōu yān, yě bú huì hē jiǔ.",
+            "ja": "私はたばこも吸えませんし、お酒も飲めません。",
+            "sourceRef": "p.77 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "这次到中国，我既学了汉语，又游览了不少名胜古迹。",
+            "pinyin": "Zhè cì dào Zhōngguó, wǒ jì xué le Hànyǔ, yòu yóulǎn le bù shǎo míngshèng gǔjì.",
+            "ja": "今回中国に来て、中国語を学び、名所旧跡もたくさん見て回りました。",
+            "sourceRef": "p.77 注釈3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "（2）のように、並べる二つの内容がどちらも否定でも使えます。",
+        "sourceRef": "p.77 注釈3",
+        "textbookExplanation": "“既……又（也）……”可以连接并列关系的词，也可以连接并列关系的短语。",
+        "textbookJapanese": "“既……又（也）……”は並列関係の語句または句節を接続することができる。"
+      },
+      {
+        "id": "grammar-4",
+        "title": "比較して選ぶ",
+        "sentences": [
+          {
+            "zh": "A：咱们明天去看足球比赛好吗？",
+            "pinyin": "Zánmen míngtiān qù kàn zúqiú bǐsài hǎo ma?",
+            "ja": "明日サッカーの試合を見に行きませんか。",
+            "sourceRef": "p.77 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：还是星期天去吧，明天我得去公司。",
+            "pinyin": "Háishi xīngqītiān qù ba, míngtiān wǒ děi qù gōngsī.",
+            "ja": "やはり日曜に行きましょう。明日は会社へ行かないといけません。",
+            "sourceRef": "p.77 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：听说颐和园现在有很多荷花，咱们星期天去看荷花吧！",
+            "pinyin": "Tīngshuō Yíhéyuán xiànzài yǒu hěn duō héhuā, zánmen xīngqītiān qù kàn héhuā ba!",
+            "ja": "頤和園には今ハスの花がたくさんあるそうです。日曜に見に行きましょう！",
+            "sourceRef": "p.77 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：看荷花还是去圆明园吧！",
+            "pinyin": "Kàn héhuā háishi qù Yuánmíng Yuán ba!",
+            "ja": "ハスの花を見るなら、やっぱり円明園に行きましょう！",
+            "sourceRef": "p.77 注釈4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「明日は会社に行く」という事情を考えて、日曜を選んでいます。",
+        "sourceRef": "p.77 注釈4",
+        "textbookExplanation": "副词“还是”可以表示通过比较而有所选择。",
+        "textbookJapanese": "副詞の“还是”は比較を通じて選択することを表す。"
+      },
+      {
+        "id": "grammar-5",
+        "title": "形容詞の重ね型",
+        "sentences": [
+          {
+            "zh": "那棵高高的树上有一只雪白的小鸟。",
+            "pinyin": "Nà kē gāogāo de shù shang yǒu yì zhī xuěbái de xiǎoniǎo.",
+            "ja": "あの高い木の上に真っ白な小鳥が一羽います。",
+            "sourceRef": "p.78 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "我要穿得漂漂亮亮的，高高兴兴地过新年。",
+            "pinyin": "Wǒ yào chuān de piàopiaoliàngliàng de, gāogāoxìngxìng de guò xīnnián.",
+            "ja": "きれいに着飾って、楽しく新年を過ごします。",
+            "sourceRef": "p.78 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "那间屋子干干净净的，舒服极了。",
+            "pinyin": "Nà jiān wūzi gāngānjìngjìng de, shūfu jí le.",
+            "ja": "あの部屋はすっかりきれいで、とても居心地がいいです。",
+            "sourceRef": "p.78 注釈5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「高高的」は木の様子を描写し、「高高兴兴地」は新年を過ごす様子を表します。",
+        "sourceRef": "p.78 注釈5",
+        "textbookExplanation": "形容词可以重叠使用，单音节形容词的重叠式是“AA”，双音节形容词的重叠式是“AABB”。形容词重叠做定语和谓语具有描写作用，做状语和补语可以表示程度深。\n能重叠的形容词大多是日常生活中常用的，但有些形容词不能重叠，如“美丽”“困难”“重要”等。",
+        "textbookJapanese": "形容詞は重ねることができる。単音節形容詞の重ね型は“AA”で、二音節形容詞の重ね型は“AABB”である。形容詞の重ね型が連体修飾語や述語になる場合は描写性が増し、連用修飾語や補語になる場合は程度の高いことを表す。\n重ね型になれる形容詞の大部分は日常生活の中でよく用いられているものである。重ね型を作らない形容詞もある。例えば“美丽”“困难”“重要”など。"
+      },
+      {
+        "id": "grammar-6",
+        "title": "理由に納得する",
+        "sentences": [
+          {
+            "zh": "怪不得发音这么好呢，原来他在中国学过汉语。",
+            "pinyin": "Guàibude fāyīn zhème hǎo ne, yuánlái tā zài Zhōngguó xué guo Hànyǔ.",
+            "ja": "道理で発音がこんなにいいんですね。中国で中国語を習ったことがあったんですね。",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：小李住院了。",
+            "pinyin": "Xiǎo Lǐ zhù yuàn le.",
+            "ja": "李さんが入院しました。",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：怪不得这几天没见到他。",
+            "pinyin": "Guàibude zhè jǐ tiān méi jiàndào tā.",
+            "ja": "道理でここ数日、見かけなかったんですね。",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：今天真凉快！",
+            "pinyin": "Jīntiān zhēn liángkuai!",
+            "ja": "今日は本当に涼しいですね！",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：昨天晚上下雨了。",
+            "pinyin": "Zuótiān wǎnshang xià yǔ le.",
+            "ja": "昨夜、雨が降りましたよ。",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：怪不得呢。",
+            "pinyin": "Guàibude ne.",
+            "ja": "道理で。",
+            "sourceRef": "p.78–79 注釈6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "（1）は「原来」以下で理由を知り、（2）（3）は相手の言葉を聞いて納得しています。",
+        "sourceRef": "p.78–79 注釈6",
+        "textbookExplanation": "表示明白了某一事实或情况发生的原因，不再觉得奇怪。前后常有表示原因的语句。",
+        "textbookJapanese": "ある事実或いは状況の発生した原因がわかり、納得したことを表す。前後に原因を表す語句や文があることが多い。"
+      },
+      {
+        "id": "grammar-7",
+        "title": "集める動きと記憶の回復",
+        "sentences": [
+          {
+            "zh": "请你把这些东西收起来，我要在这儿看一会儿书。",
+            "pinyin": "Qǐng nǐ bǎ zhèxiē dōngxi shōu qǐlai, wǒ yào zài zhèr kàn yíhuìr shū.",
+            "ja": "これらの物を片づけてください。ここで少し本を読みたいので。",
+            "sourceRef": "p.79 注釈7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "他把那几本书包起来了。",
+            "pinyin": "Tā bǎ nà jǐ běn shū bāo qǐlai le.",
+            "ja": "彼はあの数冊の本を包みました。",
+            "sourceRef": "p.79 注釈7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "どちらも「把」で、片づけたり包んだりする対象を動詞の前に示しています。",
+        "sourceRef": "p.79 注釈7",
+        "textbookExplanation": "“起来”充当趋向补语，可以表示通过动作使事物由分散到集中。“想起来”是使记忆恢复，使记忆中的事物又集中到脑海中的意思。",
+        "textbookJapanese": "“起来”は方向補語になる場合、物事が動作によって、分散している状態から集中してくることを表す。“想起来”は記憶を回復させて、記憶の中の物事をまた頭の中に集中させることを意味している。"
+      },
+      {
+        "id": "grammar-8",
+        "title": "肯定を強める「是」",
+        "sentences": [
+          {
+            "zh": "她钢琴弹得是不错，我听过。",
+            "pinyin": "Tā gāngqín tán de shì búcuò, wǒ tīng guo.",
+            "ja": "彼女はピアノが本当に上手です。聴いたことがあります。",
+            "sourceRef": "p.79 注釈8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "北京的自行车是多。",
+            "pinyin": "Běijīng de zìxíngchē shì duō.",
+            "ja": "北京の自転車は確かに多いです。",
+            "sourceRef": "p.79 注釈8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "这首歌儿是好听，我很喜欢。",
+            "pinyin": "Zhè shǒu gēr shì hǎotīng, wǒ hěn xǐhuan.",
+            "ja": "この歌は本当にいい曲で、とても好きです。",
+            "sourceRef": "p.79 注釈8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "「是」を強く読むことで、自分もそう思うとしっかり肯定できます。",
+        "sourceRef": "p.79 注釈8",
+        "textbookExplanation": "“是”可以表示肯定，有“的确”“实在”的意思。当“是＋形容词”中的形容词没有修饰语时，“是”一般都重读。",
+        "textbookJapanese": "“是”は肯定を表し、「確かに」「じつに」という意味を持つ。“是＋形容詞”の中の形容詞に修飾語がない場合、“是”はふつう強く読む。"
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "word-1",
+        "title": "1",
+        "sentences": [
+          {
+            "zh": "文艺",
+            "pinyin": "wényì",
+            "ja": "文学と芸術",
+            "sourceRef": "p.74 生词1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-2",
+        "title": "2",
+        "sentences": [
+          {
+            "zh": "跳舞",
+            "pinyin": "tiào wǔ",
+            "ja": "ダンス（をする）",
+            "sourceRef": "p.74 生词2",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-3",
+        "title": "3",
+        "sentences": [
+          {
+            "zh": "演出",
+            "pinyin": "yǎnchū",
+            "ja": "上演する",
+            "sourceRef": "p.74 生词3",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-4",
+        "title": "4",
+        "sentences": [
+          {
+            "zh": "答应",
+            "pinyin": "dāying",
+            "ja": "承諾する",
+            "sourceRef": "p.74 生词4",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-5",
+        "title": "5",
+        "sentences": [
+          {
+            "zh": "参加",
+            "pinyin": "cānjiā",
+            "ja": "参加する",
+            "sourceRef": "p.74 生词5",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "舞会",
+            "pinyin": "wǔhuì",
+            "ja": "ダンスパーティー",
+            "sourceRef": "p.74 生词6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "演员",
+            "pinyin": "yǎnyuán",
+            "ja": "俳優",
+            "sourceRef": "p.75 生词7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-8",
+        "title": "8",
+        "sentences": [
+          {
+            "zh": "上场",
+            "pinyin": "shàng chǎng",
+            "ja": "登場する、出演する",
+            "sourceRef": "p.75 生词8",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-9",
+        "title": "9",
+        "sentences": [
+          {
+            "zh": "骗",
+            "pinyin": "piàn",
+            "ja": "だます",
+            "sourceRef": "p.75 生词9",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-10",
+        "title": "10",
+        "sentences": [
+          {
+            "zh": "既……又……",
+            "pinyin": "jì…yòu…",
+            "ja": "…もするし…もする",
+            "sourceRef": "p.75 生词10",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-11",
+        "title": "11",
+        "sentences": [
+          {
+            "zh": "跟",
+            "pinyin": "gēn",
+            "ja": "…と",
+            "sourceRef": "p.75 生词11",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "介"
+      },
+      {
+        "id": "word-12",
+        "title": "12",
+        "sentences": [
+          {
+            "zh": "商量",
+            "pinyin": "shāngliang",
+            "ja": "相談する",
+            "sourceRef": "p.75 生词12",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-13",
+        "title": "13",
+        "sentences": [
+          {
+            "zh": "同屋",
+            "pinyin": "tóngwū",
+            "ja": "ルームメート",
+            "sourceRef": "p.75 生词13",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-14",
+        "title": "14",
+        "sentences": [
+          {
+            "zh": "隔壁",
+            "pinyin": "gébì",
+            "ja": "隣室",
+            "sourceRef": "p.75 生词14",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-15",
+        "title": "15",
+        "sentences": [
+          {
+            "zh": "哦",
+            "pinyin": "ò",
+            "ja": "納得の意を表す感動詞",
+            "sourceRef": "p.75 生词15",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "嘆"
+      },
+      {
+        "id": "word-16",
+        "title": "16",
+        "sentences": [
+          {
+            "zh": "姑娘",
+            "pinyin": "gūniang",
+            "ja": "娘、若い女性、未婚の女",
+            "sourceRef": "p.75 生词16",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-17",
+        "title": "17",
+        "sentences": [
+          {
+            "zh": "钢琴",
+            "pinyin": "gāngqín",
+            "ja": "ピアノ",
+            "sourceRef": "p.75 生词17",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-18",
+        "title": "18",
+        "sentences": [
+          {
+            "zh": "弹",
+            "pinyin": "tán",
+            "ja": "弾く",
+            "sourceRef": "p.75 生词18",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "動"
+      },
+      {
+        "id": "word-19",
+        "title": "19",
+        "sentences": [
+          {
+            "zh": "为什么",
+            "pinyin": "wèi shénme",
+            "ja": "なぜ、どうして",
+            "sourceRef": "p.75 生词19",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      },
+      {
+        "id": "word-20",
+        "title": "20",
+        "sentences": [
+          {
+            "zh": "舞蹈",
+            "pinyin": "wǔdǎo",
+            "ja": "ダンス",
+            "sourceRef": "p.75 生词20",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-21",
+        "title": "21",
+        "sentences": [
+          {
+            "zh": "怪不得",
+            "pinyin": "guàibude",
+            "ja": "道理で",
+            "sourceRef": "p.75 生词21",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-22",
+        "title": "22",
+        "sentences": [
+          {
+            "zh": "意见",
+            "pinyin": "yìjiàn",
+            "ja": "意見",
+            "sourceRef": "p.75 生词22",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "名"
+      },
+      {
+        "id": "word-23",
+        "title": "23",
+        "sentences": [
+          {
+            "zh": "巧",
+            "pinyin": "qiǎo",
+            "ja": "ちょうど都合よく",
+            "sourceRef": "p.75 生词23",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "形"
+      },
+      {
+        "id": "word-24",
+        "title": "24",
+        "sentences": [
+          {
+            "zh": "正",
+            "pinyin": "zhèng",
+            "ja": "正に…である",
+            "sourceRef": "p.75 生词24",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook",
+        "wordClass": "副"
+      },
+      {
+        "id": "word-proper-1",
+        "title": "固有名詞 1",
+        "sentences": [
+          {
+            "zh": "小岛",
+            "pinyin": "Xiǎodǎo",
+            "ja": "小島（人名）",
+            "sourceRef": "p.75 专名1",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "meaningOrigin": "textbook"
+      }
+    ],
+    "replacements": [],
+    "expansion": [],
+    "practice": [
+      {
+        "id": "practice-1-1",
+        "title": "1（1）",
+        "sentences": [
+          {
+            "zh": "你经常看文艺演出吗？是外国的还是你们国家的？",
+            "pinyin": "Nǐ jīngcháng kàn wényì yǎnchū ma? Shì wàiguó de háishi nǐmen guójiā de?",
+            "ja": "よく文芸公演を見ますか。外国の公演ですか、それとも自分の国の公演ですか。",
+            "sourceRef": "p.80 練習1 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我经常看文艺演出，大多是我们国家的。",
+              "pinyin": "Wǒ jīngcháng kàn wényì yǎnchū, dàduō shì wǒmen guójiā de.",
+              "ja": "よく見ます。ほとんどは自分の国の公演です。",
+              "sourceRef": "p.80 練習1 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "大多",
+              "pinyin": "dàduō",
+              "ja": "大部分"
+            }
+          ],
+          "grammar": "「是……的」の「的」はここでは前に出た「公演」を受けています。",
+          "reason": "頻度とどこの国の公演かを答える一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-2",
+        "title": "1（2）",
+        "sentences": [
+          {
+            "zh": "你最喜欢看什么文艺演出？",
+            "pinyin": "Nǐ zuì xǐhuan kàn shénme wényì yǎnchū?",
+            "ja": "どんな文芸公演を見るのがいちばん好きですか。",
+            "sourceRef": "p.80 練習1 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我最喜欢看舞蹈演出。",
+              "pinyin": "Wǒ zuì xǐhuan kàn wǔdǎo yǎnchū.",
+              "ja": "ダンス公演を見るのがいちばん好きです。",
+              "sourceRef": "p.80 練習1 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "舞蹈演出",
+              "pinyin": "wǔdǎo yǎnchū",
+              "ja": "ダンス公演"
+            }
+          ],
+          "grammar": "「最喜欢＋動詞句」で一番好きなことを述べます。",
+          "reason": "好きな公演の種類を挙げる一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-3",
+        "title": "1（3）",
+        "sentences": [
+          {
+            "zh": "你最喜欢什么艺术，音乐、舞蹈还是绘画？",
+            "pinyin": "Nǐ zuì xǐhuan shénme yìshù, yīnyuè, wǔdǎo háishi huìhuà?",
+            "ja": "音楽、ダンス、絵画のうち、どの芸術がいちばん好きですか。",
+            "sourceRef": "p.80 練習1 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我最喜欢音乐，尤其喜欢听钢琴曲。",
+              "pinyin": "Wǒ zuì xǐhuan yīnyuè, yóuqí xǐhuan tīng gāngqínqǔ.",
+              "ja": "音楽がいちばん好きで、特にピアノ曲を聴くのが好きです。",
+              "sourceRef": "p.80 練習1 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "尤其",
+              "pinyin": "yóuqí",
+              "ja": "とりわけ"
+            }
+          ],
+          "grammar": "「最」で一番を示し、「尤其」で好みを具体化します。",
+          "reason": "選択肢から音楽を選んだ一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-1-4",
+        "title": "1（4）",
+        "sentences": [
+          {
+            "zh": "在艺术方面，你什么最拿手？你参加过比赛吗？",
+            "pinyin": "Zài yìshù fāngmiàn, nǐ shénme zuì náshǒu? Nǐ cānjiā guo bǐsài ma?",
+            "ja": "芸術では何がいちばん得意ですか。コンクールに参加したことはありますか。",
+            "sourceRef": "p.80 練習1 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我最拿手的是弹钢琴。我参加过一次钢琴比赛。",
+              "pinyin": "Wǒ zuì náshǒu de shì tán gāngqín. Wǒ cānjiā guo yí cì gāngqín bǐsài.",
+              "ja": "いちばん得意なのはピアノです。ピアノコンクールに一度参加したことがあります。",
+              "sourceRef": "p.80 練習1 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "最拿手",
+              "pinyin": "zuì náshǒu",
+              "ja": "いちばん得意"
+            },
+            {
+              "zh": "参加过",
+              "pinyin": "cānjiā guo",
+              "ja": "参加したことがある"
+            }
+          ],
+          "grammar": "「动词＋过」で経験を述べられます。",
+          "reason": "得意なことと出場経験の両方を答える一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-1",
+        "title": "2（1）",
+        "sentences": [
+          {
+            "zh": "我们去参观那儿的展览，好吗？",
+            "pinyin": "Wǒmen qù cānguān nàr de zhǎnlǎn, hǎo ma?",
+            "ja": "そこの展覧会を見に行きませんか。",
+            "sourceRef": "p.80 練習2 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "那儿有展览，我们去参观，好吗？",
+              "pinyin": "Nàr yǒu zhǎnlǎn, wǒmen qù cānguān, hǎo ma?",
+              "ja": "そこで展覧会があります。見に行きませんか。",
+              "sourceRef": "p.80 練習2 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "参观展览",
+              "pinyin": "cānguān zhǎnlǎn",
+              "ja": "展覧会を見に行く"
+            }
+          ],
+          "grammar": "「場所・時＋有＋出来事」で場面を先に示します。",
+          "reason": "展覧会があることを先に述べてから誘います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-2",
+        "title": "2（2）",
+        "sentences": [
+          {
+            "zh": "你看不看学校演的电影？",
+            "pinyin": "Nǐ kàn bu kàn xuéxiào yǎn de diànyǐng?",
+            "ja": "学校で上映する映画を見ますか。",
+            "sourceRef": "p.80 練習2 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "学校有电影放映，你看不看？",
+              "pinyin": "Xuéxiào yǒu diànyǐng fàngyìng, nǐ kàn bu kàn?",
+              "ja": "学校で映画上映があります。見ますか。",
+              "sourceRef": "p.80 練習2 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "电影放映",
+              "pinyin": "diànyǐng fàngyìng",
+              "ja": "映画上映"
+            }
+          ],
+          "grammar": "「場所・時＋有＋出来事」で場面を先に示します。",
+          "reason": "学校で映画上映があると先に示します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-3",
+        "title": "2（3）",
+        "sentences": [
+          {
+            "zh": "昨天电视里的京剧你看了吗？",
+            "pinyin": "Zuótiān diànshì li de Jīngjù nǐ kàn le ma?",
+            "ja": "昨日テレビでやっていた京劇を見ましたか。",
+            "sourceRef": "p.80 練習2 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "昨天电视里有京剧，你看了吗？",
+              "pinyin": "Zuótiān diànshì li yǒu Jīngjù, nǐ kàn le ma?",
+              "ja": "昨日テレビで京劇をやっていました。見ましたか。",
+              "sourceRef": "p.80 練習2 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "电视里",
+              "pinyin": "diànshì li",
+              "ja": "テレビで"
+            }
+          ],
+          "grammar": "「場所・時＋有＋出来事」で場面を先に示します。",
+          "reason": "テレビでの放送を先に話題にします。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-4",
+        "title": "2（4）",
+        "sentences": [
+          {
+            "zh": "格林参加学校的游泳比赛吗？",
+            "pinyin": "Gélín cānjiā xuéxiào de yóuyǒng bǐsài ma?",
+            "ja": "グリーンさんは学校の水泳大会に参加しますか。",
+            "sourceRef": "p.80 練習2 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "学校有游泳比赛，格林参加吗？",
+              "pinyin": "Xuéxiào yǒu yóuyǒng bǐsài, Gélín cānjiā ma?",
+              "ja": "学校で水泳大会があります。グリーンさんは参加しますか。",
+              "sourceRef": "p.80 練習2 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "游泳比赛",
+              "pinyin": "yóuyǒng bǐsài",
+              "ja": "水泳大会"
+            }
+          ],
+          "grammar": "「場所・時＋有＋出来事」で場面を先に示します。",
+          "reason": "大会があるという情報を先に置けます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-5",
+        "title": "2（5）",
+        "sentences": [
+          {
+            "zh": "安娜懂音乐，也懂美术。",
+            "pinyin": "Ānnà dǒng yīnyuè, yě dǒng měishù.",
+            "ja": "アンナは音楽にも美術にも詳しいです。",
+            "sourceRef": "p.80 練習2 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "安娜既懂音乐，又懂美术。",
+              "pinyin": "Ānnà jì dǒng yīnyuè, yòu dǒng měishù.",
+              "ja": "アンナは音楽にも美術にも詳しいです。",
+              "sourceRef": "p.80 練習2 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "懂美术",
+              "pinyin": "dǒng měishù",
+              "ja": "美術に詳しい"
+            }
+          ],
+          "grammar": "「既……又……」で二つの内容を並べます。",
+          "reason": "音楽と美術の両方に詳しいと述べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-6",
+        "title": "2（6）",
+        "sentences": [
+          {
+            "zh": "听说他的女朋友很漂亮，也很聪明。",
+            "pinyin": "Tīngshuō tā de nǚpéngyou hěn piàoliang, yě hěn cōngming.",
+            "ja": "彼の恋人はとてもきれいで、賢いそうです。",
+            "sourceRef": "p.80 練習2 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "听说他的女朋友既漂亮，又聪明。",
+              "pinyin": "Tīngshuō tā de nǚpéngyou jì piàoliang, yòu cōngming.",
+              "ja": "彼の恋人はきれいで、賢いそうです。",
+              "sourceRef": "p.80 練習2 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "聪明",
+              "pinyin": "cōngming",
+              "ja": "賢い"
+            }
+          ],
+          "grammar": "「既……又……」で二つの内容を並べます。",
+          "reason": "二つの形容詞を並べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-7",
+        "title": "2（7）",
+        "sentences": [
+          {
+            "zh": "这些天他很忙，也很累。",
+            "pinyin": "Zhèxiē tiān tā hěn máng, yě hěn lèi.",
+            "ja": "このところ彼はとても忙しく、疲れています。",
+            "sourceRef": "p.80 練習2 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "这些天他既忙，又累。",
+              "pinyin": "Zhèxiē tiān tā jì máng, yòu lèi.",
+              "ja": "このところ彼は忙しく、疲れています。",
+              "sourceRef": "p.80 練習2 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "这些天",
+              "pinyin": "zhèxiē tiān",
+              "ja": "このところ"
+            }
+          ],
+          "grammar": "「既……又……」で二つの内容を並べます。",
+          "reason": "忙しさと疲れを並べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-8",
+        "title": "2（8）",
+        "sentences": [
+          {
+            "zh": "他汉语说得很流利，也很准确。",
+            "pinyin": "Tā Hànyǔ shuō de hěn liúlì, yě hěn zhǔnquè.",
+            "ja": "彼は中国語をとても流暢に、正確に話します。",
+            "sourceRef": "p.80 練習2 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他汉语说得既流利，又准确。",
+              "pinyin": "Tā Hànyǔ shuō de jì liúlì, yòu zhǔnquè.",
+              "ja": "彼は中国語を流暢かつ正確に話します。",
+              "sourceRef": "p.80 練習2 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "准确",
+              "pinyin": "zhǔnquè",
+              "ja": "正確だ"
+            }
+          ],
+          "grammar": "「既……又……」で二つの内容を並べます。",
+          "reason": "「说得」の後に話し方の二つの特徴を並べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-9",
+        "title": "2（9）",
+        "sentences": [
+          {
+            "zh": "他非常轻地关上门走了。",
+            "pinyin": "Tā fēicháng qīng de guānshang mén zǒu le.",
+            "ja": "彼はとても静かにドアを閉め、出ていきました。",
+            "sourceRef": "p.81 練習2 (9)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他轻轻地关上门走了。",
+              "pinyin": "Tā qīngqīng de guānshang mén zǒu le.",
+              "ja": "彼はそっとドアを閉め、出ていきました。",
+              "sourceRef": "p.81 練習2 (9) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "轻轻地",
+              "pinyin": "qīngqīng de",
+              "ja": "そっと"
+            }
+          ],
+          "grammar": "形容詞の重ね型で様子や程度を具体的に表します。",
+          "reason": "「轻」を重ねて、動作の様子を描写します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-10",
+        "title": "2（10）",
+        "sentences": [
+          {
+            "zh": "人们安静地坐在座位上，等着电影开演。",
+            "pinyin": "Rénmen ānjìng de zuò zài zuòwèi shang, děngzhe diànyǐng kāiyǎn.",
+            "ja": "人々は席に静かに座り、映画が始まるのを待っています。",
+            "sourceRef": "p.81 練習2 (10)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "人们安安静静地坐在座位上，等着电影开演。",
+              "pinyin": "Rénmen ān’ānjìngjìng de zuò zài zuòwèi shang, děngzhe diànyǐng kāiyǎn.",
+              "ja": "人々は静かに席に座り、映画が始まるのを待っています。",
+              "sourceRef": "p.81 練習2 (10) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "安安静静地",
+              "pinyin": "ān’ānjìngjìng de",
+              "ja": "静かに"
+            }
+          ],
+          "grammar": "形容詞の重ね型で様子や程度を具体的に表します。",
+          "reason": "「安静」を重ね、場面の静けさを描写します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-11",
+        "title": "2（11）",
+        "sentences": [
+          {
+            "zh": "你瞧，那边来了一个漂亮姑娘。",
+            "pinyin": "Nǐ qiáo, nàbiān lái le yí ge piàoliang gūniang.",
+            "ja": "ほら、向こうからきれいな女性が来ました。",
+            "sourceRef": "p.81 練習2 (11)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你瞧，那边来了一个漂漂亮亮的姑娘。",
+              "pinyin": "Nǐ qiáo, nàbiān lái le yí ge piàopiaoliàngliàng de gūniang.",
+              "ja": "ほら、向こうからとてもきれいな女性が来ました。",
+              "sourceRef": "p.81 練習2 (11) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "漂漂亮亮的",
+              "pinyin": "piàopiaoliàngliàng de",
+              "ja": "とてもきれいな"
+            }
+          ],
+          "grammar": "形容詞の重ね型で様子や程度を具体的に表します。",
+          "reason": "重ね型に「的」を付けて「姑娘」を修飾します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-12",
+        "title": "2（12）",
+        "sentences": [
+          {
+            "zh": "你说的话我听得很清楚。",
+            "pinyin": "Nǐ shuō de huà wǒ tīng de hěn qīngchu.",
+            "ja": "あなたの言ったことはよく聞き取れました。",
+            "sourceRef": "p.81 練習2 (12)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "你说的话我听得清清楚楚。",
+              "pinyin": "Nǐ shuō de huà wǒ tīng de qīngqīngchǔchǔ.",
+              "ja": "あなたの言ったことははっきり聞き取れました。",
+              "sourceRef": "p.81 練習2 (12) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "清清楚楚",
+              "pinyin": "qīngqīngchǔchǔ",
+              "ja": "はっきり"
+            }
+          ],
+          "grammar": "形容詞の重ね型で様子や程度を具体的に表します。",
+          "reason": "「听得」の後ろで聞き取れた程度を表します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-13",
+        "title": "2（13）",
+        "sentences": [
+          {
+            "zh": "我在去他家的路上遇见了他。",
+            "pinyin": "Wǒ zài qù tā jiā de lù shang yùjiàn le tā.",
+            "ja": "彼の家に行く途中で彼に会いました。",
+            "sourceRef": "p.81 練習2 (13)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "真巧，我在去他家的路上遇见了他。",
+              "pinyin": "Zhēn qiǎo, wǒ zài qù tā jiā de lù shang yùjiàn le tā.",
+              "ja": "なんて偶然でしょう。彼の家に行く途中で彼に会いました。",
+              "sourceRef": "p.81 練習2 (13) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "遇见",
+              "pinyin": "yùjiàn",
+              "ja": "出会う"
+            }
+          ],
+          "grammar": "「真巧」「真不巧」などで偶然が自分にとって都合がいいかどうかを述べます。",
+          "reason": "思いがけず本人に会った偶然を述べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-14",
+        "title": "2（14）",
+        "sentences": [
+          {
+            "zh": "我想叫他和我一起去看这个电影，可他看过了。",
+            "pinyin": "Wǒ xiǎng jiào tā hé wǒ yìqǐ qù kàn zhè ge diànyǐng, kě tā kàn guo le.",
+            "ja": "彼を誘って一緒にこの映画を見たかったのですが、彼はもう見ていました。",
+            "sourceRef": "p.81 練習2 (14)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "真不巧，我想叫他和我一起去看这个电影，可他看过了。",
+              "pinyin": "Zhēn bù qiǎo, wǒ xiǎng jiào tā hé wǒ yìqǐ qù kàn zhè ge diànyǐng, kě tā kàn guo le.",
+              "ja": "あいにく、一緒に見に行きたかった映画を彼はもう見ていました。",
+              "sourceRef": "p.81 練習2 (14) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "看过了",
+              "pinyin": "kàn guo le",
+              "ja": "もう見た"
+            }
+          ],
+          "grammar": "「真巧」「真不巧」などで偶然が自分にとって都合がいいかどうかを述べます。",
+          "reason": "一緒に見ようとした計画に都合が合いませんでした。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-15",
+        "title": "2（15）",
+        "sentences": [
+          {
+            "zh": "安娜买的这件毛衣我挺喜欢，可我去买的时候，已经卖完了。",
+            "pinyin": "Ānnà mǎi de zhè jiàn máoyī wǒ tǐng xǐhuan, kě wǒ qù mǎi de shíhou, yǐjīng mài wán le.",
+            "ja": "アンナの買ったこのセーターがとても気に入ったのですが、買いに行ったときには売り切れていました。",
+            "sourceRef": "p.81 練習2 (15)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "太不巧了，安娜买的这件毛衣我挺喜欢，可我去买的时候，已经卖完了。",
+              "pinyin": "Tài bù qiǎo le, Ānnà mǎi de zhè jiàn máoyī wǒ tǐng xǐhuan, kě wǒ qù mǎi de shíhou, yǐjīng mài wán le.",
+              "ja": "あいにく、アンナの買ったセーターを買いに行くと、すでに売り切れていました。",
+              "sourceRef": "p.81 練習2 (15) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "卖完了",
+              "pinyin": "mài wán le",
+              "ja": "売り切れた"
+            }
+          ],
+          "grammar": "「真巧」「真不巧」などで偶然が自分にとって都合がいいかどうかを述べます。",
+          "reason": "売り切れで買えなかった残念な状況です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-2-16",
+        "title": "2（16）",
+        "sentences": [
+          {
+            "zh": "教我汉语的李老师也教过我的朋友。",
+            "pinyin": "Jiāo wǒ Hànyǔ de Lǐ lǎoshī yě jiāo guo wǒ de péngyou.",
+            "ja": "私に中国語を教える李先生は、私の友人にも教えたことがあります。",
+            "sourceRef": "p.81 練習2 (16)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "太巧了，教我汉语的李老师也教过我的朋友。",
+              "pinyin": "Tài qiǎo le, jiāo wǒ Hànyǔ de Lǐ lǎoshī yě jiāo guo wǒ de péngyou.",
+              "ja": "なんて偶然でしょう。私の中国語の李先生は、私の友人にも教えたことがあるんです。",
+              "sourceRef": "p.81 練習2 (16) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "教过",
+              "pinyin": "jiāo guo",
+              "ja": "教えたことがある"
+            }
+          ],
+          "grammar": "「真巧」「真不巧」などで偶然が自分にとって都合がいいかどうかを述べます。",
+          "reason": "同じ先生に習うことになった偶然を述べます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-1",
+        "title": "3（1）",
+        "sentences": [
+          {
+            "zh": "A：刚五点，你怎么就起来了？",
+            "pinyin": "Gāng wǔ diǎn, nǐ zěnme jiù qǐlai le?",
+            "ja": "まだ5時なのに、どうしてもう起きたんですか。",
+            "sourceRef": "p.81 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：我去机场接朋友。",
+            "pinyin": "Wǒ qù jīchǎng jiē péngyou.",
+            "ja": "空港へ友達を迎えに行くんです。",
+            "sourceRef": "p.81 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿。（怪不得　早　起）",
+            "pinyin": "＿＿＿＿. (guàibude, zǎo, qǐ)",
+            "ja": "＿＿＿＿。（道理で、早く、起きる）",
+            "sourceRef": "p.81 練習3 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：怪不得你起得这么早。",
+              "pinyin": "Guàibude nǐ qǐ de zhème zǎo.",
+              "ja": "道理でこんなに早起きなんですね。",
+              "sourceRef": "p.81 練習3 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "起得早",
+              "pinyin": "qǐ de zǎo",
+              "ja": "起きるのが早い"
+            }
+          ],
+          "grammar": "「怪不得」で理由に納得し、「起得早」で起床の早さを述べます。",
+          "reason": "空港へ迎えに行くと聞いて納得する返事です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-2",
+        "title": "3（2）",
+        "sentences": [
+          {
+            "zh": "A：你钢琴弹得怎么这么好？",
+            "pinyin": "Nǐ gāngqín tán de zěnme zhème hǎo?",
+            "ja": "どうしてそんなにピアノが上手なんですか。",
+            "sourceRef": "p.81 練習3 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：我母亲是个钢琴家，我从五岁开始跟她学钢琴。",
+            "pinyin": "Wǒ mǔqīn shì ge gāngqínjiā, wǒ cóng wǔ suì kāishǐ gēn tā xué gāngqín.",
+            "ja": "母がピアニストで、私は5歳から母にピアノを習いました。",
+            "sourceRef": "p.81 練習3 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿。（怪不得　有　老师）",
+            "pinyin": "＿＿＿＿. (guàibude, yǒu, lǎoshī)",
+            "ja": "＿＿＿＿。（道理で、いる、先生）",
+            "sourceRef": "p.81 練習3 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：怪不得你弹得这么好，原来有这么好的老师。",
+              "pinyin": "Guàibude nǐ tán de zhème hǎo, yuánlái yǒu zhème hǎo de lǎoshī.",
+              "ja": "道理でこんなに上手なんですね。こんなにいい先生がいたんですね。",
+              "sourceRef": "p.81 練習3 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "这么好的老师",
+              "pinyin": "zhème hǎo de lǎoshī",
+              "ja": "こんなにいい先生"
+            }
+          ],
+          "grammar": "「怪不得」で結果、「原来」で分かった理由を示します。",
+          "reason": "ピアニストの母親に習ったことと演奏の上手さを結びつけています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-3",
+        "title": "3（3）",
+        "sentences": [
+          {
+            "zh": "A：格林呢？",
+            "pinyin": "Gélín ne?",
+            "ja": "グリーンさんは？",
+            "sourceRef": "p.81 練習3 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：去大使馆了。",
+            "pinyin": "Qù dàshǐguǎn le.",
+            "ja": "大使館へ行きました。",
+            "sourceRef": "p.81 練習3 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "A：＿＿＿＿。（怪不得　来　上课）",
+            "pinyin": "＿＿＿＿. (guàibude, lái, shàngkè)",
+            "ja": "＿＿＿＿。（道理で、来る、授業を受ける）",
+            "sourceRef": "p.81 練習3 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：怪不得他没来上课。",
+              "pinyin": "Guàibude tā méi lái shàngkè.",
+              "ja": "道理で授業に来なかったんですね。",
+              "sourceRef": "p.81 練習3 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "没来上课",
+              "pinyin": "méi lái shàngkè",
+              "ja": "授業に来なかった"
+            }
+          ],
+          "grammar": "「怪不得」に説明がついた事柄を続けます。",
+          "reason": "大使館へ行ったので欠席したのだと理解しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-4",
+        "title": "3（4）",
+        "sentences": [
+          {
+            "zh": "A：今天没风，骑车去吧，坐公共汽车还得等。",
+            "pinyin": "Jīntiān méi fēng, qí chē qù ba, zuò gōnggòng qìchē hái děi děng.",
+            "ja": "今日は風がないから自転車で行きましょう。バスだと待たないといけません。",
+            "sourceRef": "p.82 練習3 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（离　远　还是　坐）",
+            "pinyin": "＿＿＿＿. (lí, yuǎn, háishi, zuò)",
+            "ja": "＿＿＿＿。（…から、遠い、やはり、乗る）",
+            "sourceRef": "p.82 練習3 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：那儿离这儿太远，我们还是坐公共汽车去吧。",
+              "pinyin": "Nàr lí zhèr tài yuǎn, wǒmen háishi zuò gōnggòng qìchē qù ba.",
+              "ja": "そこはここから遠すぎるので、やはりバスで行きましょう。",
+              "sourceRef": "p.82 練習3 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "离这儿远",
+              "pinyin": "lí zhèr yuǎn",
+              "ja": "ここから遠い"
+            }
+          ],
+          "grammar": "「还是〜吧」で別の手段を提案します。",
+          "reason": "距離を考えてバスを選ぶ一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-5",
+        "title": "3（5）",
+        "sentences": [
+          {
+            "zh": "A：你别做饭了，太麻烦了，咱们出去吃吧。",
+            "pinyin": "Nǐ bié zuò fàn le, tài máfan le, zánmen chūqù chī ba.",
+            "ja": "料理はしなくていいですよ。大変だから外に食べに行きましょう。",
+            "sourceRef": "p.82 練習3 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（不　麻烦　还是　我　这儿）",
+            "pinyin": "＿＿＿＿. (bù, máfan, háishi, wǒ, zhèr)",
+            "ja": "＿＿＿＿。（…ない、面倒、やはり、私、ここ）",
+            "sourceRef": "p.82 練習3 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：不麻烦，咱们还是在我这儿吃吧。",
+              "pinyin": "Bù máfan, zánmen háishi zài wǒ zhèr chī ba.",
+              "ja": "面倒じゃありません。やはりうちで食べましょう。",
+              "sourceRef": "p.82 練習3 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "在我这儿",
+              "pinyin": "zài wǒ zhèr",
+              "ja": "うちで"
+            }
+          ],
+          "grammar": "前半で心配に答え、後半で「还是」を使って食事場所を選びます。",
+          "reason": "料理は負担ではないと伝えて自宅での食事を勧めます。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-6",
+        "title": "3（6）",
+        "sentences": [
+          {
+            "zh": "A：我去买吧，你在房间里等我，好吗？",
+            "pinyin": "Wǒ qù mǎi ba, nǐ zài fángjiān li děng wǒ, hǎo ma?",
+            "ja": "私が買いに行きますから、部屋で待っていてくれますか。",
+            "sourceRef": "p.82 練習3 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：＿＿＿＿。（还是　一起　买）",
+            "pinyin": "＿＿＿＿. (háishi, yìqǐ, mǎi)",
+            "ja": "＿＿＿＿。（やはり、一緒に、買う）",
+            "sourceRef": "p.82 練習3 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：咱们还是一起去买吧。",
+              "pinyin": "Zánmen háishi yìqǐ qù mǎi ba.",
+              "ja": "やはり一緒に買いに行きましょう。",
+              "sourceRef": "p.82 練習3 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "一起去买",
+              "pinyin": "yìqǐ qù mǎi",
+              "ja": "一緒に買いに行く"
+            }
+          ],
+          "grammar": "「还是〜吧」で自分の希望を提案します。",
+          "reason": "一人で行く案に対し、一緒に行く案を出します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-7",
+        "title": "3（7）",
+        "sentences": [
+          {
+            "zh": "A：听说他不喜欢他的职业。",
+            "pinyin": "Tīngshuō tā bù xǐhuan tā de zhíyè.",
+            "ja": "彼は自分の職業が好きではないそうです。",
+            "sourceRef": "p.82 練習3 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：对，＿＿＿＿。（职业　是　理想）",
+            "pinyin": "Duì, ＿＿＿＿. (zhíyè, shì, lǐxiǎng)",
+            "ja": "そうです、＿＿＿＿。（職業、…である、理想）",
+            "sourceRef": "p.82 練習3 (7)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：对，这个职业不是他的理想。",
+              "pinyin": "Duì, zhè ge zhíyè bú shì tā de lǐxiǎng.",
+              "ja": "そうです。この職業は彼の理想ではありません。",
+              "sourceRef": "p.82 練習3 (7) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "他的理想",
+              "pinyin": "tā de lǐxiǎng",
+              "ja": "彼の理想"
+            }
+          ],
+          "grammar": "「不是」で職業と理想が一致しないと述べます。",
+          "reason": "仕事が好きではないという発言への返事の一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-3-8",
+        "title": "3（8）",
+        "sentences": [
+          {
+            "zh": "A：你怎么了？好像不舒服。",
+            "pinyin": "Nǐ zěnme le? Hǎoxiàng bù shūfu.",
+            "ja": "どうしたんですか。具合が悪そうですね。",
+            "sourceRef": "p.82 練習3 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          },
+          {
+            "zh": "B：可能有点儿发烧，＿＿＿＿。（看来　是　病）",
+            "pinyin": "Kěnéng yǒudiǎnr fā shāo, ＿＿＿＿. (kànlái, shì, bìng)",
+            "ja": "少し熱があるかもしれません。＿＿＿＿。（どうやら、…である、病気になる）",
+            "sourceRef": "p.82 練習3 (8)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "B：可能有点儿发烧，看来我是病了。",
+              "pinyin": "Kěnéng yǒudiǎnr fā shāo, kànlái wǒ shì bìng le.",
+              "ja": "少し熱があるかもしれません。どうやら病気になったようです。",
+              "sourceRef": "p.82 練習3 (8) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "有点儿发烧",
+              "pinyin": "yǒudiǎnr fā shāo",
+              "ja": "少し熱がある"
+            }
+          ],
+          "grammar": "「看来」で状況からの判断、「是」で判断を強調します。",
+          "reason": "体調の変化について推測を述べる会話例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-1",
+        "title": "4（1）",
+        "sentences": [
+          {
+            "zh": "这张画儿是谁画的？",
+            "pinyin": "Zhè zhāng huàr shì shéi huà de?",
+            "ja": "この絵は誰が描いたのですか。",
+            "sourceRef": "p.83 練習4 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：这张画儿是谁画的？",
+              "pinyin": "Zhè zhāng huàr shì shéi huà de?",
+              "ja": "この絵は誰が描いたんですか。",
+              "sourceRef": "p.83 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：听说是小岛画的。她学过画画儿。",
+              "pinyin": "Tīngshuō shì Xiǎodǎo huà de. Tā xué guo huà huàr.",
+              "ja": "小島さんが描いたそうです。絵を習ったことがあるんですよ。",
+              "sourceRef": "p.83 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：怪不得画得又漂亮又细致。",
+              "pinyin": "Guàibude huà de yòu piàoliang yòu xìzhì.",
+              "ja": "道理できれいで細かいところまで丁寧なんですね。",
+              "sourceRef": "p.83 練習4 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "是谁画的",
+              "pinyin": "shì shéi huà de",
+              "ja": "誰が描いたか"
+            },
+            {
+              "zh": "细致",
+              "pinyin": "xìzhì",
+              "ja": "細やかだ"
+            }
+          ],
+          "grammar": "「听说」で伝聞、「怪不得」で納得を表します。",
+          "reason": "絵を描いた人を聞き、上手な理由に納得する例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-2",
+        "title": "4（2）",
+        "sentences": [
+          {
+            "zh": "你喜欢什么艺术？",
+            "pinyin": "Nǐ xǐhuan shénme yìshù?",
+            "ja": "どんな芸術が好きですか。",
+            "sourceRef": "p.83 練習4 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你喜欢什么艺术？",
+              "pinyin": "Nǐ xǐhuan shénme yìshù?",
+              "ja": "どんな芸術が好きですか。",
+              "sourceRef": "p.83 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：我又喜欢音乐，又喜欢舞蹈。不过我只学过弹钢琴。",
+              "pinyin": "Wǒ yòu xǐhuan yīnyuè, yòu xǐhuan wǔdǎo. Búguò wǒ zhǐ xué guo tán gāngqín.",
+              "ja": "音楽もダンスも好きです。でも習ったことがあるのはピアノだけです。",
+              "sourceRef": "p.83 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：听说你昨天弹得很好。怪不得呢！",
+              "pinyin": "Tīngshuō nǐ zuótiān tán de hěn hǎo. Guàibude ne!",
+              "ja": "昨日の演奏がとてもよかったそうですね。道理で！",
+              "sourceRef": "p.83 練習4 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "又……又……",
+              "pinyin": "yòu…yòu…",
+              "ja": "…も…も"
+            },
+            {
+              "zh": "只学过",
+              "pinyin": "zhǐ xué guo",
+              "ja": "…だけ習ったことがある"
+            }
+          ],
+          "grammar": "「又……又……」で好みを並べ、「不过」で条件を添えます。",
+          "reason": "好みと実際に習った経験を答える一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-4-3",
+        "title": "4（3）",
+        "sentences": [
+          {
+            "zh": "你喜欢听音乐吗？为什么？",
+            "pinyin": "Nǐ xǐhuan tīng yīnyuè ma? Wèishénme?",
+            "ja": "音楽を聴くのが好きですか。なぜですか。",
+            "sourceRef": "p.83 練習4 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "A：你喜欢听音乐吗？为什么？",
+              "pinyin": "Nǐ xǐhuan tīng yīnyuè ma? Wèishénme?",
+              "ja": "音楽を聴くのが好きですか。なぜですか。",
+              "sourceRef": "p.83 練習4 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "B：喜欢。听音乐又能放松，又能让我想起小时候。不过我没学过音乐。",
+              "pinyin": "Xǐhuan. Tīng yīnyuè yòu néng fàngsōng, yòu néng ràng wǒ xiǎngqǐ xiǎoshíhou. Búguò wǒ méi xué guo yīnyuè.",
+              "ja": "好きです。音楽を聴くと気が休まるし、子どものころも思い出します。でも音楽を習ったことはありません。",
+              "sourceRef": "p.83 練習4 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "A：听说你小时候天天听妈妈弹琴，怪不得你这么喜欢。",
+              "pinyin": "Tīngshuō nǐ xiǎoshíhou tiāntiān tīng māma tán qín, guàibude nǐ zhème xǐhuan.",
+              "ja": "小さいころ、毎日お母さんのピアノを聴いていたそうですね。そんなに好きなわけですね。",
+              "sourceRef": "p.83 練習4 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "放松",
+              "pinyin": "fàngsōng",
+              "ja": "くつろぐ"
+            },
+            {
+              "zh": "想起",
+              "pinyin": "xiǎngqǐ",
+              "ja": "思い出す"
+            }
+          ],
+          "grammar": "「又能……又能……」で二つの理由を続けます。",
+          "reason": "音楽が好きな理由や経験を話す一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-1",
+        "title": "5（1）",
+        "sentences": [
+          {
+            "zh": "＿＿＿＿的房间怎么一直没人住？",
+            "pinyin": "＿＿＿＿ de fángjiān zěnme yìzhí méi rén zhù?",
+            "ja": "どうして＿＿＿＿の部屋にはずっと誰も住んでいないんですか。",
+            "sourceRef": "p.83 練習5 (1)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "那边的房间怎么一直没人住？",
+              "pinyin": "Nàbiān de fángjiān zěnme yìzhí méi rén zhù?",
+              "ja": "どうしてあちらの部屋にはずっと誰も住んでいないんですか。",
+              "sourceRef": "p.83 練習5 (1) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "那边的房间",
+              "pinyin": "nàbiān de fángjiān",
+              "ja": "あちらの部屋"
+            }
+          ],
+          "grammar": "場所を表す「那边」に「的」を付けると部屋を特定できます。",
+          "reason": "どの部屋のことかを示す語を補います。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-2",
+        "title": "5（2）",
+        "sentences": [
+          {
+            "zh": "他刚才摔得挺厉害，不能再＿＿＿＿参加比赛了。",
+            "pinyin": "Tā gāngcái shuāi de tǐng lìhai, bù néng zài ＿＿＿＿ cānjiā bǐsài le.",
+            "ja": "彼はさっきひどく転んで、もう＿＿＿＿試合に参加できません。",
+            "sourceRef": "p.83 練習5 (2)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他刚才摔得挺厉害，不能再上场参加比赛了。",
+              "pinyin": "Tā gāngcái shuāi de tǐng lìhai, bù néng zài shàng chǎng cānjiā bǐsài le.",
+              "ja": "彼はさっきひどく転んで、もう試合に出られません。",
+              "sourceRef": "p.83 練習5 (2) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "上场",
+              "pinyin": "shàng chǎng",
+              "ja": "試合に出る"
+            }
+          ],
+          "grammar": "「上场」は競技の場に出る場合にも使います。",
+          "reason": "転倒で試合に復帰できない場面です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-3",
+        "title": "5（3）",
+        "sentences": [
+          {
+            "zh": "我们都认为今天去比较合适，你的＿＿＿＿呢？",
+            "pinyin": "Wǒmen dōu rènwéi jīntiān qù bǐjiào héshì, nǐ de ＿＿＿＿ ne?",
+            "ja": "私たちはみな今日行くのがよいと考えています。あなたの＿＿＿＿はどうですか。",
+            "sourceRef": "p.83 練習5 (3)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "我们都认为今天去比较合适，你的意见呢？",
+              "pinyin": "Wǒmen dōu rènwéi jīntiān qù bǐjiào héshì, nǐ de yìjiàn ne?",
+              "ja": "私たちはみな今日行くのがよいと考えています。あなたの意見はどうですか。",
+              "sourceRef": "p.83 練習5 (3) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "你的意见",
+              "pinyin": "nǐ de yìjiàn",
+              "ja": "あなたの意見"
+            }
+          ],
+          "grammar": "「名詞＋呢？」で文脈に沿って相手に問い返せます。",
+          "reason": "自分たちの判断を示した後で相手の考えを尋ねています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-4",
+        "title": "5（4）",
+        "sentences": [
+          {
+            "zh": "小家伙＿＿＿＿打了，因为他又＿＿＿＿他妈妈了。",
+            "pinyin": "Xiǎojiāhuo ＿＿＿＿ dǎ le, yīnwèi tā yòu ＿＿＿＿ tā māma le.",
+            "ja": "あの子はたたかれました。またお母さんを＿＿＿＿からです。",
+            "sourceRef": "p.83 練習5 (4)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "小家伙挨打了，因为他又骗他妈妈了。",
+              "pinyin": "Xiǎojiāhuo ái dǎ le, yīnwèi tā yòu piàn tā māma le.",
+              "ja": "あの子はたたかれました。またお母さんをだましたからです。",
+              "sourceRef": "p.83 練習5 (4) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "挨打",
+              "pinyin": "ái dǎ",
+              "ja": "たたかれる"
+            },
+            {
+              "zh": "骗",
+              "pinyin": "piàn",
+              "ja": "だます"
+            }
+          ],
+          "grammar": "「挨打」は打たれること、「骗」は相手をだますことです。",
+          "reason": "「因为」の後ろに、たたかれた理由を示します。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-5",
+        "title": "5（5）",
+        "sentences": [
+          {
+            "zh": "他＿＿＿＿老师明天不迟到。",
+            "pinyin": "Tā ＿＿＿＿ lǎoshī míngtiān bù chídào.",
+            "ja": "彼は明日遅刻しないと先生に＿＿＿＿。",
+            "sourceRef": "p.83 練習5 (5)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "他答应老师明天不迟到。",
+              "pinyin": "Tā dāying lǎoshī míngtiān bù chídào.",
+              "ja": "彼は明日遅刻しないと先生に約束しました。",
+              "sourceRef": "p.83 練習5 (5) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "答应老师",
+              "pinyin": "dāying lǎoshī",
+              "ja": "先生に約束する"
+            }
+          ],
+          "grammar": "「答应＋相手＋内容」で誰に何を約束したかを言えます。",
+          "reason": "先生に翌日の行動を約束しています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-5-6",
+        "title": "5（6）",
+        "sentences": [
+          {
+            "zh": "以前我见＿＿＿＿你朋友的照片，现在他大学毕业了吗？",
+            "pinyin": "Yǐqián wǒ jiàn ＿＿＿＿ nǐ péngyou de zhàopiàn, xiànzài tā dàxué bìyè le ma?",
+            "ja": "以前あなたの友達の写真を見た＿＿＿＿。彼はもう大学を卒業しましたか。",
+            "sourceRef": "p.83 練習5 (6)",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "以前我见过你朋友的照片，现在他大学毕业了吗？",
+              "pinyin": "Yǐqián wǒ jiàn guo nǐ péngyou de zhàopiàn, xiànzài tā dàxué bìyè le ma?",
+              "ja": "以前あなたの友達の写真を見たことがあります。彼はもう大学を卒業しましたか。",
+              "sourceRef": "p.83 練習5 (6) / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "见过",
+              "pinyin": "jiàn guo",
+              "ja": "見たことがある"
+            }
+          ],
+          "grammar": "動詞「见」の後ろの「过」が過去の経験を表します。",
+          "reason": "「以前」と対応し、写真を以前見たことを述べています。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-6",
+        "title": "6",
+        "sentences": [
+          {
+            "zh": "听说你最喜欢的名演员要来你们城市演出。票非常难买，不过你最后还是买到了。你盼望演出这天早点儿到来。当你正要去剧场的时候，发现票不见了。",
+            "pinyin": "Tīngshuō nǐ zuì xǐhuan de míng yǎnyuán yào lái nǐmen chéngshì yǎnchū. Piào fēicháng nán mǎi, búguò nǐ zuìhòu háishi mǎidào le. Nǐ pànwàng yǎnchū zhè tiān zǎo diǎnr dàolái. Dāng nǐ zhèng yào qù jùchǎng de shíhou, fāxiàn piào bú jiàn le.",
+            "ja": "いちばん好きな有名俳優があなたの街に公演に来るそうです。チケットはとても手に入りにくかったものの、最後には買えました。公演の日が早く来るよう待ち望んでいました。劇場に向かおうとしたとき、チケットが見当たらないことに気づきました。",
+            "sourceRef": "p.83 練習6",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "听说我最喜欢的演员要来我们这儿演出，我高兴极了。票很难买，不过我最后还是买到了。",
+              "pinyin": "Tīngshuō wǒ zuì xǐhuan de yǎnyuán yào lái wǒmen zhèr yǎnchū, wǒ gāoxìng jí le. Piào hěn nán mǎi, búguò wǒ zuìhòu háishi mǎidào le.",
+              "ja": "大好きな俳優が私の街に公演に来ると聞いて、うれしくてたまりませんでした。チケットは手に入りにくかったのですが、最後には買えました。",
+              "sourceRef": "p.83 練習6 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "我盼着演出的日子早点儿来。那天，我正要去剧场，发现票不见了。我在房间里找来找去，最后在一本书里找到了。",
+              "pinyin": "Wǒ pànzhe yǎnchū de rìzi zǎo diǎnr lái. Nà tiān, wǒ zhèng yào qù jùchǎng, fāxiàn piào bú jiàn le. Wǒ zài fángjiān li zhǎo lái zhǎo qù, zuìhòu zài yì běn shū li zhǎodào le.",
+              "ja": "公演の日が早く来るよう待ち望んでいました。当日、劇場に向かおうとすると、チケットが見当たりません。部屋中を探して、最後は本の間から見つけました。",
+              "sourceRef": "p.83 練習6 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "盼着",
+              "pinyin": "pànzhe",
+              "ja": "待ち望む"
+            },
+            {
+              "zh": "正要",
+              "pinyin": "zhèng yào",
+              "ja": "ちょうど…しようとする"
+            },
+            {
+              "zh": "不见了",
+              "pinyin": "bú jiàn le",
+              "ja": "見当たらなくなった"
+            }
+          ],
+          "grammar": "「正要……」で行動の直前を示し、「发现……」でそのとき気づいたことを述べます。",
+          "reason": "指定された経緯を時系列で取り入れ、最後にチケットが見つかる展開を加えた一例です。",
+          "answerOrigin": "ai"
+        }
+      },
+      {
+        "id": "practice-7",
+        "title": "7",
+        "sentences": [
+          {
+            "zh": "谈谈你们国家的老年人、年轻人、孩子们最喜欢的艺术形式。",
+            "pinyin": "Tántan nǐmen guójiā de lǎoniánrén, niánqīngrén, háizimen zuì xǐhuan de yìshù xíngshì.",
+            "ja": "あなたの国で、高齢者、若者、子どもたちがいちばん好む芸術の形式について話してください。",
+            "sourceRef": "p.83 練習7",
+            "origin": "textbook",
+            "status": "verified",
+            "annotationOrigin": "ai",
+            "annotationStatus": "needs-review"
+          }
+        ],
+        "notes": "",
+        "exercise": {
+          "answers": [
+            {
+              "zh": "以我周围的人为例，有些老年人喜欢听传统音乐，年轻人常去听流行音乐会。",
+              "pinyin": "Yǐ wǒ zhōuwéi de rén wéi lì, yǒuxiē lǎoniánrén xǐhuan tīng chuántǒng yīnyuè, niánqīngrén cháng qù tīng liúxíng yīnyuèhuì.",
+              "ja": "私の周りの人を例に取ると、伝統音楽を聴くのが好きな高齢者がいて、若者はよくポップスのライブへ行きます。",
+              "sourceRef": "p.83 練習7 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            },
+            {
+              "zh": "不少孩子喜欢看动画片，也喜欢跟着里面的歌唱歌跳舞。",
+              "pinyin": "Bù shǎo háizi xǐhuan kàn dònghuàpiàn, yě xǐhuan gēnzhe lǐmiàn de gē chàng gē tiào wǔ.",
+              "ja": "アニメを見るのが好きな子どもも多く、劇中の歌に合わせて歌ったり踊ったりするのも好きです。",
+              "sourceRef": "p.83 練習7 / AI解答例",
+              "origin": "ai",
+              "status": "supplement",
+              "annotationOrigin": "ai",
+              "annotationStatus": "needs-review"
+            }
+          ],
+          "tokens": [
+            {
+              "zh": "以……为例",
+              "pinyin": "yǐ…wéi lì",
+              "ja": "…を例に取る"
+            },
+            {
+              "zh": "传统音乐",
+              "pinyin": "chuántǒng yīnyuè",
+              "ja": "伝統音楽"
+            },
+            {
+              "zh": "动画片",
+              "pinyin": "dònghuàpiàn",
+              "ja": "アニメ"
+            }
+          ],
+          "grammar": "「有些」「不少」を添えると、身近な集団の中の傾向を述べられます。",
+          "reason": "高齢者、若者、子どもの三つの世代について身近な例を挙げています。",
+          "answerOrigin": "ai"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "shuo8-quiz-1",
+    "prompt": "「ピアノを習ったことがある」を表す文は？",
+    "options": [
+      "我没学过钢琴。",
+      "我学过钢琴。",
+      "我想学钢琴。"
+    ],
+    "correctIndex": 1,
+    "explanation": "動詞の直後に「过」を置いて過去の経験を表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我学过钢琴。",
+      "pinyin": "Wǒ xué guo gāngqín.",
+      "ja": "ピアノを習ったことがあります。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo8-quiz-2",
+    "prompt": "「音楽も好きでダンスも好き」を伝える表現は？",
+    "options": [
+      "我既喜欢音乐，又喜欢舞蹈。",
+      "我只喜欢音乐。",
+      "我喜欢音乐还是舞蹈？"
+    ],
+    "correctIndex": 0,
+    "explanation": "「既……又……」で二つの内容を並べます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我既喜欢音乐，又喜欢舞蹈。",
+      "pinyin": "Wǒ jì xǐhuan yīnyuè, yòu xǐhuan wǔdǎo.",
+      "ja": "私は音楽もダンスも好きです。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo8-quiz-3",
+    "prompt": "迷った末に「やはり公演に行きましょう」と提案するなら？",
+    "options": [
+      "你看过演出吗？",
+      "我们没看演出。",
+      "还是去看演出吧。"
+    ],
+    "correctIndex": 2,
+    "explanation": "提案の「还是」は、考えた上で選んだ案を示します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "还是去看演出吧。",
+      "pinyin": "Háishi qù kàn yǎnchū ba.",
+      "ja": "やはり公演を見に行きましょう。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo8-quiz-4",
+    "prompt": "理由を聞いて「道理で！」と納得したときは？",
+    "options": [
+      "怪不得呢。",
+      "我不知道。",
+      "怎么办呢？"
+    ],
+    "correctIndex": 0,
+    "explanation": "「怪不得」は、理由が分かって疑問が解けたときに使えます。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "怪不得呢。",
+      "pinyin": "Guàibude ne.",
+      "ja": "道理で。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo8-quiz-5",
+    "prompt": "忘れていたことが「思い出せた」と言うには？",
+    "options": [
+      "我站起来了。",
+      "我想起来了。",
+      "我去问问。"
+    ],
+    "correctIndex": 1,
+    "explanation": "「想起来」で忘れていた記憶が戻ることを表します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "我想起来了。",
+      "pinyin": "Wǒ xiǎng qǐlai le.",
+      "ja": "思い出しました。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  },
+  {
+    "id": "shuo8-quiz-6",
+    "prompt": "「この歌は本当にいい曲だ」と「是」で強調している文は？",
+    "options": [
+      "这是谁的歌儿？",
+      "这首歌儿是我选的。",
+      "这首歌儿是好听。"
+    ],
+    "correctIndex": 2,
+    "explanation": "ここでは「是」を強く発音して、後続する評価を肯定します。",
+    "origin": "ai",
+    "answerSentence": {
+      "zh": "这首歌儿是好听。",
+      "pinyin": "Zhè shǒu gēr shì hǎotīng.",
+      "ja": "この歌は本当にいい曲です。",
+      "sourceRef": "第8課 / AI復習クイズ",
+      "origin": "ai",
+      "status": "supplement",
+      "annotationOrigin": "ai",
+      "annotationStatus": "needs-review"
+    }
+  }
+]
