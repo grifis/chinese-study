@@ -1,0 +1,13 @@
+{
+  "name": "ことばのノート 中国語学習",
+  "short_name": "ことばのノート",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f0",
+  "theme_color": "#124c43",
+  "icons": [
+    { "src": "notebook.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

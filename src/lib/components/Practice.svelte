@@ -5,7 +5,7 @@
  import type {Lesson} from '$lib/schemas/lesson';
  let {lesson}: {lesson:Lesson}=$props();
 </script>
-<nav class="practice-nav" aria-label="練習の大問">
+<nav class="practice-nav" id="groups" aria-label="練習の大問">
  {#each lesson.practiceGroups as group}<a href={`#practice-group-${group.number}`}>大問 {group.number}</a>{/each}
 </nav>
 {#each lesson.practiceGroups as group}
@@ -14,6 +14,7 @@
    <h2 id={`practice-heading-${group.number}`} lang="zh-Hans">{group.number}. {group.title}</h2>
    <p>{group.instruction}</p>
   </header>
+  <div class="jump-bar"><span>練習 ・ 大問 {group.number} / {lesson.practiceGroups.length}</span><a class="jump" href="#groups">↑ 大問一覧</a></div>
   {#if group.wordBank}
    <div class="word-bank"><h3>指定語句</h3><dl>{#each group.wordBank as word}<div><dt lang="zh-Hans">{word.zh}</dt><dd><Annotation pinyin={word.pinyin} ja={word.ja}/></dd></div>{/each}</dl></div>
   {/if}

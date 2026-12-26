@@ -1,8 +1,9 @@
 <script lang="ts">
+ import {progress,change,dateKey,ready} from '$lib/progress';
  import Sentence from './Sentence.svelte';
  import Annotation from './Annotation.svelte';
  import type {Item} from '$lib/schemas/lesson';
- let {items,showPinyin=true,showJapanese=true,exerciseGroup=false,grammarSupplement=false,subquestionNumber,showExerciseNotes=false}:{items:Item[];showPinyin?:boolean;showJapanese?:boolean;exerciseGroup?:boolean;grammarSupplement?:boolean;subquestionNumber?:number;showExerciseNotes?:boolean}=$props();
+ let {items,vocabulary,showPinyin=true,showJapanese=true,exerciseGroup=false,grammarSupplement=false,subquestionNumber,showExerciseNotes=false}:{items:Item[];vocabulary?:string;showPinyin?:boolean;showJapanese?:boolean;exerciseGroup?:boolean;grammarSupplement?:boolean;subquestionNumber?:number;showExerciseNotes?:boolean}=$props();
 </script>
 {#each items as item,index (item.id)}
  <article class="card" class:practice-question={exerciseGroup} id={item.id} data-item-id={item.id}>
@@ -39,6 +40,15 @@
     <h2 class="small-heading">文法</h2><p>{item.exercise.grammar}</p>
     <h2 class="small-heading">正解の理由</h2><p>{item.exercise.reason}</p>
    </details>
+  {/if}
+  {#if vocabulary && $ready && item.sentences[0]?.zh}
+   {@const key=vocabulary+'/vocabulary/'+item.id}
+   {@const added=!!$progress.cards[key]}
+   <button class="pin" aria-pressed={added} onclick={()=>change(p=>{
+     if(added)delete p.cards[key];
+     else p.cards[key]={due:dateKey(),reviews:0,level:0};
+     p.place={lesson:vocabulary!,section:'vocabulary',item:item.id,label:'単語 ・ '+item.title};
+   })}>{added?'✓ 復習リストから外す':'＋ 今日の復習に追加'}</button>
   {/if}
  </article>
 {/each}
